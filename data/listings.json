@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:57:07+00:00",
+ "generated": "2026-11-28T22:41:13+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -210,49 +210,6 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "VintageHifi.cz",
-   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
-   "title": "Sony TA-F670ES",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 347.86,
-   "reference_eur": 550.0,
-   "deal_pct": 37,
-   "deal_label": "Great price",
-   "score": 27,
-   "score_parts": [
-    [
-     "Price",
-     37
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ]
-   ],
-   "location": "E-shop (shipping)",
-   "distance_km": null,
-   "posted": null,
-   "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": null,
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
@@ -346,6 +303,49 @@
    "photo_count": 16,
    "photo_kind": "own",
    "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "VintageHifi.cz",
+   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
+   "title": "Sony TA-F670ES",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 347.86,
+   "reference_eur": 550.0,
+   "deal_pct": 37,
+   "deal_label": "Great price",
+   "score": 27,
+   "score_parts": [
+    [
+     "Price",
+     37
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Stock photo",
+     -15
+    ]
+   ],
+   "location": "E-shop (shipping)",
+   "distance_km": null,
+   "posted": null,
+   "first_seen": "2026-11-26T00:51:15+00:00",
+   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -451,57 +451,6 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "no",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197222567/predam-krasny-sony-ta-fa5es-s-originalnym-do.php",
-   "title": "🔥Predám krásny Sony TA-FA5ES s originálnym DO",
-   "model": "TA-FA5ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 650.0,
-   "currency": "EUR",
-   "price_eur": 650.0,
-   "reference_eur": 750.0,
-   "deal_pct": 13,
-   "deal_label": "Good price",
-   "score": 44,
-   "score_parts": [
-    [
-     "Price",
-     13
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     12
-    ]
-   ],
-   "location": "Liptovský Mikuláš 031 01",
-   "distance_km": 52,
-   "posted": "2026-11-05T12:00:00+00:00",
-   "first_seen": "2026-11-05T22:35:47+00:00",
-   "image": "https://www.bazos.sk/img/1t/567/197222567.jpg?t=1793907794",
-   "photo_count": 10,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
@@ -892,204 +841,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226571144/integrovany-zesilovac-marantz-pm7000.php",
-   "title": "Integrovaný zesilovač Marantz PM7000",
-   "model": "PM-7000",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 9000.0,
-   "currency": "CZK",
-   "price_eur": 368.32,
-   "reference_eur": 300.0,
-   "deal_pct": -23,
-   "deal_label": "Above market",
-   "score": -11,
-   "score_parts": [
-    [
-     "Price",
-     -23
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 7 170 00",
-   "distance_km": 373,
-   "posted": "2026-11-17T12:00:00+00:00",
-   "first_seen": "2026-11-17T21:13:50+00:00",
-   "image": "https://www.bazos.cz/img/1t/144/226571144.jpg",
-   "photo_count": 17,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226231430/zesilovac-marantz-pm7000.php",
-   "title": "Zesilovač Marantz PM7000",
-   "model": "PM-7000",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8900.0,
-   "currency": "CZK",
-   "price_eur": 364.23,
-   "reference_eur": 300.0,
-   "deal_pct": -21,
-   "deal_label": "Above market",
-   "score": -11,
-   "score_parts": [
-    [
-     "Price",
-     -21
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -9
-    ]
-   ],
-   "location": "Česká Lípa 470 01",
-   "distance_km": 396,
-   "posted": "2026-11-10T12:00:00+00:00",
-   "first_seen": "2026-11-10T13:17:10+00:00",
-   "image": "https://www.bazos.cz/img/1t/430/226231430.jpg",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/224686701/originalni-obaly-reprosoustav-a-komponentu.php",
-   "title": "Originální obaly od hifi komponentů a reprosoustav",
-   "model": "PM7000N",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": null,
-   "currency": "CZK",
-   "price_eur": null,
-   "reference_eur": 450.0,
-   "deal_pct": null,
-   "deal_label": null,
-   "score": -5,
-   "score_parts": [
-    [
-     "Price unknown",
-     -15
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -8
-    ]
-   ],
-   "location": "Příbram 261 01",
-   "distance_km": 388,
-   "posted": "2026-10-05T12:00:00+00:00",
-   "first_seen": "2026-10-09T14:44:28+00:00",
-   "image": "https://www.bazos.cz/img/1t/701/224686701.jpg?t=1792483753",
-   "photo_count": 14,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "No price given"
-   ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/224669833/zesilovac-marantz-pm7000.php",
-   "title": "Zesilovač Marantz PM7000",
-   "model": "PM-7000",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8000.0,
-   "currency": "CZK",
-   "price_eur": 327.4,
-   "reference_eur": 300.0,
-   "deal_pct": -9,
-   "deal_label": "Fair price",
-   "score": 1,
-   "score_parts": [
-    [
-     "Price",
-     -9
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -1
-    ]
-   ],
-   "location": "Chrudim 539 01",
-   "distance_km": 262,
-   "posted": "2026-10-05T12:00:00+00:00",
-   "first_seen": "2026-10-09T14:44:28+00:00",
-   "image": "https://www.bazos.cz/img/1t/833/224669833.jpg",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/197423807/predam-zosilnovac-marantz-pm-7000.php",
    "title": "Predám zosilňovač marantz pm 7000",
@@ -1365,7 +1116,7 @@
    "distance_km": 94,
    "posted": "2026-11-28T12:00:00+00:00",
    "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.bazos.sk/img/1t/718/197901718.jpg?t=1795793684",
+   "image": "https://www.bazos.sk/img/1t/718/197901718.jpg?t=1795892151",
    "photo_count": 5,
    "photo_kind": "own",
    "photo_reason": null,
@@ -1523,6 +1274,55 @@
    "price_drop_eur": 40,
    "notes": [
     "Description mentions a fault, read it first"
+   ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/224686701/originalni-obaly-reprosoustav-a-komponentu.php",
+   "title": "Originální obaly od hifi komponentů a reprosoustav",
+   "model": "PM7000N",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": null,
+   "currency": "CZK",
+   "price_eur": null,
+   "reference_eur": 450.0,
+   "deal_pct": null,
+   "deal_label": null,
+   "score": -5,
+   "score_parts": [
+    [
+     "Price unknown",
+     -15
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -8
+    ]
+   ],
+   "location": "Příbram 261 01",
+   "distance_km": 388,
+   "posted": "2026-10-05T12:00:00+00:00",
+   "first_seen": "2026-10-09T14:44:28+00:00",
+   "image": "https://www.bazos.cz/img/1t/701/224686701.jpg?t=1792483753",
+   "photo_count": 14,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "No price given"
    ],
    "auction": false
   },
@@ -1909,57 +1709,6 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197228012/yamaha-51-domace-kino-a-hifi-receiver-cd-kazetovy-deck.php",
-   "title": "YAMAHA 5.1 domáce kino a HiFi – receiver, CD, kazetový deck",
-   "model": "KX-490 / KX-493",
-   "brand": "Yamaha",
-   "category": "Tape deck",
-   "tier": 2,
-   "price": 420.0,
-   "currency": "EUR",
-   "price_eur": 420.0,
-   "reference_eur": 120.0,
-   "deal_pct": -250,
-   "deal_label": "Above market",
-   "score": -219,
-   "score_parts": [
-    [
-     "Price",
-     -250
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     12
-    ]
-   ],
-   "location": "Martin 038 61",
-   "distance_km": 45,
-   "posted": "2026-11-06T12:00:00+00:00",
-   "first_seen": "2026-11-07T11:33:29+00:00",
-   "image": "https://www.bazos.sk/img/1t/012/197228012.jpg",
-   "photo_count": 2,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
@@ -2431,7 +2180,7 @@
    "distance_km": 362,
    "posted": "2026-10-27T12:00:00+00:00",
    "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.cz/img/1t/828/225668828.jpg?t=1793139893",
+   "image": "https://www.bazos.cz/img/1t/828/225668828.jpg?t=1795890162",
    "photo_count": 10,
    "photo_kind": "own",
    "photo_reason": null,
@@ -2537,53 +2286,6 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/226740676/technics-1210-mk2.php",
-   "title": "TECHNICS 1210 MK2",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 20500.0,
-   "currency": "CZK",
-   "price_eur": 838.96,
-   "reference_eur": 500.0,
-   "deal_pct": -68,
-   "deal_label": "Above market",
-   "score": -57,
-   "score_parts": [
-    [
-     "Price",
-     -68
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 2 120 00",
-   "distance_km": 372,
-   "posted": "2026-11-21T12:00:00+00:00",
-   "first_seen": "2026-11-21T13:15:48+00:00",
-   "image": "https://www.bazos.cz/img/1t/676/226740676.jpg",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/225994988/gramofon-technics-primy-nahon-rozbaleny.php",
    "title": "Gramofon technics přímý náhon rozbalený sl 1210 mk7",
    "model": "SL-1200/1210 MK7",
@@ -2635,13 +2337,13 @@
    "name": "Bazoš.sk",
    "ok": 41,
    "failed": 2,
-   "found": 25
+   "found": 23
   },
   {
    "name": "Bazoš.cz",
-   "ok": 42,
-   "failed": 1,
-   "found": 28
+   "ok": 41,
+   "failed": 2,
+   "found": 24
   },
   {
    "name": "Kleinanzeigen",
