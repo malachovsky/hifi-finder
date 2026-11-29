@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:59:00+00:00",
+ "generated": "2026-11-29T23:00:01+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -103,7 +103,7 @@
    ],
    "location": "Děčín 407 22",
    "distance_km": 413,
-   "posted": "2026-11-29T12:00:00+00:00",
+   "posted": "2026-11-30T12:00:00+00:00",
    "first_seen": "2026-11-26T14:47:36+00:00",
    "image": "https://www.bazos.cz/img/1t/998/226963998.jpg?t=1795681001",
    "photo_count": 11,
@@ -156,7 +156,7 @@
    ],
    "location": "Děčín 407 22",
    "distance_km": 413,
-   "posted": "2026-11-29T12:00:00+00:00",
+   "posted": "2026-11-30T12:00:00+00:00",
    "first_seen": "2026-11-26T14:47:36+00:00",
    "image": "https://www.bazos.cz/img/1t/838/226961838.jpg?t=1795679108",
    "photo_count": 6,
@@ -635,7 +635,7 @@
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1359,7 +1359,7 @@
    ],
    "location": "Nové Zámky 941 04",
    "distance_km": 94,
-   "posted": "2026-11-29T12:00:00+00:00",
+   "posted": "2026-11-30T12:00:00+00:00",
    "first_seen": "2026-11-26T00:51:15+00:00",
    "image": "https://www.bazos.sk/img/1t/718/197901718.jpg?t=1795892151",
    "photo_count": 5,
@@ -1918,17 +1918,17 @@
    "brand": "Yamaha",
    "category": "Tape deck",
    "tier": 2,
-   "price": 420.0,
+   "price": 350.0,
    "currency": "EUR",
-   "price_eur": 420.0,
+   "price_eur": 350.0,
    "reference_eur": 120.0,
-   "deal_pct": -250,
+   "deal_pct": -192,
    "deal_label": "Above market",
-   "score": -219,
+   "score": -161,
    "score_parts": [
     [
      "Price",
-     -250
+     -192
     ],
     [
      "Wish list",
@@ -1951,13 +1951,13 @@
    "distance_km": 45,
    "posted": "2026-11-06T12:00:00+00:00",
    "first_seen": "2026-11-07T11:33:29+00:00",
-   "image": "https://www.bazos.sk/img/1t/012/197228012.jpg",
+   "image": "https://www.bazos.sk/img/1t/012/197228012.jpg?t=1795983112",
    "photo_count": 2,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 70,
    "notes": [],
    "auction": false
   },
@@ -2338,7 +2338,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2535,8 +2535,8 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
+   "ok": 42,
+   "failed": 1,
    "found": 25
   },
   {
