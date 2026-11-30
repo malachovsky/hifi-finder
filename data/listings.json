@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T23:00:01+00:00",
+ "generated": "2026-11-30T16:38:28+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,15 +74,15 @@
    "tier": 2,
    "price": 23500.0,
    "currency": "CZK",
-   "price_eur": 961.74,
+   "price_eur": 962.76,
    "reference_eur": 700.0,
-   "deal_pct": -37,
+   "deal_pct": -38,
    "deal_label": "Above market",
-   "score": -28,
+   "score": -29,
    "score_parts": [
     [
      "Price",
-     -37
+     -38
     ],
     [
      "Wish list",
@@ -127,7 +127,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 757.11,
+   "price_eur": 757.92,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -225,7 +225,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.86,
+   "price_eur": 348.23,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -272,7 +272,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 401.06,
+   "price_eur": 401.49,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -319,7 +319,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.86,
+   "price_eur": 348.23,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -697,15 +697,15 @@
    "tier": 2,
    "price": 27900.0,
    "currency": "CZK",
-   "price_eur": 1141.8,
+   "price_eur": 1143.02,
    "reference_eur": 600.0,
-   "deal_pct": -90,
+   "deal_pct": -91,
    "deal_label": "Above market",
-   "score": -101,
+   "score": -102,
    "score_parts": [
     [
      "Price",
-     -90
+     -91
     ],
     [
      "Wish list",
@@ -744,15 +744,15 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1064.01,
+   "price_eur": 1065.14,
    "reference_eur": 600.0,
-   "deal_pct": -77,
+   "deal_pct": -78,
    "deal_label": "Above market",
-   "score": -70,
+   "score": -71,
    "score_parts": [
     [
      "Price",
-     -77
+     -78
     ],
     [
      "Wish list",
@@ -897,7 +897,7 @@
    "tier": 2,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 368.32,
+   "price_eur": 368.72,
    "reference_eur": 300.0,
    "deal_pct": -23,
    "deal_label": "Above market",
@@ -948,15 +948,15 @@
    "tier": 2,
    "price": 8900.0,
    "currency": "CZK",
-   "price_eur": 364.23,
+   "price_eur": 364.62,
    "reference_eur": 300.0,
-   "deal_pct": -21,
+   "deal_pct": -22,
    "deal_label": "Above market",
-   "score": -11,
+   "score": -12,
    "score_parts": [
     [
      "Price",
-     -21
+     -22
     ],
     [
      "Wish list",
@@ -1048,7 +1048,7 @@
    "tier": 2,
    "price": 8000.0,
    "currency": "CZK",
-   "price_eur": 327.4,
+   "price_eur": 327.75,
    "reference_eur": 300.0,
    "deal_pct": -9,
    "deal_label": "Fair price",
@@ -1148,7 +1148,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 409.25,
+   "price_eur": 409.68,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -1181,7 +1181,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 41,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -1287,7 +1287,7 @@
    "tier": 3,
    "price": 8600.0,
    "currency": "CZK",
-   "price_eur": 351.95,
+   "price_eur": 352.33,
    "reference_eur": 330.0,
    "deal_pct": -7,
    "deal_label": "Fair price",
@@ -1320,7 +1320,7 @@
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 16,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -1383,7 +1383,7 @@
    "tier": 1,
    "price": 12000.0,
    "currency": "CZK",
-   "price_eur": 491.1,
+   "price_eur": 491.62,
    "reference_eur": 500.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1532,7 +1532,7 @@
    "tier": 2,
    "price": 100.0,
    "currency": "CZK",
-   "price_eur": 4.09,
+   "price_eur": 4.1,
    "reference_eur": 170.0,
    "deal_pct": null,
    "deal_label": null,
@@ -1577,7 +1577,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 367.91,
+   "price_eur": 368.31,
    "reference_eur": 120.0,
    "deal_pct": -207,
    "deal_label": "Above market",
@@ -1624,7 +1624,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 245.14,
+   "price_eur": 245.4,
    "reference_eur": 120.0,
    "deal_pct": -104,
    "deal_label": "Above market",
@@ -1675,7 +1675,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.86,
+   "price_eur": 348.23,
    "reference_eur": 120.0,
    "deal_pct": -190,
    "deal_label": "Above market",
@@ -1873,7 +1873,7 @@
    "tier": 2,
    "price": 2290.0,
    "currency": "CZK",
-   "price_eur": 93.72,
+   "price_eur": 93.82,
    "reference_eur": 100.0,
    "deal_pct": 6,
    "deal_label": "Good price",
@@ -1971,7 +1971,7 @@
    "tier": 1,
    "price": 7499.0,
    "currency": "CZK",
-   "price_eur": 306.9,
+   "price_eur": 307.22,
    "reference_eur": 150.0,
    "deal_pct": -105,
    "deal_label": "Above market",
@@ -2060,28 +2060,28 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://hudba.bazos.sk/inzerat/196763210/2-x-technics-sl-1210-mk5.php",
-   "title": "2 x TECHNICS SL-1210 MK5",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227142441/technics-sl-1210mk7-ortofon-concorden.php",
+   "title": "Technics SL-1210MK7 + Ortofon Concorde",
+   "model": "SL-1200/1210 MK7",
    "brand": "Technics",
    "category": "Turntable",
-   "tier": 1,
-   "price": 3000.0,
-   "currency": "EUR",
-   "price_eur": 3000.0,
-   "reference_eur": 500.0,
-   "deal_pct": -500,
-   "deal_label": "Above market",
-   "score": -474,
+   "tier": 2,
+   "price": 17900.0,
+   "currency": "CZK",
+   "price_eur": 733.34,
+   "reference_eur": 750.0,
+   "deal_pct": 2,
+   "deal_label": "Fair price",
+   "score": 18,
    "score_parts": [
     [
      "Price",
-     -500
+     2
     ],
     [
      "Wish list",
-     12
+     5
     ],
     [
      "Own photos",
@@ -2089,19 +2089,19 @@
     ],
     [
      "Distance",
-     8
+     5
     ]
    ],
-   "location": "Galanta 925 01",
-   "distance_km": 122,
-   "posted": "2026-10-22T12:00:00+00:00",
-   "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/210/196763210.jpg?t=1793466496",
-   "photo_count": 5,
+   "location": "Olomouc 779 00",
+   "distance_km": 165,
+   "posted": "2026-11-30T12:00:00+00:00",
+   "first_seen": "2026-11-30T16:38:28+00:00",
+   "image": "https://www.bazos.cz/img/1t/441/227142441.jpg?t=1796035073",
+   "photo_count": 9,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": false,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2116,7 +2116,7 @@
    "tier": 1,
    "price": 46000.0,
    "currency": "CZK",
-   "price_eur": 1882.55,
+   "price_eur": 1884.55,
    "reference_eur": 500.0,
    "deal_pct": -277,
    "deal_label": "Above market",
@@ -2163,7 +2163,7 @@
    "tier": 1,
    "price": 57000.0,
    "currency": "CZK",
-   "price_eur": 2332.72,
+   "price_eur": 2335.2,
    "reference_eur": 500.0,
    "deal_pct": -367,
    "deal_label": "Above market",
@@ -2196,6 +2196,53 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198050688/technics-sl-1200-mk2-dj-set.php",
+   "title": "Technics SL 1200 MK2 DJ Set",
+   "model": "SL-1200/1210 MK2/MK3/MK5",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 1,
+   "price": 1600.0,
+   "currency": "EUR",
+   "price_eur": 1600.0,
+   "reference_eur": 500.0,
+   "deal_pct": -220,
+   "deal_label": "Above market",
+   "score": -197,
+   "score_parts": [
+    [
+     "Price",
+     -220
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     5
+    ]
+   ],
+   "location": "Bratislava 811 01",
+   "distance_km": 164,
+   "posted": "2026-11-30T12:00:00+00:00",
+   "first_seen": "2026-11-30T16:38:28+00:00",
+   "image": "https://www.bazos.sk/img/1t/688/198050688.jpg?t=1796056485",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2298,6 +2345,53 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227121331/gramofon-technics-sl-1200.php",
+   "title": "Gramofon Technics SL 1200",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 45000.0,
+   "currency": "CZK",
+   "price_eur": 1843.58,
+   "reference_eur": 750.0,
+   "deal_pct": -146,
+   "deal_label": "Above market",
+   "score": -129,
+   "score_parts": [
+    [
+     "Price",
+     -146
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     6
+    ]
+   ],
+   "location": "Karviná 735 31",
+   "distance_km": 142,
+   "posted": "2026-11-30T12:00:00+00:00",
+   "first_seen": "2026-11-30T16:38:28+00:00",
+   "image": "https://www.bazos.cz/img/1t/331/227121331.jpg",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227093774/vyjimecna-hifi-sestava-kompletni-i-jednotlive.php",
    "title": "Výjimečná HIFI sestava (kompletní i jednotlivě)",
    "model": "SL-1200/1210 MK7",
@@ -2306,15 +2400,15 @@
    "tier": 2,
    "price": 180000.0,
    "currency": "CZK",
-   "price_eur": 7366.48,
+   "price_eur": 7374.33,
    "reference_eur": 750.0,
-   "deal_pct": -882,
+   "deal_pct": -883,
    "deal_label": "Above market",
-   "score": -878,
+   "score": -879,
    "score_parts": [
     [
      "Price",
-     -882
+     -883
     ],
     [
      "Wish list",
@@ -2353,7 +2447,7 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1800.7,
+   "price_eur": 1802.61,
    "reference_eur": 750.0,
    "deal_pct": -140,
    "deal_label": "Above market",
@@ -2400,7 +2494,7 @@
    "tier": 2,
    "price": 44900.0,
    "currency": "CZK",
-   "price_eur": 1837.53,
+   "price_eur": 1839.49,
    "reference_eur": 750.0,
    "deal_pct": -145,
    "deal_label": "Above market",
@@ -2438,6 +2532,53 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://hudba.bazos.sk/inzerat/196763210/2-x-technics-sl-1210-mk5.php",
+   "title": "2 x TECHNICS SL-1210 MK5",
+   "model": "SL-1200/1210 MK2/MK3/MK5",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 1,
+   "price": 3000.0,
+   "currency": "EUR",
+   "price_eur": 3000.0,
+   "reference_eur": 500.0,
+   "deal_pct": -500,
+   "deal_label": "Above market",
+   "score": -474,
+   "score_parts": [
+    [
+     "Price",
+     -500
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     8
+    ]
+   ],
+   "location": "Galanta 925 01",
+   "distance_km": 122,
+   "posted": "2026-10-22T12:00:00+00:00",
+   "first_seen": "2026-11-01T10:49:22+00:00",
+   "image": "https://www.bazos.sk/img/1t/210/196763210.jpg?t=1793466496",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://hudba.bazos.cz/inzerat/226740676/technics-1210-mk2.php",
    "title": "TECHNICS 1210 MK2",
@@ -2447,7 +2588,7 @@
    "tier": 1,
    "price": 20500.0,
    "currency": "CZK",
-   "price_eur": 838.96,
+   "price_eur": 839.85,
    "reference_eur": 500.0,
    "deal_pct": -68,
    "deal_label": "Above market",
@@ -2494,7 +2635,7 @@
    "tier": 2,
    "price": 20000.0,
    "currency": "CZK",
-   "price_eur": 818.5,
+   "price_eur": 819.37,
    "reference_eur": 750.0,
    "deal_pct": -9,
    "deal_label": "Fair price",
@@ -2537,13 +2678,13 @@
    "name": "Bazoš.sk",
    "ok": 42,
    "failed": 1,
-   "found": 25
+   "found": 26
   },
   {
    "name": "Bazoš.cz",
    "ok": 43,
    "failed": 0,
-   "found": 26
+   "found": 28
   },
   {
    "name": "Kleinanzeigen",
