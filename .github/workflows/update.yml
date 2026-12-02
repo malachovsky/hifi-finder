@@ -2,8 +2,8 @@ name: Update hi-fi listings
 
 on:
   schedule:
-    # 05:00 and 17:00 UTC = 07:00 and 19:00 Slovak summer time (06:00 / 18:00 in winter)
-    - cron: "0 5,17 * * *"
+    # 06:00, 12:00 and 18:00 UTC = 07:00, 13:00 and 19:00 Slovak winter time (08:00 / 14:00 / 20:00 in summer)
+    - cron: "0 6,12,18 * * *"
   workflow_dispatch: {}        # "Run workflow" button in the Actions tab
 
 permissions:

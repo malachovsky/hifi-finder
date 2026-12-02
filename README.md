@@ -1,10 +1,10 @@
 # Hi-fi watch
 
-Searches Bazoš.sk, Bazoš.cz, Kleinanzeigen.de, the VintageHifi.cz shop and eBay (DE/AT) for the amplifiers, CD players and tape decks in `config.yaml`, scores every listing against a reference price, and publishes a sorted page to GitHub Pages twice a day. No server, no AI subscription, free to run.
+Searches Bazoš.sk, Bazoš.cz, Kleinanzeigen.de, the VintageHifi.cz shop and eBay (DE/AT) for the amplifiers, CD players and tape decks in `config.yaml`, scores every listing against a reference price, and publishes a sorted page to GitHub Pages three times a day. No server, no AI subscription, free to run.
 
 ## How it works
 
-1. GitHub Actions runs `watch.py` at 07:00 and 19:00 (Slovak summer time).
+1. GitHub Actions runs `watch.py` at 07:00, 13:00 and 19:00 (Slovak winter time; an hour later in summer).
 2. The script searches each site for each model, keeps only listings whose title really contains a wanted model, and drops "wanted" ads, remotes, manuals and (by default) faulty units.
 3. Czech prices are converted to EUR at the ECB rate of the day.
 4. For every new matching listing it opens the detail page (Bazoš) and checks:
@@ -62,7 +62,7 @@ To change the schedule, edit the `cron` line in `.github/workflows/update.yml` (
 
 - **Scrapers break sometimes.** Bazoš, Kleinanzeigen and VintageHifi.cz don't offer an API, so the script reads their search pages. If a site changes its HTML, that source will start returning 0 results; the footer of the page shows found and failed counts per source. The CSS selectors are at the top of each `fetch_` function in `watch.py`. When a source fails completely, the previous listings from that source are kept and marked "Not rechecked".
 - **Kleinanzeigen often blocks cloud servers**, including GitHub's. If it keeps failing, run the script from a home machine or Raspberry Pi with cron instead, or disable it.
-- **Be polite.** The script waits 2–4 seconds between requests and runs only twice a day. Check each site's terms if you plan to increase that.
+- **Be polite.** The script waits 2–4 seconds between requests and runs only three times a day. Check each site's terms if you plan to increase that.
 - **GitHub may pause schedules** in repos with no activity for 60 days. If the page stops updating, re-enable the workflow in the Actions tab.
 
 ## Ideas for later
