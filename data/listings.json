@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T14:53:01+00:00",
+ "generated": "2026-12-04T09:34:14+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 23500.0,
    "currency": "CZK",
-   "price_eur": 965.61,
+   "price_eur": 965.85,
    "reference_eur": 700.0,
    "deal_pct": -38,
    "deal_label": "Above market",
@@ -127,7 +127,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 760.16,
+   "price_eur": 760.35,
    "reference_eur": 700.0,
    "deal_pct": -9,
    "deal_label": "Fair price",
@@ -225,7 +225,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 349.26,
+   "price_eur": 349.35,
    "reference_eur": 550.0,
    "deal_pct": 36,
    "deal_label": "Great price",
@@ -272,7 +272,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 402.68,
+   "price_eur": 402.78,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -319,7 +319,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 349.26,
+   "price_eur": 349.35,
    "reference_eur": 550.0,
    "deal_pct": 36,
    "deal_label": "Great price",
@@ -552,49 +552,6 @@
   },
   {
    "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/196187793/sony-ta-630esd.php",
-   "title": "Sony ta 630esd",
-   "model": "TA-F630ESD",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 320.0,
-   "currency": "EUR",
-   "price_eur": 320.0,
-   "reference_eur": 350.0,
-   "deal_pct": 9,
-   "deal_label": "Good price",
-   "score": 26,
-   "score_parts": [
-    [
-     "Price",
-     9
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Lučenec 986 01",
-   "distance_km": 72,
-   "posted": "2026-10-05T12:00:00+00:00",
-   "first_seen": "2026-10-07T16:39:36+00:00",
-   "image": "https://www.bazos.sk/img/1t/793/196187793.jpg",
-   "photo_count": 10,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "not_made",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/198013586/marantz-model-50-black.php",
    "title": "Marantz Model 50 Black",
    "model": "PM8006",
@@ -697,7 +654,7 @@
    "tier": 2,
    "price": 27900.0,
    "currency": "CZK",
-   "price_eur": 1146.4,
+   "price_eur": 1146.69,
    "reference_eur": 600.0,
    "deal_pct": -91,
    "deal_label": "Above market",
@@ -744,7 +701,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1068.29,
+   "price_eur": 1068.55,
    "reference_eur": 600.0,
    "deal_pct": -78,
    "deal_label": "Above market",
@@ -831,7 +788,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "no",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -948,7 +905,7 @@
    "tier": 2,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 369.81,
+   "price_eur": 369.9,
    "reference_eur": 300.0,
    "deal_pct": -23,
    "deal_label": "Above market",
@@ -1048,7 +1005,7 @@
    "tier": 2,
    "price": 8000.0,
    "currency": "CZK",
-   "price_eur": 328.72,
+   "price_eur": 328.8,
    "reference_eur": 300.0,
    "deal_pct": -10,
    "deal_label": "Fair price",
@@ -1095,7 +1052,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 410.9,
+   "price_eur": 411.0,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -1234,7 +1191,7 @@
    "tier": 3,
    "price": 8600.0,
    "currency": "CZK",
-   "price_eur": 353.37,
+   "price_eur": 353.46,
    "reference_eur": 330.0,
    "deal_pct": -7,
    "deal_label": "Fair price",
@@ -1281,7 +1238,7 @@
    "tier": 1,
    "price": 12000.0,
    "currency": "CZK",
-   "price_eur": 493.08,
+   "price_eur": 493.2,
    "reference_eur": 500.0,
    "deal_pct": 1,
    "deal_label": "Fair price",
@@ -1313,7 +1270,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1475,7 +1432,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 369.4,
+   "price_eur": 369.49,
    "reference_eur": 120.0,
    "deal_pct": -208,
    "deal_label": "Above market",
@@ -1522,7 +1479,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 246.13,
+   "price_eur": 246.19,
    "reference_eur": 120.0,
    "deal_pct": -105,
    "deal_label": "Above market",
@@ -1573,7 +1530,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 349.26,
+   "price_eur": 349.35,
    "reference_eur": 120.0,
    "deal_pct": -191,
    "deal_label": "Above market",
@@ -1771,7 +1728,7 @@
    "tier": 2,
    "price": 2290.0,
    "currency": "CZK",
-   "price_eur": 94.1,
+   "price_eur": 94.12,
    "reference_eur": 100.0,
    "deal_pct": 6,
    "deal_label": "Good price",
@@ -1856,57 +1813,6 @@
    "remote": "yes",
    "is_new": false,
    "price_drop_eur": 70,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226453413/yamaha-kx-580-dolby-s.php",
-   "title": "YAMAHA KX 580 dolby S",
-   "model": "KX-580",
-   "brand": "Yamaha",
-   "category": "Tape deck",
-   "tier": 1,
-   "price": 6999.0,
-   "currency": "CZK",
-   "price_eur": 287.59,
-   "reference_eur": 150.0,
-   "deal_pct": -92,
-   "deal_label": "Above market",
-   "score": -59,
-   "score_parts": [
-    [
-     "Price",
-     -92
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     7
-    ]
-   ],
-   "location": "Ostrava 700 30",
-   "distance_km": 135,
-   "posted": "2026-11-15T12:00:00+00:00",
-   "first_seen": "2026-11-15T12:32:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/413/226453413.jpg?t=1796156443",
-   "photo_count": 10,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 20,
    "notes": [],
    "auction": false
   },
@@ -1999,7 +1905,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2043,53 +1949,6 @@
    "first_seen": "2026-11-01T10:49:22+00:00",
    "image": "https://www.bazos.sk/img/1t/210/196763210.jpg?t=1793466496",
    "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
-   "title": "Technics SL-1210 mk2",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 46000.0,
-   "currency": "CZK",
-   "price_eur": 1890.13,
-   "reference_eur": 500.0,
-   "deal_pct": -278,
-   "deal_label": "Above market",
-   "score": -261,
-   "score_parts": [
-    [
-     "Price",
-     -278
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -1
-    ]
-   ],
-   "location": "Jihlava 586 01",
-   "distance_km": 270,
-   "posted": "2026-11-27T12:00:00+00:00",
-   "first_seen": "2026-11-27T14:45:42+00:00",
-   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg",
-   "photo_count": 6,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
@@ -2251,7 +2110,7 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1849.04,
+   "price_eur": 1849.49,
    "reference_eur": 750.0,
    "deal_pct": -147,
    "deal_label": "Above market",
@@ -2298,7 +2157,7 @@
    "tier": 2,
    "price": 180000.0,
    "currency": "CZK",
-   "price_eur": 7396.15,
+   "price_eur": 7397.97,
    "reference_eur": 750.0,
    "deal_pct": -886,
    "deal_label": "Above market",
@@ -2345,7 +2204,7 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1807.95,
+   "price_eur": 1808.39,
    "reference_eur": 750.0,
    "deal_pct": -141,
    "deal_label": "Above market",
@@ -2392,7 +2251,7 @@
    "tier": 2,
    "price": 44900.0,
    "currency": "CZK",
-   "price_eur": 1844.93,
+   "price_eur": 1845.38,
    "reference_eur": 750.0,
    "deal_pct": -146,
    "deal_label": "Above market",
@@ -2431,23 +2290,23 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/226740676/technics-1210-mk2.php",
-   "title": "TECHNICS 1210 MK2",
+   "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
+   "title": "Technics SL-1210 mk2",
    "model": "SL-1200/1210 MK2/MK3/MK5",
    "brand": "Technics",
    "category": "Turntable",
    "tier": 1,
-   "price": 20500.0,
+   "price": 46000.0,
    "currency": "CZK",
-   "price_eur": 842.34,
+   "price_eur": 1890.59,
    "reference_eur": 500.0,
-   "deal_pct": -68,
+   "deal_pct": -278,
    "deal_label": "Above market",
-   "score": -57,
+   "score": -261,
    "score_parts": [
     [
      "Price",
-     -68
+     -278
     ],
     [
      "Wish list",
@@ -2459,14 +2318,14 @@
     ],
     [
      "Distance",
-     -7
+     -1
     ]
    ],
-   "location": "Praha 2 120 00",
-   "distance_km": 372,
-   "posted": "2026-11-21T12:00:00+00:00",
-   "first_seen": "2026-11-21T13:15:48+00:00",
-   "image": "https://www.bazos.cz/img/1t/676/226740676.jpg",
+   "location": "Jihlava 586 01",
+   "distance_km": 270,
+   "posted": "2026-11-27T12:00:00+00:00",
+   "first_seen": "2026-11-27T14:45:42+00:00",
+   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg",
    "photo_count": 6,
    "photo_kind": "own",
    "photo_reason": null,
@@ -2486,7 +2345,7 @@
    "tier": 2,
    "price": 20000.0,
    "currency": "CZK",
-   "price_eur": 821.79,
+   "price_eur": 822.0,
    "reference_eur": 750.0,
    "deal_pct": -10,
    "deal_label": "Fair price",
@@ -2527,20 +2386,20 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 40,
-   "failed": 3,
-   "found": 26
-  },
-  {
-   "name": "Bazoš.cz",
-   "ok": 40,
-   "failed": 3,
+   "ok": 41,
+   "failed": 2,
    "found": 25
   },
   {
+   "name": "Bazoš.cz",
+   "ok": 38,
+   "failed": 5,
+   "found": 23
+  },
+  {
    "name": "Kleinanzeigen",
-   "ok": 43,
-   "failed": 0,
+   "ok": 42,
+   "failed": 1,
    "found": 0
   },
   {
