@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T09:34:14+00:00",
+ "generated": "2026-12-04T20:36:38+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 23500.0,
    "currency": "CZK",
-   "price_eur": 965.85,
+   "price_eur": 963.19,
    "reference_eur": 700.0,
    "deal_pct": -38,
    "deal_label": "Above market",
@@ -111,7 +111,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 3,
    "notes": [
     "Description mentions a fault, read it first"
    ],
@@ -127,15 +127,15 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 760.35,
+   "price_eur": 758.26,
    "reference_eur": 700.0,
-   "deal_pct": -9,
+   "deal_pct": -8,
    "deal_label": "Fair price",
-   "score": 0,
+   "score": 1,
    "score_parts": [
     [
      "Price",
-     -9
+     -8
     ],
     [
      "Wish list",
@@ -164,7 +164,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 2,
    "notes": [],
    "auction": false
   },
@@ -225,15 +225,15 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 349.35,
+   "price_eur": 348.39,
    "reference_eur": 550.0,
-   "deal_pct": 36,
+   "deal_pct": 37,
    "deal_label": "Great price",
-   "score": 30,
+   "score": 31,
    "score_parts": [
     [
      "Price",
-     36
+     37
     ],
     [
      "Wish list",
@@ -272,7 +272,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 402.78,
+   "price_eur": 401.67,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -305,7 +305,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -319,15 +319,15 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 349.35,
+   "price_eur": 348.39,
    "reference_eur": 550.0,
-   "deal_pct": 36,
+   "deal_pct": 37,
    "deal_label": "Great price",
-   "score": 26,
+   "score": 27,
    "score_parts": [
     [
      "Price",
-     36
+     37
     ],
     [
      "Wish list",
@@ -446,7 +446,7 @@
    "distance_km": 40,
    "posted": "2026-11-25T12:00:00+00:00",
    "first_seen": "2026-11-25T15:20:55+00:00",
-   "image": "https://www.bazos.sk/img/1t/551/197893551.jpg",
+   "image": "https://www.bazos.sk/img/1t/551/197893551.jpg?t=1796409384",
    "photo_count": 1,
    "photo_kind": "own",
    "photo_reason": null,
@@ -654,7 +654,7 @@
    "tier": 2,
    "price": 27900.0,
    "currency": "CZK",
-   "price_eur": 1146.69,
+   "price_eur": 1143.54,
    "reference_eur": 600.0,
    "deal_pct": -91,
    "deal_label": "Above market",
@@ -687,7 +687,7 @@
    "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 3,
    "notes": [],
    "auction": false
   },
@@ -701,7 +701,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1068.55,
+   "price_eur": 1065.62,
    "reference_eur": 600.0,
    "deal_pct": -78,
    "deal_label": "Above market",
@@ -738,7 +738,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 3,
    "notes": [],
    "auction": false
   },
@@ -905,7 +905,7 @@
    "tier": 2,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 369.9,
+   "price_eur": 368.88,
    "reference_eur": 300.0,
    "deal_pct": -23,
    "deal_label": "Above market",
@@ -942,103 +942,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/224686701/originalni-obaly-reprosoustav-a-komponentu.php",
-   "title": "Originální obaly od hifi komponentů a reprosoustav",
-   "model": "PM7000N",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": null,
-   "currency": "CZK",
-   "price_eur": null,
-   "reference_eur": 450.0,
-   "deal_pct": null,
-   "deal_label": null,
-   "score": -5,
-   "score_parts": [
-    [
-     "Price unknown",
-     -15
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -8
-    ]
-   ],
-   "location": "Příbram 261 01",
-   "distance_km": 388,
-   "posted": "2026-10-05T12:00:00+00:00",
-   "first_seen": "2026-10-09T14:44:28+00:00",
-   "image": "https://www.bazos.cz/img/1t/701/224686701.jpg?t=1792483753",
-   "photo_count": 14,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "No price given"
-   ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/224669833/zesilovac-marantz-pm7000.php",
-   "title": "Zesilovač Marantz PM7000",
-   "model": "PM-7000",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8000.0,
-   "currency": "CZK",
-   "price_eur": 328.8,
-   "reference_eur": 300.0,
-   "deal_pct": -10,
-   "deal_label": "Fair price",
-   "score": 0,
-   "score_parts": [
-    [
-     "Price",
-     -10
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -1
-    ]
-   ],
-   "location": "Chrudim 539 01",
-   "distance_km": 262,
-   "posted": "2026-10-05T12:00:00+00:00",
-   "first_seen": "2026-10-09T14:44:28+00:00",
-   "image": "https://www.bazos.cz/img/1t/833/224669833.jpg",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -1052,7 +956,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 411.0,
+   "price_eur": 409.87,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -1085,100 +989,8 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197793439/zosilnovac-marantz-pm6007.php",
-   "title": "Zosilňovač Marantz PM6007",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 350.0,
-   "currency": "EUR",
-   "price_eur": 350.0,
-   "reference_eur": 330.0,
-   "deal_pct": -6,
-   "deal_label": "Fair price",
-   "score": -2,
-   "score_parts": [
-    [
-     "Price",
-     -6
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Stock photo",
-     -15
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Topoľčany 955 01",
-   "distance_km": 74,
-   "posted": "2026-11-22T12:00:00+00:00",
-   "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1795801108",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 20,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/196355834/elac-fs-78.php",
-   "title": "Elac FS 78",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 730.0,
-   "currency": "EUR",
-   "price_eur": 730.0,
-   "reference_eur": 330.0,
-   "deal_pct": -121,
-   "deal_label": "Above market",
-   "score": -104,
-   "score_parts": [
-    [
-     "Price",
-     -121
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Lučenec 986 01",
-   "distance_km": 72,
-   "posted": "2026-10-10T12:00:00+00:00",
-   "first_seen": "2026-10-10T07:13:01+00:00",
-   "image": "https://www.bazos.sk/img/1t/834/196355834.jpg",
-   "photo_count": 7,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
    "auction": false
   },
   {
@@ -1191,7 +1003,7 @@
    "tier": 3,
    "price": 8600.0,
    "currency": "CZK",
-   "price_eur": 353.46,
+   "price_eur": 352.49,
    "reference_eur": 330.0,
    "deal_pct": -7,
    "deal_label": "Fair price",
@@ -1238,15 +1050,15 @@
    "tier": 1,
    "price": 12000.0,
    "currency": "CZK",
-   "price_eur": 493.2,
+   "price_eur": 491.84,
    "reference_eur": 500.0,
-   "deal_pct": 1,
+   "deal_pct": 2,
    "deal_label": "Fair price",
-   "score": 11,
+   "score": 12,
    "score_parts": [
     [
      "Price",
-     1
+     2
     ],
     [
      "Wish list",
@@ -1271,7 +1083,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -1387,7 +1199,7 @@
    "tier": 2,
    "price": 100.0,
    "currency": "CZK",
-   "price_eur": 4.11,
+   "price_eur": 4.1,
    "reference_eur": 170.0,
    "deal_pct": null,
    "deal_label": null,
@@ -1432,15 +1244,15 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 369.49,
+   "price_eur": 368.47,
    "reference_eur": 120.0,
-   "deal_pct": -208,
+   "deal_pct": -207,
    "deal_label": "Above market",
-   "score": -198,
+   "score": -197,
    "score_parts": [
     [
      "Price",
-     -208
+     -207
     ],
     [
      "Wish list",
@@ -1465,7 +1277,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -1479,7 +1291,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 246.19,
+   "price_eur": 245.51,
    "reference_eur": 120.0,
    "deal_pct": -105,
    "deal_label": "Above market",
@@ -1530,15 +1342,15 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 349.35,
+   "price_eur": 348.39,
    "reference_eur": 120.0,
-   "deal_pct": -191,
+   "deal_pct": -190,
    "deal_label": "Above market",
-   "score": -185,
+   "score": -184,
    "score_parts": [
     [
      "Price",
-     -191
+     -190
     ],
     [
      "Wish list",
@@ -1657,7 +1469,7 @@
    "distance_km": 36,
    "posted": "2026-11-12T12:00:00+00:00",
    "first_seen": "2026-11-12T13:34:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg",
+   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1796380860",
    "photo_count": 1,
    "photo_kind": "own",
    "photo_reason": null,
@@ -1728,7 +1540,7 @@
    "tier": 2,
    "price": 2290.0,
    "currency": "CZK",
-   "price_eur": 94.12,
+   "price_eur": 93.86,
    "reference_eur": 100.0,
    "deal_pct": 6,
    "deal_label": "Good price",
@@ -1813,6 +1625,57 @@
    "remote": "yes",
    "is_new": false,
    "price_drop_eur": 70,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/226453413/yamaha-kx-580-dolby-s.php",
+   "title": "YAMAHA KX 580 dolby S",
+   "model": "KX-580",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 1,
+   "price": 6999.0,
+   "currency": "CZK",
+   "price_eur": 286.87,
+   "reference_eur": 150.0,
+   "deal_pct": -91,
+   "deal_label": "Above market",
+   "score": -58,
+   "score_parts": [
+    [
+     "Price",
+     -91
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     7
+    ]
+   ],
+   "location": "Ostrava 700 30",
+   "distance_km": 135,
+   "posted": "2026-11-15T12:00:00+00:00",
+   "first_seen": "2026-11-15T12:32:36+00:00",
+   "image": "https://www.bazos.cz/img/1t/413/226453413.jpg?t=1796156443",
+   "photo_count": 10,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": false,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -1954,6 +1817,53 @@
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
+   "title": "Technics SL-1210 mk2",
+   "model": "SL-1200/1210 MK2/MK3/MK5",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 1,
+   "price": 46000.0,
+   "currency": "CZK",
+   "price_eur": 1885.4,
+   "reference_eur": 500.0,
+   "deal_pct": -277,
+   "deal_label": "Above market",
+   "score": -260,
+   "score_parts": [
+    [
+     "Price",
+     -277
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -1
+    ]
+   ],
+   "location": "Jihlava 586 01",
+   "distance_km": 270,
+   "posted": "2026-11-27T12:00:00+00:00",
+   "first_seen": "2026-11-27T14:45:42+00:00",
+   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": 5,
    "notes": [],
    "auction": false
   },
@@ -2110,15 +2020,15 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1849.49,
+   "price_eur": 1844.41,
    "reference_eur": 750.0,
-   "deal_pct": -147,
+   "deal_pct": -146,
    "deal_label": "Above market",
-   "score": -130,
+   "score": -129,
    "score_parts": [
     [
      "Price",
-     -147
+     -146
     ],
     [
      "Wish list",
@@ -2143,7 +2053,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 5,
    "notes": [],
    "auction": false
   },
@@ -2157,15 +2067,15 @@
    "tier": 2,
    "price": 180000.0,
    "currency": "CZK",
-   "price_eur": 7397.97,
+   "price_eur": 7377.65,
    "reference_eur": 750.0,
-   "deal_pct": -886,
+   "deal_pct": -884,
    "deal_label": "Above market",
-   "score": -882,
+   "score": -880,
    "score_parts": [
     [
      "Price",
-     -886
+     -884
     ],
     [
      "Wish list",
@@ -2190,7 +2100,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 20,
    "notes": [],
    "auction": false
   },
@@ -2204,15 +2114,15 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1808.39,
+   "price_eur": 1803.43,
    "reference_eur": 750.0,
-   "deal_pct": -141,
+   "deal_pct": -140,
    "deal_label": "Above market",
-   "score": -123,
+   "score": -122,
    "score_parts": [
     [
      "Price",
-     -141
+     -140
     ],
     [
      "Wish list",
@@ -2237,7 +2147,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 5,
    "notes": [],
    "auction": false
   },
@@ -2251,15 +2161,15 @@
    "tier": 2,
    "price": 44900.0,
    "currency": "CZK",
-   "price_eur": 1845.38,
+   "price_eur": 1840.31,
    "reference_eur": 750.0,
-   "deal_pct": -146,
+   "deal_pct": -145,
    "deal_label": "Above market",
-   "score": -142,
+   "score": -141,
    "score_parts": [
     [
      "Price",
-     -146
+     -145
     ],
     [
      "Wish list",
@@ -2284,54 +2194,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
-   "title": "Technics SL-1210 mk2",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 46000.0,
-   "currency": "CZK",
-   "price_eur": 1890.59,
-   "reference_eur": 500.0,
-   "deal_pct": -278,
-   "deal_label": "Above market",
-   "score": -261,
-   "score_parts": [
-    [
-     "Price",
-     -278
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -1
-    ]
-   ],
-   "location": "Jihlava 586 01",
-   "distance_km": 270,
-   "posted": "2026-11-27T12:00:00+00:00",
-   "first_seen": "2026-11-27T14:45:42+00:00",
-   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 5,
    "notes": [],
    "auction": false
   },
@@ -2345,15 +2208,15 @@
    "tier": 2,
    "price": 20000.0,
    "currency": "CZK",
-   "price_eur": 822.0,
+   "price_eur": 819.74,
    "reference_eur": 750.0,
-   "deal_pct": -10,
+   "deal_pct": -9,
    "deal_label": "Fair price",
-   "score": -27,
+   "score": -26,
    "score_parts": [
     [
      "Price",
-     -10
+     -9
     ],
     [
      "Wish list",
@@ -2378,7 +2241,7 @@
    "photo_reason": "Clean studio background, professional lighting, manufacturer image",
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 2,
    "notes": [],
    "auction": false
   }
@@ -2386,20 +2249,20 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
-   "found": 25
-  },
-  {
-   "name": "Bazoš.cz",
-   "ok": 38,
-   "failed": 5,
+   "ok": 42,
+   "failed": 1,
    "found": 23
   },
   {
+   "name": "Bazoš.cz",
+   "ok": 43,
+   "failed": 0,
+   "found": 22
+  },
+  {
    "name": "Kleinanzeigen",
-   "ok": 42,
-   "failed": 1,
+   "ok": 43,
+   "failed": 0,
    "found": 0
   },
   {
