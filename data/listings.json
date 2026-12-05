@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:36:38+00:00",
+ "generated": "2026-12-05T15:26:23+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -552,6 +552,49 @@
   },
   {
    "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198208545/sony-ta-630esd.php",
+   "title": "Sony ta 630esd",
+   "model": "TA-F630ESD",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 320.0,
+   "currency": "EUR",
+   "price_eur": 320.0,
+   "reference_eur": 350.0,
+   "deal_pct": 9,
+   "deal_label": "Good price",
+   "score": 26,
+   "score_parts": [
+    [
+     "Price",
+     9
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Lučenec 986 01",
+   "distance_km": 72,
+   "posted": "2026-12-05T12:00:00+00:00",
+   "first_seen": "2026-12-05T15:26:23+00:00",
+   "image": "https://www.bazos.sk/img/1t/545/198208545.jpg",
+   "photo_count": 10,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "not_made",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/198013586/marantz-model-50-black.php",
    "title": "Marantz Model 50 Black",
    "model": "PM8006",
@@ -994,6 +1037,98 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197793439/zosilnovac-marantz-pm6007.php",
+   "title": "Zosilňovač Marantz PM6007",
+   "model": "PM6007",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 350.0,
+   "currency": "EUR",
+   "price_eur": 350.0,
+   "reference_eur": 330.0,
+   "deal_pct": -6,
+   "deal_label": "Fair price",
+   "score": -2,
+   "score_parts": [
+    [
+     "Price",
+     -6
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Stock photo",
+     -15
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Topoľčany 955 01",
+   "distance_km": 74,
+   "posted": "2026-11-22T12:00:00+00:00",
+   "first_seen": "2026-11-22T22:20:12+00:00",
+   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1795801108",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
+   "remote": "yes",
+   "is_new": false,
+   "price_drop_eur": 20,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/196355834/elac-fs-78.php",
+   "title": "Elac FS 78",
+   "model": "PM6007",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 730.0,
+   "currency": "EUR",
+   "price_eur": 730.0,
+   "reference_eur": 330.0,
+   "deal_pct": -121,
+   "deal_label": "Above market",
+   "score": -104,
+   "score_parts": [
+    [
+     "Price",
+     -121
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Lučenec 986 01",
+   "distance_km": 72,
+   "posted": "2026-10-10T12:00:00+00:00",
+   "first_seen": "2026-10-10T07:13:01+00:00",
+   "image": "https://www.bazos.sk/img/1t/834/196355834.jpg",
+   "photo_count": 7,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "Description mentions a fault, read it first"
+   ],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226806717/zesiovac-marantz-pm6007.php",
    "title": "Zesiovač Marantz PM6007",
@@ -1038,102 +1173,6 @@
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227267600/stereo-receiver-yamaha-r-n803d-cerny.php",
-   "title": "Stereo receiver Yamaha R-N803D černý",
-   "model": "R-N803D",
-   "brand": "Yamaha",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 12000.0,
-   "currency": "CZK",
-   "price_eur": 491.84,
-   "reference_eur": 500.0,
-   "deal_pct": 2,
-   "deal_label": "Fair price",
-   "score": 12,
-   "score_parts": [
-    [
-     "Price",
-     2
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -8
-    ]
-   ],
-   "location": "Praha 6 160 00",
-   "distance_km": 377,
-   "posted": "2026-12-03T12:00:00+00:00",
-   "first_seen": "2026-12-03T14:53:01+00:00",
-   "image": "https://www.bazos.cz/img/1t/600/227267600.jpg",
-   "photo_count": 3,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": 1,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197598565/predam-pioneer-vsx-922-k.php",
-   "title": "Predam Pioneer VSX-922-K",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 120.0,
-   "currency": "EUR",
-   "price_eur": 120.0,
-   "reference_eur": 400.0,
-   "deal_pct": 70,
-   "deal_label": "Great price",
-   "score": 99,
-   "score_parts": [
-    [
-     "Price",
-     70
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Tvrdošín 027 44",
-   "distance_km": 73,
-   "posted": "2026-11-16T12:00:00+00:00",
-   "first_seen": "2026-11-17T21:13:50+00:00",
-   "image": "https://www.bazos.sk/img/1t/565/197598565.jpg?t=1794920751",
-   "photo_count": 7,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
    "auction": false
   },
   {
@@ -1728,53 +1767,6 @@
   },
   {
    "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198126426/na-predaj-technics-sl-1210mk2.php",
-   "title": "NA PREDAJ TECHNICS SL 1210MK2",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 490.0,
-   "currency": "EUR",
-   "price_eur": 490.0,
-   "reference_eur": 500.0,
-   "deal_pct": 2,
-   "deal_label": "Fair price",
-   "score": 28,
-   "score_parts": [
-    [
-     "Price",
-     2
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     8
-    ]
-   ],
-   "location": "Trnava 917 01",
-   "distance_km": 121,
-   "posted": "2026-12-02T12:00:00+00:00",
-   "first_seen": "2026-12-03T14:53:01+00:00",
-   "image": "https://www.bazos.sk/img/1t/426/198126426.jpg",
-   "photo_count": 3,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
    "url": "https://hudba.bazos.sk/inzerat/196763210/2-x-technics-sl-1210-mk5.php",
    "title": "2 x TECHNICS SL-1210 MK5",
    "model": "SL-1200/1210 MK2/MK3/MK5",
@@ -2153,53 +2145,6 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/224730921/technics-sl-1200m7ger-55th-anniversary-red-novy-sealed.php",
-   "title": "Technics SL-1200M7GER 55th Anniversary RED – NOVÝ SEALED",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 44900.0,
-   "currency": "CZK",
-   "price_eur": 1840.31,
-   "reference_eur": 750.0,
-   "deal_pct": -145,
-   "deal_label": "Above market",
-   "score": -141,
-   "score_parts": [
-    [
-     "Price",
-     -145
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 10 100 00",
-   "distance_km": 368,
-   "posted": "2026-10-06T12:00:00+00:00",
-   "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.cz/img/1t/921/224730921.jpg",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": 5,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/225994988/gramofon-technics-primy-nahon-rozbaleny.php",
    "title": "Gramofon technics přímý náhon rozbalený sl 1210 mk7",
    "model": "SL-1200/1210 MK7",
@@ -2249,15 +2194,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
-   "found": 23
+   "ok": 41,
+   "failed": 2,
+   "found": 24
   },
   {
    "name": "Bazoš.cz",
-   "ok": 43,
-   "failed": 0,
-   "found": 22
+   "ok": 40,
+   "failed": 3,
+   "found": 20
   },
   {
    "name": "Kleinanzeigen",
