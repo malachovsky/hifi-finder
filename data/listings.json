@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:26:23+00:00",
+ "generated": "2026-12-05T23:55:55+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -458,57 +458,6 @@
   },
   {
    "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197691419/sony-ta-fa30es-spickovy-zosilnovac-zo-serie-es-bez-do.php",
-   "title": "Sony TA-FA30ES – špičkový zosilňovač zo série ES (bez DO",
-   "model": "TA-FA30ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 345.0,
-   "currency": "EUR",
-   "price_eur": 345.0,
-   "reference_eur": 370.0,
-   "deal_pct": 7,
-   "deal_label": "Good price",
-   "score": 21,
-   "score_parts": [
-    [
-     "Price",
-     7
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "No remote",
-     -8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Levice 934 05",
-   "distance_km": 71,
-   "posted": "2026-11-19T12:00:00+00:00",
-   "first_seen": "2026-11-19T23:26:09+00:00",
-   "image": "https://www.bazos.sk/img/1t/419/197691419.jpg",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "no",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/196865833/sony-ta-f630esd-esprit.php",
    "title": "High-end zosilnovac Sony TA-F630ESD",
    "model": "TA-F630ESD",
@@ -588,7 +537,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "not_made",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -888,57 +837,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197751523/marantz-pm7000n.php",
-   "title": "MARANTZ PM7000N",
-   "model": "PM7000N",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 545.0,
-   "currency": "EUR",
-   "price_eur": 545.0,
-   "reference_eur": 450.0,
-   "deal_pct": -21,
-   "deal_label": "Above market",
-   "score": 18,
-   "score_parts": [
-    [
-     "Price",
-     -21
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     13
-    ]
-   ],
-   "location": "Martin 036 01",
-   "distance_km": 40,
-   "posted": "2026-11-21T12:00:00+00:00",
-   "first_seen": "2026-11-21T13:15:48+00:00",
-   "image": "https://www.bazos.sk/img/1t/523/197751523.jpg?t=1795383231",
-   "photo_count": 7,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 4,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226571144/integrovany-zesilovac-marantz-pm7000.php",
    "title": "Integrovaný zesilovač Marantz PM7000",
@@ -1172,6 +1070,53 @@
    "remote": "yes",
    "is_new": false,
    "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227267600/stereo-receiver-yamaha-r-n803d-cerny.php",
+   "title": "Stereo receiver Yamaha R-N803D černý",
+   "model": "R-N803D",
+   "brand": "Yamaha",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 12000.0,
+   "currency": "CZK",
+   "price_eur": 491.84,
+   "reference_eur": 500.0,
+   "deal_pct": 2,
+   "deal_label": "Fair price",
+   "score": 12,
+   "score_parts": [
+    [
+     "Price",
+     2
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -8
+    ]
+   ],
+   "location": "Praha 6 160 00",
+   "distance_km": 377,
+   "posted": "2026-12-03T12:00:00+00:00",
+   "first_seen": "2026-12-03T14:53:01+00:00",
+   "image": "https://www.bazos.cz/img/1t/600/227267600.jpg",
+   "photo_count": 3,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -1814,6 +1759,55 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/227366286/technics-sl1210-m3d-ultimate.php",
+   "title": "Technics SL1210 M3D Ultimate",
+   "model": "SL-1200/1210 MK3D/MK4/MK6",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": null,
+   "currency": "CZK",
+   "price_eur": null,
+   "reference_eur": 500.0,
+   "deal_pct": null,
+   "deal_label": null,
+   "score": -1,
+   "score_parts": [
+    [
+     "Price unknown",
+     -15
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Brno venkov 664 91",
+   "distance_km": 207,
+   "posted": "2026-12-05T12:00:00+00:00",
+   "first_seen": "2026-12-05T23:55:55+00:00",
+   "image": "https://www.bazos.cz/img/1t/286/227366286.jpg?t=1796490806",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [
+    "No price given"
+   ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
    "title": "Technics SL-1210 mk2",
    "model": "SL-1200/1210 MK2/MK3/MK5",
@@ -2196,13 +2190,13 @@
    "name": "Bazoš.sk",
    "ok": 41,
    "failed": 2,
-   "found": 24
+   "found": 22
   },
   {
    "name": "Bazoš.cz",
-   "ok": 40,
-   "failed": 3,
-   "found": 20
+   "ok": 43,
+   "failed": 0,
+   "found": 22
   },
   {
    "name": "Kleinanzeigen",
