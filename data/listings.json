@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:55:55+00:00",
+ "generated": "2026-12-06T15:29:09+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -448,6 +448,57 @@
    "first_seen": "2026-11-25T15:20:55+00:00",
    "image": "https://www.bazos.sk/img/1t/551/197893551.jpg?t=1796409384",
    "photo_count": 1,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "no",
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197691419/sony-ta-fa30es-spickovy-zosilnovac-zo-serie-es-bez-do.php",
+   "title": "Sony TA-FA30ES – špičkový zosilňovač zo série ES (bez DO",
+   "model": "TA-FA30ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 345.0,
+   "currency": "EUR",
+   "price_eur": 345.0,
+   "reference_eur": 370.0,
+   "deal_pct": 7,
+   "deal_label": "Good price",
+   "score": 21,
+   "score_parts": [
+    [
+     "Price",
+     7
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "No remote",
+     -8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Levice 934 05",
+   "distance_km": 71,
+   "posted": "2026-11-19T12:00:00+00:00",
+   "first_seen": "2026-11-19T23:26:09+00:00",
+   "image": "https://www.bazos.sk/img/1t/419/197691419.jpg",
+   "photo_count": 4,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "no",
@@ -1799,7 +1850,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [
     "No price given"
@@ -2188,14 +2239,14 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
-   "found": 22
+   "ok": 42,
+   "failed": 1,
+   "found": 23
   },
   {
    "name": "Bazoš.cz",
-   "ok": 43,
-   "failed": 0,
+   "ok": 42,
+   "failed": 1,
    "found": 22
   },
   {
