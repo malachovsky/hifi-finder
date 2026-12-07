@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:01:58+00:00",
+ "generated": "2026-12-07T18:56:11+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -66,59 +66,6 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226963998/spickova-hi-fi-sestava-sony-ta-f770es-champagne-repro-asw.php",
-   "title": "Špičková Hi-Fi sestava: Sony TA-F770ES Champagne + repro ASW",
-   "model": "TA-F770ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 23500.0,
-   "currency": "CZK",
-   "price_eur": 963.19,
-   "reference_eur": 700.0,
-   "deal_pct": -38,
-   "deal_label": "Above market",
-   "score": -29,
-   "score_parts": [
-    [
-     "Price",
-     -38
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -10
-    ]
-   ],
-   "location": "Děčín 407 22",
-   "distance_km": 413,
-   "posted": "2026-12-03T12:00:00+00:00",
-   "first_seen": "2026-11-26T14:47:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/998/226963998.jpg?t=1795681001",
-   "photo_count": 11,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 3,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226961838/sony-ta-f770es-champagne-sberatelsky-stav-lestene-drevo.php",
    "title": "Sony TA-F770ES Champagne – sběratelský stav, leštěné dřevo,",
    "model": "TA-F770ES",
@@ -127,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 758.26,
+   "price_eur": 758.6,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -164,53 +111,6 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 2,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197992635/sony-ta-f670es-high-end-stereo-zosilnovac-2-100-w.php",
-   "title": "Sony TA-F670ES – High-End stereo zosilňovač – 2× 100 W",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 329.0,
-   "currency": "EUR",
-   "price_eur": 329.0,
-   "reference_eur": 550.0,
-   "deal_pct": 40,
-   "deal_label": "Great price",
-   "score": 62,
-   "score_parts": [
-    [
-     "Price",
-     40
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Levice 935 22",
-   "distance_km": 65,
-   "posted": "2026-11-28T12:00:00+00:00",
-   "first_seen": "2026-11-28T13:57:07+00:00",
-   "image": "https://www.bazos.sk/img/1t/635/197992635.jpg?t=1796242679",
-   "photo_count": 3,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -225,7 +125,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 348.39,
+   "price_eur": 348.55,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -272,7 +172,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 401.67,
+   "price_eur": 401.85,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -305,7 +205,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -319,7 +219,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 348.39,
+   "price_eur": 348.55,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -346,6 +246,53 @@
    "photo_count": 6,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197992635/sony-ta-f670es-high-end-stereo-zosilnovac-2-100-w.php",
+   "title": "Sony TA-F670ES – High-End stereo zosilňovač – 2× 100 W",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 329.0,
+   "currency": "EUR",
+   "price_eur": 329.0,
+   "reference_eur": 550.0,
+   "deal_pct": 40,
+   "deal_label": "Great price",
+   "score": 62,
+   "score_parts": [
+    [
+     "Price",
+     40
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Levice 935 22",
+   "distance_km": 65,
+   "posted": "2026-11-28T12:00:00+00:00",
+   "first_seen": "2026-11-28T13:57:07+00:00",
+   "image": "https://www.bazos.sk/img/1t/635/197992635.jpg?t=1796242679",
+   "photo_count": 3,
+   "photo_kind": "own",
+   "photo_reason": null,
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -695,17 +642,17 @@
    "brand": "Marantz",
    "category": "Amplifier",
    "tier": 2,
-   "price": 27900.0,
+   "price": 25900.0,
    "currency": "CZK",
-   "price_eur": 1143.54,
+   "price_eur": 1062.04,
    "reference_eur": 600.0,
-   "deal_pct": -91,
+   "deal_pct": -77,
    "deal_label": "Above market",
-   "score": -102,
+   "score": -88,
    "score_parts": [
     [
      "Price",
-     -91
+     -77
     ],
     [
      "Wish list",
@@ -724,13 +671,13 @@
    "distance_km": 270,
    "posted": "2026-11-27T12:00:00+00:00",
    "first_seen": "2026-11-27T14:45:42+00:00",
-   "image": "https://www.bazos.cz/img/1t/603/227020603.jpg",
+   "image": "https://www.bazos.cz/img/1t/603/227020603.jpg?t=1796655390",
    "photo_count": 4,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 3,
+   "price_drop_eur": 82,
    "notes": [],
    "auction": false
   },
@@ -744,7 +691,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1065.62,
+   "price_eur": 1066.1,
    "reference_eur": 600.0,
    "deal_pct": -78,
    "deal_label": "Above market",
@@ -781,7 +728,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 3,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -897,7 +844,7 @@
    "tier": 2,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 368.88,
+   "price_eur": 369.05,
    "reference_eur": 300.0,
    "deal_pct": -23,
    "deal_label": "Above market",
@@ -934,7 +881,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -948,7 +895,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 409.87,
+   "price_eur": 410.05,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -981,7 +928,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -1087,7 +1034,7 @@
    "tier": 3,
    "price": 8600.0,
    "currency": "CZK",
-   "price_eur": 352.49,
+   "price_eur": 352.65,
    "reference_eur": 330.0,
    "deal_pct": -7,
    "deal_label": "Fair price",
@@ -1134,7 +1081,7 @@
    "tier": 1,
    "price": 12000.0,
    "currency": "CZK",
-   "price_eur": 491.84,
+   "price_eur": 492.07,
    "reference_eur": 500.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1167,61 +1114,8 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197149480/hi-res-zosilnovac-denon-dra-800h-premium-silver.php",
-   "title": "Hi-Res zosilňovač Denon DRA-800H Premium Silver.",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 320.0,
-   "currency": "EUR",
-   "price_eur": 320.0,
-   "reference_eur": 400.0,
-   "deal_pct": 20,
-   "deal_label": "Good price",
-   "score": 37,
-   "score_parts": [
-    [
-     "Price",
-     20
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Stock photo",
-     -15
-    ],
-    [
-     "Distance",
-     12
-    ]
-   ],
-   "location": "Liptovský Mikuláš 033 01",
-   "distance_km": 54,
-   "posted": "2026-11-03T12:00:00+00:00",
-   "first_seen": "2026-11-17T21:13:50+00:00",
-   "image": "https://www.bazos.sk/img/1t/480/197149480.jpg?t=1795952011",
-   "photo_count": 19,
-   "photo_kind": "stock",
-   "photo_reason": "Professional studio lighting, clean white background, perfect reflection",
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 60,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
    "auction": false
   },
   {
@@ -1279,7 +1173,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 368.47,
+   "price_eur": 368.64,
    "reference_eur": 120.0,
    "deal_pct": -207,
    "deal_label": "Above market",
@@ -1312,7 +1206,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -1326,7 +1220,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 245.51,
+   "price_eur": 245.62,
    "reference_eur": 120.0,
    "deal_pct": -105,
    "deal_label": "Above market",
@@ -1377,7 +1271,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 348.39,
+   "price_eur": 348.55,
    "reference_eur": 120.0,
    "deal_pct": -190,
    "deal_label": "Above market",
@@ -1567,6 +1461,57 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227443246/tape-deck-yamaha-kx-393.php",
+   "title": "Tape deck YAMAHA KX-393",
+   "model": "KX-390 / KX-393",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 2550.0,
+   "currency": "CZK",
+   "price_eur": 104.56,
+   "reference_eur": 100.0,
+   "deal_pct": -5,
+   "deal_label": "Fair price",
+   "score": 13,
+   "score_parts": [
+    [
+     "Price",
+     -5
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -1
+    ]
+   ],
+   "location": "Jihlava 588 13",
+   "distance_km": 262,
+   "posted": "2026-12-07T12:00:00+00:00",
+   "first_seen": "2026-12-07T18:56:11+00:00",
+   "image": "https://www.bazos.cz/img/1t/246/227443246.jpg",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226718613/yamaha-kx-393-stereo-kazetovy-magnetofon.php",
    "title": "Yamaha KX-393 – stereo kazetový magnetofon",
    "model": "KX-390 / KX-393",
@@ -1575,7 +1520,7 @@
    "tier": 2,
    "price": 2290.0,
    "currency": "CZK",
-   "price_eur": 93.86,
+   "price_eur": 93.9,
    "reference_eur": 100.0,
    "deal_pct": 6,
    "deal_label": "Good price",
@@ -1673,7 +1618,7 @@
    "tier": 1,
    "price": 6999.0,
    "currency": "CZK",
-   "price_eur": 286.87,
+   "price_eur": 287.0,
    "reference_eur": 150.0,
    "deal_pct": -91,
    "deal_label": "Above market",
@@ -1810,6 +1755,53 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227451765/technics-sl-1210-mk7-par.php",
+   "title": "Technics SL-1210 MK7 pár",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 24000.0,
+   "currency": "CZK",
+   "price_eur": 984.13,
+   "reference_eur": 750.0,
+   "deal_pct": -31,
+   "deal_label": "Above market",
+   "score": -29,
+   "score_parts": [
+    [
+     "Price",
+     -31
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -9
+    ]
+   ],
+   "location": "Děčín 407 47",
+   "distance_km": 404,
+   "posted": "2026-12-07T12:00:00+00:00",
+   "first_seen": "2026-12-07T18:56:11+00:00",
+   "image": "https://www.bazos.cz/img/1t/765/227451765.jpg?t=1796661715",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://hudba.bazos.cz/inzerat/227366286/technics-sl1210-m3d-ultimate.php",
    "title": "Technics SL1210 M3D Ultimate",
    "model": "SL-1200/1210 MK3D/MK4/MK6",
@@ -1867,7 +1859,7 @@
    "tier": 1,
    "price": 46000.0,
    "currency": "CZK",
-   "price_eur": 1885.4,
+   "price_eur": 1886.25,
    "reference_eur": 500.0,
    "deal_pct": -277,
    "deal_label": "Above market",
@@ -1900,7 +1892,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 5,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -2057,7 +2049,7 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1844.41,
+   "price_eur": 1845.25,
    "reference_eur": 750.0,
    "deal_pct": -146,
    "deal_label": "Above market",
@@ -2090,7 +2082,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 5,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -2104,7 +2096,7 @@
    "tier": 2,
    "price": 180000.0,
    "currency": "CZK",
-   "price_eur": 7377.65,
+   "price_eur": 7380.98,
    "reference_eur": 750.0,
    "deal_pct": -884,
    "deal_label": "Above market",
@@ -2137,7 +2129,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 20,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -2151,15 +2143,15 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1803.43,
+   "price_eur": 1804.24,
    "reference_eur": 750.0,
-   "deal_pct": -140,
+   "deal_pct": -141,
    "deal_label": "Above market",
-   "score": -122,
+   "score": -123,
    "score_parts": [
     [
      "Price",
-     -140
+     -141
     ],
     [
      "Wish list",
@@ -2184,7 +2176,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 5,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -2198,7 +2190,7 @@
    "tier": 2,
    "price": 20000.0,
    "currency": "CZK",
-   "price_eur": 819.74,
+   "price_eur": 820.11,
    "reference_eur": 750.0,
    "deal_pct": -9,
    "deal_label": "Fair price",
@@ -2231,7 +2223,7 @@
    "photo_reason": "Clean studio background, professional lighting, manufacturer image",
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 2,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   }
@@ -2239,15 +2231,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
-   "found": 23
+   "ok": 41,
+   "failed": 2,
+   "found": 22
   },
   {
    "name": "Bazoš.cz",
    "ok": 43,
    "failed": 0,
-   "found": 22
+   "found": 23
   },
   {
    "name": "Kleinanzeigen",
