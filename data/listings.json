@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:58:37+00:00",
+ "generated": "2026-12-09T03:36:48+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -1117,7 +1117,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1756,7 +1756,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2339,8 +2339,8 @@
   },
   {
    "name": "Bazoš.cz",
-   "ok": 43,
-   "failed": 0,
+   "ok": 42,
+   "failed": 1,
    "found": 24
   },
   {
