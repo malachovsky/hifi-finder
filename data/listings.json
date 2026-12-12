@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:09:40+00:00",
+ "generated": "2026-12-12T21:54:14+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -301,6 +301,57 @@
   },
   {
    "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198447190/sony-ta-fa50es.php",
+   "title": "SONY TA-FA50ES",
+   "model": "TA-FA50ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 1000.0,
+   "currency": "EUR",
+   "price_eur": 1000.0,
+   "reference_eur": 450.0,
+   "deal_pct": -122,
+   "deal_label": "Above market",
+   "score": -117,
+   "score_parts": [
+    [
+     "Price",
+     -122
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Stock photo",
+     -15
+    ],
+    [
+     "Distance",
+     7
+    ]
+   ],
+   "location": "Košice-okolie 044 02",
+   "distance_km": 128,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.sk/img/1t/190/198447190.jpg?t=1797077396",
+   "photo_count": 10,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
+   "remote": "yes",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/197613075/sony-es.php",
    "title": "Sony es",
    "model": "TA-FA50ES",
@@ -350,6 +401,57 @@
    "notes": [
     "No price given"
    ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227659123/sony-ta-fa50es.php",
+   "title": "SONY TA-FA50ES",
+   "model": "TA-FA50ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 24500.0,
+   "currency": "CZK",
+   "price_eur": 1000.2,
+   "reference_eur": 450.0,
+   "deal_pct": -122,
+   "deal_label": "Above market",
+   "score": -110,
+   "score_parts": [
+    [
+     "Price",
+     -122
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Stock photo",
+     -15
+    ],
+    [
+     "Distance",
+     14
+    ]
+   ],
+   "location": "Slovensko 987 65",
+   "distance_km": 18,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.cz/img/1t/123/227659123.jpg",
+   "photo_count": 10,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
+   "remote": "yes",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
    "auction": false
   },
   {
@@ -778,7 +880,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -867,7 +969,7 @@
    "distance_km": 74,
    "posted": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797015987",
+   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797036014",
    "photo_count": 6,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
@@ -1008,7 +1110,7 @@
    "distance_km": 18,
    "posted": "2026-11-22T12:00:00+00:00",
    "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.cz/img/1t/717/226806717.jpg?t=1795801200",
+   "image": "https://www.bazos.cz/img/1t/717/226806717.jpg?t=1797035888",
    "photo_count": 6,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
@@ -1067,59 +1169,6 @@
    "is_new": false,
    "price_drop_eur": 20,
    "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198286746/stereo-receiver-yamaha-r-n803d-top-stav.php",
-   "title": "Stereo receiver Yamaha R-N803D Top stav",
-   "model": "R-N803D",
-   "brand": "Yamaha",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 600.0,
-   "currency": "EUR",
-   "price_eur": 600.0,
-   "reference_eur": 500.0,
-   "deal_pct": -20,
-   "deal_label": "Above market",
-   "score": 11,
-   "score_parts": [
-    [
-     "Price",
-     -20
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     5
-    ]
-   ],
-   "location": "Bratislava 811 05",
-   "distance_km": 164,
-   "posted": "2026-12-07T12:00:00+00:00",
-   "first_seen": "2026-12-09T20:25:42+00:00",
-   "image": "https://www.bazos.sk/img/1t/746/198286746.jpg?t=1796822228",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
    "auction": false
   },
   {
@@ -1218,6 +1267,53 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227655343/stereo-receiver-denon-dra-800h.php",
+   "title": "Stereo receiver Denon DRA-800H",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 9000.0,
+   "currency": "CZK",
+   "price_eur": 367.42,
+   "reference_eur": 400.0,
+   "deal_pct": 8,
+   "deal_label": "Good price",
+   "score": 21,
+   "score_parts": [
+    [
+     "Price",
+     8
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Distance",
+     -7
+    ]
+   ],
+   "location": "Praha 9 193 00",
+   "distance_km": 361,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.cz/img/1t/343/227655343.jpg",
+   "photo_count": 1,
+   "photo_kind": "single",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/225511329/sony-cdp-x333es-a-cdp-x222es.php",
    "title": "Sony CDP-X333ES a CDP-X222ES",
    "model": "CDP-X333ES",
@@ -1259,6 +1355,206 @@
    "notes": [
     "Sold together with other items, price covers the set"
    ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/226556185/sony-cdp-x222es-legenda-zlate-ery-hi-fi-trida-zaruka-6m.php",
+   "title": "Sony CDP-X222ES Legenda zlaté éry Hi-Fi třída – Záruka 6M",
+   "model": "CDP-X222ES",
+   "brand": "Sony",
+   "category": "CD player",
+   "tier": 2,
+   "price": 8990.0,
+   "currency": "CZK",
+   "price_eur": 367.01,
+   "reference_eur": 120.0,
+   "deal_pct": -206,
+   "deal_label": "Above market",
+   "score": -196,
+   "score_parts": [
+    [
+     "Price",
+     -206
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -1
+    ]
+   ],
+   "location": "Jihlava 588 32",
+   "distance_km": 262,
+   "posted": "2026-11-17T12:00:00+00:00",
+   "first_seen": "2026-11-17T14:10:05+00:00",
+   "image": "https://www.bazos.cz/img/1t/185/226556185.jpg",
+   "photo_count": 8,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/225973394/sony-esprit-sestava-ta-f730escdp-x222esdost-s730es.php",
+   "title": "SONY ESPRIT CDP-X222ES+DO",
+   "model": "CDP-X222ES",
+   "brand": "Sony",
+   "category": "CD player",
+   "tier": 2,
+   "price": 5990.0,
+   "currency": "CZK",
+   "price_eur": 244.54,
+   "reference_eur": 120.0,
+   "deal_pct": -104,
+   "deal_label": "Above market",
+   "score": -93,
+   "score_parts": [
+    [
+     "Price",
+     -104
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -8
+    ]
+   ],
+   "location": "Praha 6 160 00",
+   "distance_km": 377,
+   "posted": "2026-11-04T12:00:00+00:00",
+   "first_seen": "2026-11-04T12:48:54+00:00",
+   "image": "https://www.bazos.cz/img/1t/394/225973394.jpg",
+   "photo_count": 9,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/225687649/sony-cdp-x222es-plne-funkcni-espritovyy-cd-prehravac.php",
+   "title": "SONY CDP-X222ES, plně funkční espritovyý CD přehrávač",
+   "model": "CDP-X222ES",
+   "brand": "Sony",
+   "category": "CD player",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 347.01,
+   "reference_eur": 120.0,
+   "deal_pct": -189,
+   "deal_label": "Above market",
+   "score": -183,
+   "score_parts": [
+    [
+     "Price",
+     -189
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "No remote",
+     -8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Brno 602 00",
+   "distance_km": 193,
+   "posted": "2026-10-28T12:00:00+00:00",
+   "first_seen": "2026-10-28T21:31:51+00:00",
+   "image": "https://www.bazos.cz/img/1t/649/225687649.jpg?t=1793186366",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "no",
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198447140/Zostava-YAMAHA-Hifi-domace-kino.php",
+   "title": "Zostava YAMAHA Hifi -domáce kino",
+   "model": "KX-390 / KX-393",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 590.0,
+   "currency": "EUR",
+   "price_eur": 590.0,
+   "reference_eur": 100.0,
+   "deal_pct": -490,
+   "deal_label": "Above market",
+   "score": -466,
+   "score_parts": [
+    [
+     "Price",
+     -490
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     5
+    ]
+   ],
+   "location": "Bratislava 851 01",
+   "distance_km": 165,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.sk/img/1t/140/198447140.jpg",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
    "auction": false
   },
   {
@@ -1311,53 +1607,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197434101/kazetovy-radiomagnetofon-so-zarukou.php",
-   "title": "Kazetový magnetofón so zárukou",
-   "model": "DRM-540 / DRM-550",
-   "brand": "Denon",
-   "category": "Tape deck",
-   "tier": 2,
-   "price": 99.0,
-   "currency": "EUR",
-   "price_eur": 99.0,
-   "reference_eur": 100.0,
-   "deal_pct": 1,
-   "deal_label": "Fair price",
-   "score": 25,
-   "score_parts": [
-    [
-     "Price",
-     1
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     13
-    ]
-   ],
-   "location": "Banská Štiavnica 969 01",
-   "distance_km": 36,
-   "posted": "2026-11-12T12:00:00+00:00",
-   "first_seen": "2026-11-12T13:34:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1796380860",
-   "photo_count": 1,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227635361/yamaha-kx-393-stereo-kazetovy-magnetofon.php",
    "title": "Yamaha KX-393 – stereo kazetový magnetofon",
@@ -1399,7 +1648,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1507,6 +1756,53 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197434101/kazetovy-radiomagnetofon-so-zarukou.php",
+   "title": "Kazetový magnetofón so zárukou",
+   "model": "DRM-540 / DRM-550",
+   "brand": "Denon",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 99.0,
+   "currency": "EUR",
+   "price_eur": 99.0,
+   "reference_eur": 100.0,
+   "deal_pct": 1,
+   "deal_label": "Fair price",
+   "score": 25,
+   "score_parts": [
+    [
+     "Price",
+     1
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     13
+    ]
+   ],
+   "location": "Banská Štiavnica 969 01",
+   "distance_km": 36,
+   "posted": "2026-11-12T12:00:00+00:00",
+   "first_seen": "2026-11-12T13:34:22+00:00",
+   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1797101291",
+   "photo_count": 1,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227504314/denon-rcd-100drm-550.php",
    "title": "DENON RCD-100,DRM-550",
@@ -1605,6 +1901,53 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://hudba.bazos.sk/inzerat/196763210/2-x-technics-sl-1210-mk5.php",
+   "title": "2 x TECHNICS SL-1210 MK5",
+   "model": "SL-1200/1210 MK2/MK3/MK5",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 1,
+   "price": 3000.0,
+   "currency": "EUR",
+   "price_eur": 3000.0,
+   "reference_eur": 500.0,
+   "deal_pct": -500,
+   "deal_label": "Above market",
+   "score": -474,
+   "score_parts": [
+    [
+     "Price",
+     -500
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     8
+    ]
+   ],
+   "location": "Galanta 925 01",
+   "distance_km": 122,
+   "posted": "2026-10-22T12:00:00+00:00",
+   "first_seen": "2026-11-01T10:49:22+00:00",
+   "image": "https://www.bazos.sk/img/1t/210/196763210.jpg?t=1793466496",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://hudba.bazos.cz/inzerat/227366286/technics-sl1210-m3d-ultimate.php",
    "title": "Technics SL1210 M3D Ultimate",
@@ -1661,17 +2004,17 @@
    "brand": "Technics",
    "category": "Turntable",
    "tier": 1,
-   "price": 46000.0,
+   "price": 47500.0,
    "currency": "CZK",
-   "price_eur": 1877.93,
+   "price_eur": 1939.17,
    "reference_eur": 500.0,
-   "deal_pct": -276,
+   "deal_pct": -288,
    "deal_label": "Above market",
-   "score": -259,
+   "score": -271,
    "score_parts": [
     [
      "Price",
-     -276
+     -288
     ],
     [
      "Wish list",
@@ -1690,13 +2033,13 @@
    "distance_km": 270,
    "posted": "2026-11-27T12:00:00+00:00",
    "first_seen": "2026-11-27T14:45:42+00:00",
-   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg",
+   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg?t=1797092663",
    "photo_count": 6,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 2,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -1938,53 +2281,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://hudba.bazos.sk/inzerat/196763210/2-x-technics-sl-1210-mk5.php",
-   "title": "2 x TECHNICS SL-1210 MK5",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 3000.0,
-   "currency": "EUR",
-   "price_eur": 3000.0,
-   "reference_eur": 500.0,
-   "deal_pct": -500,
-   "deal_label": "Above market",
-   "score": -474,
-   "score_parts": [
-    [
-     "Price",
-     -500
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     8
-    ]
-   ],
-   "location": "Galanta 925 01",
-   "distance_km": 122,
-   "posted": "2026-10-22T12:00:00+00:00",
-   "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/210/196763210.jpg?t=1793466496",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/225994988/gramofon-technics-primy-nahon-rozbaleny.php",
    "title": "Gramofon technics přímý náhon rozbalený sl 1210 mk7",
@@ -2073,7 +2369,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2084,13 +2380,13 @@
    "name": "Bazoš.sk",
    "ok": 42,
    "failed": 1,
-   "found": 22
+   "found": 23
   },
   {
    "name": "Bazoš.cz",
-   "ok": 42,
-   "failed": 1,
-   "found": 20
+   "ok": 41,
+   "failed": 2,
+   "found": 25
   },
   {
    "name": "Kleinanzeigen",
