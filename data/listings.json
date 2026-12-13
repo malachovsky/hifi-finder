@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:54:14+00:00",
+ "generated": "2026-12-13T21:12:26+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -340,12 +340,12 @@
    "distance_km": 128,
    "posted": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12T21:54:14+00:00",
-   "image": "https://www.bazos.sk/img/1t/190/198447190.jpg?t=1797077396",
+   "image": "https://www.bazos.sk/img/1t/190/198447190.jpg?t=1797159975",
    "photo_count": 10,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -444,12 +444,12 @@
    "distance_km": 18,
    "posted": "2026-12-12T12:00:00+00:00",
    "first_seen": "2026-12-12T21:54:14+00:00",
-   "image": "https://www.bazos.cz/img/1t/123/227659123.jpg",
+   "image": "https://www.bazos.cz/img/1t/123/227659123.jpg?t=1797159931",
    "photo_count": 10,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -967,7 +967,7 @@
    ],
    "location": "Topoľčany 955 01",
    "distance_km": 74,
-   "posted": "2026-12-12T12:00:00+00:00",
+   "posted": "2026-12-13T12:00:00+00:00",
    "first_seen": "2026-11-22T22:20:12+00:00",
    "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797036014",
    "photo_count": 6,
@@ -1206,7 +1206,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-12T12:00:00+00:00",
+   "posted": "2026-12-13T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1796926983",
    "photo_count": 5,
@@ -1253,7 +1253,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-12T12:00:00+00:00",
+   "posted": "2026-12-13T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1796926934",
    "photo_count": 4,
@@ -1307,7 +1307,7 @@
    "photo_kind": "single",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1552,7 +1552,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1804,7 +1804,7 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227504314/denon-rcd-100drm-550.php",
+   "url": "https://elektro.bazos.cz/inzerat/227690838/denon-rcd-100drm-550.php",
    "title": "DENON RCD-100,DRM-550",
    "model": "DRM-540 / DRM-550",
    "brand": "Denon",
@@ -1841,14 +1841,14 @@
    ],
    "location": "Praha 10 101 00",
    "distance_km": 369,
-   "posted": "2026-12-08T12:00:00+00:00",
-   "first_seen": "2026-12-08T17:58:37+00:00",
-   "image": "https://www.bazos.cz/img/1t/314/227504314.jpg",
+   "posted": "2026-12-13T12:00:00+00:00",
+   "first_seen": "2026-12-13T21:12:26+00:00",
+   "image": "https://www.bazos.cz/img/1t/838/227690838.jpg",
    "photo_count": 7,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": false,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2188,53 +2188,6 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227093774/vyjimecna-hifi-sestava-kompletni-i-jednotlive.php",
-   "title": "Výjimečná HIFI sestava (kompletní i jednotlivě)",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 180000.0,
-   "currency": "CZK",
-   "price_eur": 7348.44,
-   "reference_eur": 750.0,
-   "deal_pct": -880,
-   "deal_label": "Above market",
-   "score": -876,
-   "score_parts": [
-    [
-     "Price",
-     -880
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Jablonec nad Nisou 466 04",
-   "distance_km": 362,
-   "posted": "2026-11-29T12:00:00+00:00",
-   "first_seen": "2026-11-29T13:59:00+00:00",
-   "image": "https://www.bazos.cz/img/1t/774/227093774.jpg",
-   "photo_count": 9,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 6,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226623887/gramofony-technics-sl1200mk7.php",
    "title": "Gramofony Technics SL1200MK7",
    "model": "SL-1200/1210 MK7",
@@ -2378,15 +2331,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
+   "ok": 43,
+   "failed": 0,
    "found": 23
   },
   {
    "name": "Bazoš.cz",
    "ok": 41,
    "failed": 2,
-   "found": 25
+   "found": 24
   },
   {
    "name": "Kleinanzeigen",
