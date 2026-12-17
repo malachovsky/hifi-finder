@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:54:29+00:00",
+ "generated": "2026-12-17T12:43:59+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -633,7 +633,7 @@
    "photo_kind": "single",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1695,6 +1695,106 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198447140/Zostava-YAMAHA-Hifi-domace-kino.php",
+   "title": "Zostava YAMAHA Hifi -domáce kino",
+   "model": "KX-390 / KX-393",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 590.0,
+   "currency": "EUR",
+   "price_eur": 590.0,
+   "reference_eur": 100.0,
+   "deal_pct": -490,
+   "deal_label": "Above market",
+   "score": -466,
+   "score_parts": [
+    [
+     "Price",
+     -490
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     5
+    ]
+   ],
+   "location": "Bratislava 851 01",
+   "distance_km": 165,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.sk/img/1t/140/198447140.jpg",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197885539/yamaha-kx-390-tape-deck-mint-excelent.php",
+   "title": "Yamaha KX-390 Tape Deck MINT / EXCELENT",
+   "model": "KX-390 / KX-393",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 1.0,
+   "currency": "EUR",
+   "price_eur": 1.0,
+   "reference_eur": 100.0,
+   "deal_pct": null,
+   "deal_label": null,
+   "score": 1,
+   "score_parts": [
+    [
+     "Price unknown",
+     -15
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     5
+    ]
+   ],
+   "location": "Bratislava 841 05",
+   "distance_km": 167,
+   "posted": "2026-11-25T12:00:00+00:00",
+   "first_seen": "2026-11-25T15:20:55+00:00",
+   "image": "https://www.bazos.sk/img/1t/539/197885539.jpg",
+   "photo_count": 7,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "Price looks unusually low, check the listing"
+   ],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227443246/tape-deck-yamaha-kx-393.php",
    "title": "Tape deck YAMAHA KX-393",
@@ -1787,7 +1887,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2462,14 +2562,14 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 40,
-   "failed": 3,
-   "found": 22
+   "ok": 43,
+   "failed": 0,
+   "found": 24
   },
   {
    "name": "Bazoš.cz",
-   "ok": 42,
-   "failed": 1,
+   "ok": 43,
+   "failed": 0,
    "found": 28
   },
   {
