@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:57:40+00:00",
+ "generated": "2026-12-16T23:54:29+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -601,6 +601,88 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227847852/sony-es.php",
+   "title": "Sony ES",
+   "model": "TA-F630ESD",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 18000.0,
+   "currency": "CZK",
+   "price_eur": 734.12,
+   "reference_eur": 350.0,
+   "deal_pct": -110,
+   "deal_label": "Above market",
+   "score": -105,
+   "score_parts": [
+    [
+     "Price",
+     -110
+    ],
+    [
+     "Distance",
+     5
+    ]
+   ],
+   "location": "Olomouc 772 00",
+   "distance_km": 166,
+   "posted": "2026-12-16T12:00:00+00:00",
+   "first_seen": "2026-12-16T23:54:29+00:00",
+   "image": "https://www.bazos.cz/img/1t/852/227847852.jpg?t=1797446658",
+   "photo_count": 1,
+   "photo_kind": "single",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198208545/sony-ta-630esd.php",
+   "title": "Sony ta 630esd",
+   "model": "TA-F630ESD",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 320.0,
+   "currency": "EUR",
+   "price_eur": 320.0,
+   "reference_eur": 350.0,
+   "deal_pct": 9,
+   "deal_label": "Good price",
+   "score": 26,
+   "score_parts": [
+    [
+     "Price",
+     9
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Lučenec 986 01",
+   "distance_km": 72,
+   "posted": "2026-12-05T12:00:00+00:00",
+   "first_seen": "2026-12-05T15:26:23+00:00",
+   "image": "https://www.bazos.sk/img/1t/545/198208545.jpg",
+   "photo_count": 10,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "not_made",
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227819857/zesilovac-sony-ta-f590es.php",
    "title": "zesilovač Sony TA-F590ES",
    "model": "TA-F590ES",
@@ -641,7 +723,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "no",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -786,7 +868,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -971,9 +1053,9 @@
    ],
    "location": "Topoľčany 955 01",
    "distance_km": 74,
-   "posted": "2026-12-16T12:00:00+00:00",
+   "posted": "2026-12-17T12:00:00+00:00",
    "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797036014",
+   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797441960",
    "photo_count": 6,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
@@ -1085,17 +1167,17 @@
    "brand": "Marantz",
    "category": "Amplifier",
    "tier": 3,
-   "price": 8600.0,
+   "price": 8300.0,
    "currency": "CZK",
-   "price_eur": 350.75,
+   "price_eur": 338.51,
    "reference_eur": 330.0,
-   "deal_pct": -6,
+   "deal_pct": -3,
    "deal_label": "Fair price",
-   "score": 1,
+   "score": 4,
    "score_parts": [
     [
      "Price",
-     -6
+     -3
     ],
     [
      "Remote included",
@@ -1114,13 +1196,13 @@
    "distance_km": 18,
    "posted": "2026-11-22T12:00:00+00:00",
    "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.cz/img/1t/717/226806717.jpg?t=1797035888",
+   "image": "https://www.bazos.cz/img/1t/717/226806717.jpg?t=1797442619",
    "photo_count": 6,
    "photo_kind": "stock",
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 12,
    "notes": [],
    "auction": false
   },
@@ -1261,7 +1343,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-16T12:00:00+00:00",
+   "posted": "2026-12-17T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
    "photo_count": 5,
@@ -1308,7 +1390,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-16T12:00:00+00:00",
+   "posted": "2026-12-17T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
    "photo_count": 4,
@@ -1458,7 +1540,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "no",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1613,106 +1695,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198447140/Zostava-YAMAHA-Hifi-domace-kino.php",
-   "title": "Zostava YAMAHA Hifi -domáce kino",
-   "model": "KX-390 / KX-393",
-   "brand": "Yamaha",
-   "category": "Tape deck",
-   "tier": 2,
-   "price": 590.0,
-   "currency": "EUR",
-   "price_eur": 590.0,
-   "reference_eur": 100.0,
-   "deal_pct": -490,
-   "deal_label": "Above market",
-   "score": -466,
-   "score_parts": [
-    [
-     "Price",
-     -490
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     5
-    ]
-   ],
-   "location": "Bratislava 851 01",
-   "distance_km": 165,
-   "posted": "2026-12-12T12:00:00+00:00",
-   "first_seen": "2026-12-12T21:54:14+00:00",
-   "image": "https://www.bazos.sk/img/1t/140/198447140.jpg",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197885539/yamaha-kx-390-tape-deck-mint-excelent.php",
-   "title": "Yamaha KX-390 Tape Deck MINT / EXCELENT",
-   "model": "KX-390 / KX-393",
-   "brand": "Yamaha",
-   "category": "Tape deck",
-   "tier": 2,
-   "price": 1.0,
-   "currency": "EUR",
-   "price_eur": 1.0,
-   "reference_eur": 100.0,
-   "deal_pct": null,
-   "deal_label": null,
-   "score": 1,
-   "score_parts": [
-    [
-     "Price unknown",
-     -15
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     5
-    ]
-   ],
-   "location": "Bratislava 841 05",
-   "distance_km": 167,
-   "posted": "2026-11-25T12:00:00+00:00",
-   "first_seen": "2026-11-25T15:20:55+00:00",
-   "image": "https://www.bazos.sk/img/1t/539/197885539.jpg",
-   "photo_count": 7,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Price looks unusually low, check the listing"
-   ],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227443246/tape-deck-yamaha-kx-393.php",
    "title": "Tape deck YAMAHA KX-393",
@@ -1759,6 +1741,53 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198593374/kazetovy-magnetofon-yamaha-kx-493.php",
+   "title": "Kazetový magnetofón Yamaha KX-493",
+   "model": "KX-490 / KX-493",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 80.0,
+   "currency": "EUR",
+   "price_eur": 80.0,
+   "reference_eur": 120.0,
+   "deal_pct": 33,
+   "deal_label": "Great price",
+   "score": 56,
+   "score_parts": [
+    [
+     "Price",
+     33
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     12
+    ]
+   ],
+   "location": "Ružomberok 034 91",
+   "distance_km": 43,
+   "posted": "2026-12-16T12:00:00+00:00",
+   "first_seen": "2026-12-16T23:54:29+00:00",
+   "image": "https://www.bazos.sk/img/1t/374/198593374.jpg",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -2433,15 +2462,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
+   "ok": 40,
+   "failed": 3,
    "found": 22
   },
   {
    "name": "Bazoš.cz",
-   "ok": 43,
-   "failed": 0,
-   "found": 27
+   "ok": 42,
+   "failed": 1,
+   "found": 28
   },
   {
    "name": "Kleinanzeigen",
