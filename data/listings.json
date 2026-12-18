@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:56:25+00:00",
+ "generated": "2026-12-18T12:22:34+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -250,49 +250,6 @@
    "photo_count": 16,
    "photo_kind": "own",
    "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "VintageHifi.cz",
-   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
-   "title": "Sony TA-F670ES",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 347.01,
-   "reference_eur": 550.0,
-   "deal_pct": 37,
-   "deal_label": "Great price",
-   "score": 27,
-   "score_parts": [
-    [
-     "Price",
-     37
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ]
-   ],
-   "location": "E-shop (shipping)",
-   "distance_km": null,
-   "posted": null,
-   "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -1053,7 +1010,7 @@
    ],
    "location": "Topoľčany 955 01",
    "distance_km": 74,
-   "posted": "2026-12-17T12:00:00+00:00",
+   "posted": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-11-22T22:20:12+00:00",
    "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797542108",
    "photo_count": 6,
@@ -1343,7 +1300,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-17T12:00:00+00:00",
+   "posted": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
    "photo_count": 5,
@@ -1390,7 +1347,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-17T12:00:00+00:00",
+   "posted": "2026-12-18T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
    "photo_count": 4,
@@ -2557,32 +2514,77 @@
    "price_drop_eur": null,
    "notes": [],
    "auction": false
+  },
+  {
+   "source": "VintageHifi.cz",
+   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
+   "title": "Sony TA-F670ES",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 347.01,
+   "reference_eur": 550.0,
+   "deal_pct": 37,
+   "deal_label": "Great price",
+   "score": 27,
+   "score_parts": [
+    [
+     "Price",
+     37
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Stock photo",
+     -15
+    ]
+   ],
+   "location": "E-shop (shipping)",
+   "distance_km": null,
+   "posted": null,
+   "first_seen": "2026-11-26T00:51:15+00:00",
+   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "Not rechecked this run (source unavailable)"
+   ],
+   "auction": false
   }
  ],
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
+   "ok": 43,
+   "failed": 0,
    "found": 24
   },
   {
    "name": "Bazoš.cz",
-   "ok": 41,
-   "failed": 2,
+   "ok": 43,
+   "failed": 0,
    "found": 28
   },
   {
    "name": "Kleinanzeigen",
-   "ok": 0,
-   "failed": 43,
+   "ok": 43,
+   "failed": 0,
    "found": 0
   },
   {
    "name": "VintageHifi.cz",
-   "ok": 43,
-   "failed": 0,
-   "found": 1
+   "ok": 0,
+   "failed": 43,
+   "found": 0
   }
  ],
  "models": [
