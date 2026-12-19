@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:45:58+00:00",
+ "generated": "2026-12-19T16:50:18+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -678,6 +678,53 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197286068/marantz-pm8006.php",
+   "title": "Marantz PM8006",
+   "model": "PM8006",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 1000.0,
+   "currency": "EUR",
+   "price_eur": 1000.0,
+   "reference_eur": 600.0,
+   "deal_pct": -67,
+   "deal_label": "Above market",
+   "score": -44,
+   "score_parts": [
+    [
+     "Price",
+     -67
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     12
+    ]
+   ],
+   "location": "Martin 038 61",
+   "distance_km": 45,
+   "posted": "2026-11-20T12:00:00+00:00",
+   "first_seen": "2026-11-08T11:45:51+00:00",
+   "image": "https://www.bazos.sk/img/1t/068/197286068.jpg?t=1794513981",
+   "photo_count": 16,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226217890/marantz-pm8006-stereo-amplifier-dalkovy.php",
    "title": "MARANTZ PM8006 STEREO AMPLIFIER + DALKOVY",
@@ -817,7 +864,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [
     "No price given"
@@ -1199,7 +1246,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1299,147 +1346,6 @@
    "image": "https://www.bazos.cz/img/1t/646/227757646.jpg?t=1797268131",
    "photo_count": 3,
    "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/225706790/wharfedale-diamond-107-reprosoustava.php",
-   "title": "Wharfedale Diamond 10.7 reprosoustava",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 11900.0,
-   "currency": "CZK",
-   "price_eur": 485.71,
-   "reference_eur": 400.0,
-   "deal_pct": -21,
-   "deal_label": "Above market",
-   "score": 0,
-   "score_parts": [
-    [
-     "Price",
-     -21
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Šumperk 789 85",
-   "distance_km": 199,
-   "posted": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/225705743/denon-dra-800h-stereo-hi-fi-receiver.php",
-   "title": "Denon DRA-800H stereo Hi-Fi receiver",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 7900.0,
-   "currency": "CZK",
-   "price_eur": 322.45,
-   "reference_eur": 400.0,
-   "deal_pct": 19,
-   "deal_label": "Good price",
-   "score": 40,
-   "score_parts": [
-    [
-     "Price",
-     19
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Šumperk 789 85",
-   "distance_km": 199,
-   "posted": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227655343/stereo-receiver-denon-dra-800h.php",
-   "title": "Stereo receiver Denon DRA-800H",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 9000.0,
-   "currency": "CZK",
-   "price_eur": 367.35,
-   "reference_eur": 400.0,
-   "deal_pct": 8,
-   "deal_label": "Good price",
-   "score": 21,
-   "score_parts": [
-    [
-     "Price",
-     8
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 9 193 00",
-   "distance_km": 361,
-   "posted": "2026-12-12T12:00:00+00:00",
-   "first_seen": "2026-12-12T21:54:14+00:00",
-   "image": "https://www.bazos.cz/img/1t/343/227655343.jpg",
-   "photo_count": 1,
-   "photo_kind": "single",
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
@@ -2560,15 +2466,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 40,
-   "failed": 3,
-   "found": 23
+   "ok": 43,
+   "failed": 0,
+   "found": 24
   },
   {
    "name": "Bazoš.cz",
-   "ok": 43,
-   "failed": 0,
-   "found": 29
+   "ok": 42,
+   "failed": 1,
+   "found": 26
   },
   {
    "name": "Kleinanzeigen",
