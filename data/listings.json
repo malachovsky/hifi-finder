@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T21:47:24+00:00",
+ "generated": "2026-12-19T11:45:58+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -456,57 +456,6 @@
   },
   {
    "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197893551/sony-ta-fa5es.php",
-   "title": "Sony TA-FA5ES",
-   "model": "TA-FA5ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 390.0,
-   "currency": "EUR",
-   "price_eur": 390.0,
-   "reference_eur": 750.0,
-   "deal_pct": 48,
-   "deal_label": "Great price",
-   "score": 64,
-   "score_parts": [
-    [
-     "Price",
-     48
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "No remote",
-     -8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     13
-    ]
-   ],
-   "location": "Ružomberok 034 01",
-   "distance_km": 40,
-   "posted": "2026-11-25T12:00:00+00:00",
-   "first_seen": "2026-11-25T15:20:55+00:00",
-   "image": "https://www.bazos.sk/img/1t/551/197893551.jpg?t=1797432586",
-   "photo_count": 1,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "no",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/198513231/sony-ta-fa30es-spickovy-zosilnovac-zo-serie-es-bez-do.php",
    "title": "Sony TA-FA30ES – špičkový zosilňovač zo série ES (bez DO",
    "model": "TA-FA30ES",
@@ -729,53 +678,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197286068/marantz-pm8006.php",
-   "title": "Marantz PM8006",
-   "model": "PM8006",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 1000.0,
-   "currency": "EUR",
-   "price_eur": 1000.0,
-   "reference_eur": 600.0,
-   "deal_pct": -67,
-   "deal_label": "Above market",
-   "score": -44,
-   "score_parts": [
-    [
-     "Price",
-     -67
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     12
-    ]
-   ],
-   "location": "Martin 038 61",
-   "distance_km": 45,
-   "posted": "2026-11-20T12:00:00+00:00",
-   "first_seen": "2026-11-08T11:45:51+00:00",
-   "image": "https://www.bazos.sk/img/1t/068/197286068.jpg?t=1794513981",
-   "photo_count": 16,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226217890/marantz-pm8006-stereo-amplifier-dalkovy.php",
    "title": "MARANTZ PM8006 STEREO AMPLIFIER + DALKOVY",
@@ -871,6 +773,55 @@
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227941611/originalni-obaly-reprosoustav-a-komponentu.php",
+   "title": "Originální obaly od hifi komponentů a reprosoustav",
+   "model": "PM7000N",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": null,
+   "currency": "CZK",
+   "price_eur": null,
+   "reference_eur": 450.0,
+   "deal_pct": null,
+   "deal_label": null,
+   "score": -5,
+   "score_parts": [
+    [
+     "Price unknown",
+     -15
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -8
+    ]
+   ],
+   "location": "Příbram 261 01",
+   "distance_km": 388,
+   "posted": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-19T11:45:58+00:00",
+   "image": "https://www.bazos.cz/img/1t/611/227941611.jpg",
+   "photo_count": 14,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [
+    "No price given"
+   ],
    "auction": false
   },
   {
@@ -1107,7 +1058,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [
     "Description mentions a fault, read it first"
@@ -1202,6 +1153,53 @@
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
    "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198658398/denon-pma-1600ne.php",
+   "title": "DENON PMA-1600NE",
+   "model": "PMA-1600NE",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 700.0,
+   "currency": "EUR",
+   "price_eur": 700.0,
+   "reference_eur": 750.0,
+   "deal_pct": 7,
+   "deal_label": "Good price",
+   "score": 24,
+   "score_parts": [
+    [
+     "Price",
+     7
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     6
+    ]
+   ],
+   "location": "Prešov 080 01",
+   "distance_km": 156,
+   "posted": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-19T11:45:58+00:00",
+   "image": "https://www.bazos.sk/img/1t/398/198658398.jpg",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1343,7 +1341,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-18T12:00:00+00:00",
+   "posted": "2026-12-19T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
    "photo_count": 5,
@@ -1390,7 +1388,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-18T12:00:00+00:00",
+   "posted": "2026-12-19T12:00:00+00:00",
    "first_seen": "2026-12-10T22:17:36+00:00",
    "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
    "photo_count": 4,
@@ -2335,17 +2333,17 @@
    "brand": "Technics",
    "category": "Turntable",
    "tier": 2,
-   "price": 40000.0,
+   "price": 39000.0,
    "currency": "CZK",
-   "price_eur": 1632.65,
+   "price_eur": 1591.84,
    "reference_eur": 750.0,
-   "deal_pct": -118,
+   "deal_pct": -112,
    "deal_label": "Above market",
-   "score": -120,
+   "score": -114,
    "score_parts": [
     [
      "Price",
-     -118
+     -112
     ],
     [
      "Wish list",
@@ -2360,13 +2358,13 @@
    "distance_km": 362,
    "posted": "2026-12-13T12:00:00+00:00",
    "first_seen": "2026-12-15T01:12:50+00:00",
-   "image": "https://www.bazos.cz/img/1t/850/227719850.jpg?t=1797196982",
+   "image": "https://www.bazos.cz/img/1t/850/227719850.jpg?t=1797675390",
    "photo_count": 1,
    "photo_kind": "single",
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 41,
    "notes": [],
    "auction": false
   },
@@ -2562,15 +2560,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
-   "found": 24
+   "ok": 40,
+   "failed": 3,
+   "found": 23
   },
   {
    "name": "Bazoš.cz",
    "ok": 43,
    "failed": 0,
-   "found": 28
+   "found": 29
   },
   {
    "name": "Kleinanzeigen",
