@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:05:50+00:00",
+ "generated": "2026-12-20T21:21:38+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -1252,57 +1252,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198321417/denon-pma-900hne-stereo-zosilnovac-streamer.php",
-   "title": "DENON PMA-900HNE stereo zosilnovac streamer",
-   "model": "PMA-900HNE",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 470.0,
-   "currency": "EUR",
-   "price_eur": 470.0,
-   "reference_eur": 450.0,
-   "deal_pct": -4,
-   "deal_label": "Fair price",
-   "score": 37,
-   "score_parts": [
-    [
-     "Price",
-     -4
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     15
-    ]
-   ],
-   "location": "Banská Bystrica 974 01",
-   "distance_km": 0,
-   "posted": "2026-12-08T12:00:00+00:00",
-   "first_seen": "2026-12-08T17:58:37+00:00",
-   "image": "https://www.bazos.sk/img/1t/417/198321417.jpg?t=1796986581",
-   "photo_count": 15,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 20,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://hudba.bazos.cz/inzerat/227757646/denon-pma-900hne-zesilovac-s-prehravanim.php",
    "title": "Denon PMA-900HNE, zesilovač s přehráváním",
@@ -1837,57 +1786,6 @@
    "notes": [
     "Price looks unusually low, check the listing"
    ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227443246/tape-deck-yamaha-kx-393.php",
-   "title": "Tape deck YAMAHA KX-393",
-   "model": "KX-390 / KX-393",
-   "brand": "Yamaha",
-   "category": "Tape deck",
-   "tier": 2,
-   "price": 2400.0,
-   "currency": "CZK",
-   "price_eur": 97.96,
-   "reference_eur": 100.0,
-   "deal_pct": 2,
-   "deal_label": "Fair price",
-   "score": 20,
-   "score_parts": [
-    [
-     "Price",
-     2
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -1
-    ]
-   ],
-   "location": "Jihlava 588 13",
-   "distance_km": 262,
-   "posted": "2026-12-07T12:00:00+00:00",
-   "first_seen": "2026-12-07T18:56:11+00:00",
-   "image": "https://www.bazos.cz/img/1t/246/227443246.jpg?t=1797326251",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
    "auction": false
   },
   {
@@ -2607,20 +2505,20 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
-   "found": 24
+   "ok": 40,
+   "failed": 3,
+   "found": 23
   },
   {
    "name": "Bazoš.cz",
-   "ok": 42,
-   "failed": 1,
-   "found": 29
+   "ok": 38,
+   "failed": 5,
+   "found": 28
   },
   {
    "name": "Kleinanzeigen",
-   "ok": 0,
-   "failed": 43,
+   "ok": 43,
+   "failed": 0,
    "found": 0
   },
   {
