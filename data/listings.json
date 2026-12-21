@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:21:38+00:00",
+ "generated": "2026-12-21T14:46:28+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -873,57 +873,6 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226571144/integrovany-zesilovac-marantz-pm7000.php",
-   "title": "Integrovaný zesilovač Marantz PM7000",
-   "model": "PM-7000",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 9000.0,
-   "currency": "CZK",
-   "price_eur": 367.35,
-   "reference_eur": 300.0,
-   "deal_pct": -22,
-   "deal_label": "Above market",
-   "score": -10,
-   "score_parts": [
-    [
-     "Price",
-     -22
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 7 170 00",
-   "distance_km": 373,
-   "posted": "2026-11-17T12:00:00+00:00",
-   "first_seen": "2026-11-17T21:13:50+00:00",
-   "image": "https://www.bazos.cz/img/1t/144/226571144.jpg",
-   "photo_count": 17,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227626506/marantz-pm-7000-absolutni-top-stav.php",
    "title": "Marantz PM-7000 Absolutní Top stav",
    "model": "PM-7000",
@@ -1013,53 +962,6 @@
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197793439/zosilnovac-marantz-pm6007.php",
-   "title": "Zosilňovač Marantz PM6007",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 350.0,
-   "currency": "EUR",
-   "price_eur": 350.0,
-   "reference_eur": 330.0,
-   "deal_pct": -6,
-   "deal_label": "Fair price",
-   "score": -2,
-   "score_parts": [
-    [
-     "Price",
-     -6
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Stock photo",
-     -15
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Topoľčany 955 01",
-   "distance_km": 74,
-   "posted": "2026-12-18T12:00:00+00:00",
-   "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.sk/img/1t/439/197793439.jpg?t=1797542108",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": 20,
    "notes": [],
    "auction": false
   },
@@ -1158,53 +1060,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226806717/zesiovac-marantz-pm6007.php",
-   "title": "Zesiovač Marantz PM6007",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 8300.0,
-   "currency": "CZK",
-   "price_eur": 338.78,
-   "reference_eur": 330.0,
-   "deal_pct": -3,
-   "deal_label": "Fair price",
-   "score": 4,
-   "score_parts": [
-    [
-     "Price",
-     -3
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Stock photo",
-     -15
-    ],
-    [
-     "Distance",
-     14
-    ]
-   ],
-   "location": "Slovensko 987 65",
-   "distance_km": 18,
-   "posted": "2026-11-22T12:00:00+00:00",
-   "first_seen": "2026-11-22T22:20:12+00:00",
-   "image": "https://www.bazos.cz/img/1t/717/226806717.jpg?t=1797442619",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/198658398/denon-pma-1600ne.php",
    "title": "DENON PMA-1600NE",
@@ -1248,6 +1103,57 @@
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198321417/denon-pma-900hne-stereo-zosilnovac-streamer.php",
+   "title": "DENON PMA-900HNE stereo zosilnovac streamer",
+   "model": "PMA-900HNE",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 470.0,
+   "currency": "EUR",
+   "price_eur": 470.0,
+   "reference_eur": 450.0,
+   "deal_pct": -4,
+   "deal_label": "Fair price",
+   "score": 37,
+   "score_parts": [
+    [
+     "Price",
+     -4
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     15
+    ]
+   ],
+   "location": "Banská Bystrica 974 01",
+   "distance_km": 0,
+   "posted": "2026-12-08T12:00:00+00:00",
+   "first_seen": "2026-12-08T17:58:37+00:00",
+   "image": "https://www.bazos.sk/img/1t/417/198321417.jpg?t=1796986581",
+   "photo_count": 15,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": false,
+   "price_drop_eur": 20,
    "notes": [],
    "auction": false
   },
@@ -1789,28 +1695,32 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198593374/kazetovy-magnetofon-yamaha-kx-493.php",
-   "title": "Kazetový magnetofón Yamaha KX-493",
-   "model": "KX-490 / KX-493",
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227443246/tape-deck-yamaha-kx-393.php",
+   "title": "Tape deck YAMAHA KX-393",
+   "model": "KX-390 / KX-393",
    "brand": "Yamaha",
    "category": "Tape deck",
    "tier": 2,
-   "price": 80.0,
-   "currency": "EUR",
-   "price_eur": 80.0,
-   "reference_eur": 120.0,
-   "deal_pct": 33,
-   "deal_label": "Great price",
-   "score": 56,
+   "price": 2400.0,
+   "currency": "CZK",
+   "price_eur": 97.96,
+   "reference_eur": 100.0,
+   "deal_pct": 2,
+   "deal_label": "Fair price",
+   "score": 20,
    "score_parts": [
     [
      "Price",
-     33
+     2
     ],
     [
      "Wish list",
      5
+    ],
+    [
+     "Remote included",
+     8
     ],
     [
      "Own photos",
@@ -1818,18 +1728,18 @@
     ],
     [
      "Distance",
-     12
+     -1
     ]
    ],
-   "location": "Ružomberok 034 91",
-   "distance_km": 43,
-   "posted": "2026-12-16T12:00:00+00:00",
-   "first_seen": "2026-12-16T23:54:29+00:00",
-   "image": "https://www.bazos.sk/img/1t/374/198593374.jpg",
+   "location": "Jihlava 588 13",
+   "distance_km": 262,
+   "posted": "2026-12-07T12:00:00+00:00",
+   "first_seen": "2026-12-07T18:56:11+00:00",
+   "image": "https://www.bazos.cz/img/1t/246/227443246.jpg?t=1797326251",
    "photo_count": 4,
    "photo_kind": "own",
    "photo_reason": null,
-   "remote": null,
+   "remote": "yes",
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
@@ -1979,100 +1889,6 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/196784444/cassette-deck-denon-drs-810-sampan-champagne.php",
-   "title": "🟢 Cassette Deck Denon DRS-810 šampaň champagne",
-   "model": "DRS-810",
-   "brand": "Denon",
-   "category": "Tape deck",
-   "tier": 2,
-   "price": 550.0,
-   "currency": "EUR",
-   "price_eur": 550.0,
-   "reference_eur": 250.0,
-   "deal_pct": -120,
-   "deal_label": "Above market",
-   "score": -142,
-   "score_parts": [
-    [
-     "Price",
-     -120
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ],
-    [
-     "Distance",
-     -12
-    ]
-   ],
-   "location": "Zahraničie 123 45",
-   "distance_km": 1306,
-   "posted": "2026-10-23T12:00:00+00:00",
-   "first_seen": "2026-11-07T11:33:29+00:00",
-   "image": "https://www.bazos.sk/img/1t/444/196784444.jpg",
-   "photo_count": 9,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://hudba.bazos.sk/inzerat/196763210/2-x-technics-sl-1210-mk5.php",
-   "title": "2 x TECHNICS SL-1210 MK5",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 3000.0,
-   "currency": "EUR",
-   "price_eur": 3000.0,
-   "reference_eur": 500.0,
-   "deal_pct": -500,
-   "deal_label": "Above market",
-   "score": -474,
-   "score_parts": [
-    [
-     "Price",
-     -500
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     8
-    ]
-   ],
-   "location": "Galanta 925 01",
-   "distance_km": 122,
-   "posted": "2026-10-22T12:00:00+00:00",
-   "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/210/196763210.jpg?t=1793466496",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
@@ -2505,15 +2321,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 40,
-   "failed": 3,
-   "found": 23
+   "ok": 42,
+   "failed": 1,
+   "found": 20
   },
   {
    "name": "Bazoš.cz",
-   "ok": 38,
-   "failed": 5,
-   "found": 28
+   "ok": 41,
+   "failed": 2,
+   "found": 27
   },
   {
    "name": "Kleinanzeigen",
