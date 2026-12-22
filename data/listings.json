@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:18:06+00:00",
+ "generated": "2026-12-22T13:47:06+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -620,7 +620,7 @@
    "distance_km": 72,
    "posted": "2026-12-05T12:00:00+00:00",
    "first_seen": "2026-12-05T15:26:23+00:00",
-   "image": "https://www.bazos.sk/img/1t/545/198208545.jpg",
+   "image": "https://www.bazos.sk/img/1t/545/198208545.jpg?t=1797945868",
    "photo_count": 10,
    "photo_kind": "own",
    "photo_reason": null,
@@ -1007,7 +1007,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1206,23 +1206,117 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/227757646/denon-pma-900hne-zesilovac-s-prehravanim.php",
-   "title": "Denon PMA-900HNE, zesilovač s přehráváním",
-   "model": "PMA-900HNE",
+   "url": "https://hudba.bazos.cz/inzerat/225706790/wharfedale-diamond-107-reprosoustava.php",
+   "title": "Wharfedale Diamond 10.7 reprosoustava",
+   "model": "DRA-800H",
    "brand": "Denon",
    "category": "Amplifier",
    "tier": 1,
-   "price": 11000.0,
+   "price": 11900.0,
    "currency": "CZK",
-   "price_eur": 449.14,
-   "reference_eur": 450.0,
-   "deal_pct": 0,
-   "deal_label": "Fair price",
-   "score": 15,
+   "price_eur": 485.89,
+   "reference_eur": 400.0,
+   "deal_pct": -21,
+   "deal_label": "Above market",
+   "score": 0,
    "score_parts": [
     [
      "Price",
-     0
+     -21
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Šumperk 789 85",
+   "distance_km": 199,
+   "posted": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-10T22:17:36+00:00",
+   "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/225705743/denon-dra-800h-stereo-hi-fi-receiver.php",
+   "title": "Denon DRA-800H stereo Hi-Fi receiver",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 7900.0,
+   "currency": "CZK",
+   "price_eur": 322.57,
+   "reference_eur": 400.0,
+   "deal_pct": 19,
+   "deal_label": "Good price",
+   "score": 40,
+   "score_parts": [
+    [
+     "Price",
+     19
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Šumperk 789 85",
+   "distance_km": 199,
+   "posted": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-10T22:17:36+00:00",
+   "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227655343/stereo-receiver-denon-dra-800h.php",
+   "title": "Stereo receiver Denon DRA-800H",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 9000.0,
+   "currency": "CZK",
+   "price_eur": 367.48,
+   "reference_eur": 400.0,
+   "deal_pct": 8,
+   "deal_label": "Good price",
+   "score": 21,
+   "score_parts": [
+    [
+     "Price",
+     8
     ],
     [
      "Wish list",
@@ -1233,21 +1327,17 @@
      8
     ],
     [
-     "Own photos",
-     6
-    ],
-    [
      "Distance",
-     -11
+     -7
     ]
    ],
-   "location": "Teplice 417 42",
-   "distance_km": 435,
-   "posted": "2026-12-14T12:00:00+00:00",
-   "first_seen": "2026-12-15T01:12:50+00:00",
-   "image": "https://www.bazos.cz/img/1t/646/227757646.jpg?t=1797268131",
-   "photo_count": 3,
-   "photo_kind": "own",
+   "location": "Praha 9 193 00",
+   "distance_km": 361,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.cz/img/1t/343/227655343.jpg",
+   "photo_count": 1,
+   "photo_kind": "single",
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
@@ -1739,7 +1829,7 @@
    "distance_km": 36,
    "posted": "2026-11-12T12:00:00+00:00",
    "first_seen": "2026-11-12T13:34:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1797101291",
+   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1797935273",
    "photo_count": 1,
    "photo_kind": "own",
    "photo_reason": null,
@@ -2175,67 +2265,20 @@
    "price_drop_eur": null,
    "notes": [],
    "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198420579/predam-hi-fi-dj-gramofon-audio-technica-at-lp140xp-silver.php",
-   "title": "Predám Hi-Fi / DJ gramofón Audio-Technica AT-LP140XP Silver",
-   "model": "AT-LP140XP",
-   "brand": "Audio-Technica",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 299.0,
-   "currency": "EUR",
-   "price_eur": 299.0,
-   "reference_eur": 250.0,
-   "deal_pct": -20,
-   "deal_label": "Above market",
-   "score": 1,
-   "score_parts": [
-    [
-     "Price",
-     -20
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     10
-    ]
-   ],
-   "location": "Nitra 949 01",
-   "distance_km": 91,
-   "posted": "2026-12-11T12:00:00+00:00",
-   "first_seen": "2026-12-11T23:09:40+00:00",
-   "image": "https://www.bazos.sk/img/1t/579/198420579.jpg?t=1796998367",
-   "photo_count": 17,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
   }
  ],
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
-   "found": 21
+   "ok": 42,
+   "failed": 1,
+   "found": 20
   },
   {
    "name": "Bazoš.cz",
-   "ok": 40,
-   "failed": 3,
-   "found": 24
+   "ok": 43,
+   "failed": 0,
+   "found": 26
   },
   {
    "name": "Kleinanzeigen",
