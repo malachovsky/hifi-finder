@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T14:46:28+00:00",
+ "generated": "2026-12-22T00:18:06+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 755.1,
+   "price_eur": 755.38,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -172,7 +172,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 346.94,
+   "price_eur": 347.07,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -219,7 +219,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 400.0,
+   "price_eur": 400.15,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -266,7 +266,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 346.94,
+   "price_eur": 347.07,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -413,7 +413,7 @@
    "tier": 2,
    "price": 24500.0,
    "currency": "CZK",
-   "price_eur": 1000.0,
+   "price_eur": 1000.37,
    "reference_eur": 450.0,
    "deal_pct": -122,
    "deal_label": "Above market",
@@ -558,7 +558,7 @@
    "tier": 3,
    "price": 18000.0,
    "currency": "CZK",
-   "price_eur": 734.69,
+   "price_eur": 734.96,
    "reference_eur": 350.0,
    "deal_pct": -110,
    "deal_label": "Above market",
@@ -640,7 +640,7 @@
    "tier": 3,
    "price": 8900.0,
    "currency": "CZK",
-   "price_eur": 363.27,
+   "price_eur": 363.4,
    "reference_eur": 250.0,
    "deal_pct": -45,
    "deal_label": "Above market",
@@ -734,7 +734,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1061.18,
+   "price_eur": 1061.57,
    "reference_eur": 600.0,
    "deal_pct": -77,
    "deal_label": "Above market",
@@ -881,7 +881,7 @@
    "tier": 2,
    "price": 11990.0,
    "currency": "CZK",
-   "price_eur": 489.39,
+   "price_eur": 489.57,
    "reference_eur": 300.0,
    "deal_pct": -63,
    "deal_label": "Above market",
@@ -928,7 +928,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 408.16,
+   "price_eur": 408.31,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -961,6 +961,53 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198736703/marantz-pm6007-integrovany-stereo-zosilnovac-stav-noveho.php",
+   "title": "Marantz PM6007 – integrovaný stereo zosilňovač (stav nového",
+   "model": "PM6007",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 350.0,
+   "currency": "EUR",
+   "price_eur": 350.0,
+   "reference_eur": 330.0,
+   "deal_pct": -6,
+   "deal_label": "Fair price",
+   "score": 15,
+   "score_parts": [
+    [
+     "Price",
+     -6
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     7
+    ]
+   ],
+   "location": "Košice-okolie 045 01",
+   "distance_km": 137,
+   "posted": "2026-12-22T12:00:00+00:00",
+   "first_seen": "2026-12-22T00:18:06+00:00",
+   "image": "https://www.bazos.sk/img/1t/703/198736703.jpg",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1167,7 +1214,7 @@
    "tier": 1,
    "price": 11000.0,
    "currency": "CZK",
-   "price_eur": 448.98,
+   "price_eur": 449.14,
    "reference_eur": 450.0,
    "deal_pct": 0,
    "deal_label": "Fair price",
@@ -1201,147 +1248,6 @@
    "image": "https://www.bazos.cz/img/1t/646/227757646.jpg?t=1797268131",
    "photo_count": 3,
    "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/225706790/wharfedale-diamond-107-reprosoustava.php",
-   "title": "Wharfedale Diamond 10.7 reprosoustava",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 11900.0,
-   "currency": "CZK",
-   "price_eur": 485.71,
-   "reference_eur": 400.0,
-   "deal_pct": -21,
-   "deal_label": "Above market",
-   "score": 0,
-   "score_parts": [
-    [
-     "Price",
-     -21
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Šumperk 789 85",
-   "distance_km": 199,
-   "posted": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/225705743/denon-dra-800h-stereo-hi-fi-receiver.php",
-   "title": "Denon DRA-800H stereo Hi-Fi receiver",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 7900.0,
-   "currency": "CZK",
-   "price_eur": 322.45,
-   "reference_eur": 400.0,
-   "deal_pct": 19,
-   "deal_label": "Good price",
-   "score": 40,
-   "score_parts": [
-    [
-     "Price",
-     19
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Šumperk 789 85",
-   "distance_km": 199,
-   "posted": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227655343/stereo-receiver-denon-dra-800h.php",
-   "title": "Stereo receiver Denon DRA-800H",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 9000.0,
-   "currency": "CZK",
-   "price_eur": 367.35,
-   "reference_eur": 400.0,
-   "deal_pct": 8,
-   "deal_label": "Good price",
-   "score": 21,
-   "score_parts": [
-    [
-     "Price",
-     8
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 9 193 00",
-   "distance_km": 361,
-   "posted": "2026-12-12T12:00:00+00:00",
-   "first_seen": "2026-12-12T21:54:14+00:00",
-   "image": "https://www.bazos.cz/img/1t/343/227655343.jpg",
-   "photo_count": 1,
-   "photo_kind": "single",
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
@@ -1404,7 +1310,7 @@
    "tier": 2,
    "price": 7999.0,
    "currency": "CZK",
-   "price_eur": 326.49,
+   "price_eur": 326.61,
    "reference_eur": 120.0,
    "deal_pct": -172,
    "deal_label": "Above market",
@@ -1455,7 +1361,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 366.94,
+   "price_eur": 367.07,
    "reference_eur": 120.0,
    "deal_pct": -206,
    "deal_label": "Above market",
@@ -1502,7 +1408,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 244.49,
+   "price_eur": 244.58,
    "reference_eur": 120.0,
    "deal_pct": -104,
    "deal_label": "Above market",
@@ -1553,7 +1459,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 346.94,
+   "price_eur": 347.07,
    "reference_eur": 120.0,
    "deal_pct": -189,
    "deal_label": "Above market",
@@ -1704,7 +1610,7 @@
    "tier": 2,
    "price": 2400.0,
    "currency": "CZK",
-   "price_eur": 97.96,
+   "price_eur": 98.0,
    "reference_eur": 100.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1853,15 +1759,15 @@
    "tier": 2,
    "price": 5500.0,
    "currency": "CZK",
-   "price_eur": 224.49,
+   "price_eur": 224.57,
    "reference_eur": 100.0,
-   "deal_pct": -124,
+   "deal_pct": -125,
    "deal_label": "Above market",
-   "score": -112,
+   "score": -113,
    "score_parts": [
     [
      "Price",
-     -124
+     -125
     ],
     [
      "Wish list",
@@ -1953,7 +1859,7 @@
    "tier": 1,
    "price": 50000.0,
    "currency": "CZK",
-   "price_eur": 2040.82,
+   "price_eur": 2041.57,
    "reference_eur": 500.0,
    "deal_pct": -308,
    "deal_label": "Above market",
@@ -2096,7 +2002,7 @@
    "tier": 2,
    "price": 39000.0,
    "currency": "CZK",
-   "price_eur": 1591.84,
+   "price_eur": 1592.42,
    "reference_eur": 750.0,
    "deal_pct": -112,
    "deal_label": "Above market",
@@ -2125,7 +2031,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 41,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -2139,7 +2045,7 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1836.73,
+   "price_eur": 1837.41,
    "reference_eur": 750.0,
    "deal_pct": -145,
    "deal_label": "Above market",
@@ -2186,15 +2092,15 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1795.92,
+   "price_eur": 1796.58,
    "reference_eur": 750.0,
-   "deal_pct": -139,
+   "deal_pct": -140,
    "deal_label": "Above market",
-   "score": -121,
+   "score": -122,
    "score_parts": [
     [
      "Price",
-     -139
+     -140
     ],
     [
      "Wish list",
@@ -2233,7 +2139,7 @@
    "tier": 2,
    "price": 20000.0,
    "currency": "CZK",
-   "price_eur": 816.33,
+   "price_eur": 816.63,
    "reference_eur": 750.0,
    "deal_pct": -9,
    "deal_label": "Fair price",
@@ -2321,15 +2227,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
-   "found": 20
+   "ok": 41,
+   "failed": 2,
+   "found": 21
   },
   {
    "name": "Bazoš.cz",
-   "ok": 41,
-   "failed": 2,
-   "found": 27
+   "ok": 40,
+   "failed": 3,
+   "found": 24
   },
   {
    "name": "Kleinanzeigen",
