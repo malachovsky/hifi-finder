@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:53:30+00:00",
+ "generated": "2026-12-23T13:28:38+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -250,49 +250,6 @@
    "photo_count": 16,
    "photo_kind": "own",
    "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "VintageHifi.cz",
-   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
-   "title": "Sony TA-F670ES",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 347.86,
-   "reference_eur": 550.0,
-   "deal_pct": 37,
-   "deal_label": "Great price",
-   "score": 27,
-   "score_parts": [
-    [
-     "Price",
-     37
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ]
-   ],
-   "location": "E-shop (shipping)",
-   "distance_km": null,
-   "posted": null,
-   "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -1007,7 +964,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [
     "Description mentions a fault, read it first"
@@ -1343,51 +1300,6 @@
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/225511329/sony-cdp-x333es-a-cdp-x222es.php",
-   "title": "Sony CDP-X333ES a CDP-X222ES",
-   "model": "CDP-X333ES",
-   "brand": "Sony",
-   "category": "CD player",
-   "tier": 2,
-   "price": 100.0,
-   "currency": "CZK",
-   "price_eur": 4.09,
-   "reference_eur": 170.0,
-   "deal_pct": null,
-   "deal_label": null,
-   "score": -3,
-   "score_parts": [
-    [
-     "Price unknown",
-     -15
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Distance",
-     7
-    ]
-   ],
-   "location": "Frýdek - Místek 739 44",
-   "distance_km": 127,
-   "posted": "2026-10-24T12:00:00+00:00",
-   "first_seen": "2026-10-24T19:17:42+00:00",
-   "image": "https://www.bazos.cz/img/1t/329/225511329.jpg",
-   "photo_count": 1,
-   "photo_kind": "single",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Sold together with other items, price covers the set"
-   ],
    "auction": false
   },
   {
@@ -2218,20 +2130,65 @@
    "price_drop_eur": null,
    "notes": [],
    "auction": false
+  },
+  {
+   "source": "VintageHifi.cz",
+   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
+   "title": "Sony TA-F670ES",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 347.86,
+   "reference_eur": 550.0,
+   "deal_pct": 37,
+   "deal_label": "Great price",
+   "score": 27,
+   "score_parts": [
+    [
+     "Price",
+     37
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Stock photo",
+     -15
+    ]
+   ],
+   "location": "E-shop (shipping)",
+   "distance_km": null,
+   "posted": null,
+   "first_seen": "2026-11-26T00:51:15+00:00",
+   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "Not rechecked this run (source unavailable)"
+   ],
+   "auction": false
   }
  ],
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
+   "ok": 43,
+   "failed": 0,
    "found": 20
   },
   {
    "name": "Bazoš.cz",
-   "ok": 42,
-   "failed": 1,
-   "found": 25
+   "ok": 43,
+   "failed": 0,
+   "found": 24
   },
   {
    "name": "Kleinanzeigen",
@@ -2241,9 +2198,9 @@
   },
   {
    "name": "VintageHifi.cz",
-   "ok": 43,
-   "failed": 0,
-   "found": 1
+   "ok": 0,
+   "failed": 43,
+   "found": 0
   }
  ],
  "models": [
