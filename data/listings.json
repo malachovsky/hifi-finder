@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:28:38+00:00",
+ "generated": "2026-12-23T22:44:55+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 757.11,
+   "price_eur": 756.03,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -111,7 +111,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -172,7 +172,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.86,
+   "price_eur": 347.36,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -219,7 +219,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 401.06,
+   "price_eur": 400.49,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -250,6 +250,49 @@
    "photo_count": 16,
    "photo_kind": "own",
    "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "VintageHifi.cz",
+   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
+   "title": "Sony TA-F670ES",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 347.36,
+   "reference_eur": 550.0,
+   "deal_pct": 37,
+   "deal_label": "Great price",
+   "score": 27,
+   "score_parts": [
+    [
+     "Price",
+     37
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Stock photo",
+     -15
+    ]
+   ],
+   "location": "E-shop (shipping)",
+   "distance_km": null,
+   "posted": null,
+   "first_seen": "2026-11-26T00:51:15+00:00",
+   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -370,15 +413,15 @@
    "tier": 2,
    "price": 24500.0,
    "currency": "CZK",
-   "price_eur": 1002.66,
+   "price_eur": 1001.23,
    "reference_eur": 450.0,
-   "deal_pct": -123,
+   "deal_pct": -122,
    "deal_label": "Above market",
-   "score": -111,
+   "score": -110,
    "score_parts": [
     [
      "Price",
-     -123
+     -122
     ],
     [
      "Wish list",
@@ -407,7 +450,7 @@
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -515,7 +558,7 @@
    "tier": 3,
    "price": 18000.0,
    "currency": "CZK",
-   "price_eur": 736.65,
+   "price_eur": 735.59,
    "reference_eur": 350.0,
    "deal_pct": -110,
    "deal_label": "Above market",
@@ -540,50 +583,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198208545/sony-ta-630esd.php",
-   "title": "Sony ta 630esd",
-   "model": "TA-F630ESD",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 320.0,
-   "currency": "EUR",
-   "price_eur": 320.0,
-   "reference_eur": 350.0,
-   "deal_pct": 9,
-   "deal_label": "Good price",
-   "score": 26,
-   "score_parts": [
-    [
-     "Price",
-     9
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Lučenec 986 01",
-   "distance_km": 72,
-   "posted": "2026-12-05T12:00:00+00:00",
-   "first_seen": "2026-12-05T15:26:23+00:00",
-   "image": "https://www.bazos.sk/img/1t/545/198208545.jpg?t=1797945868",
-   "photo_count": 10,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "not_made",
-   "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -597,15 +597,15 @@
    "tier": 3,
    "price": 8900.0,
    "currency": "CZK",
-   "price_eur": 364.23,
+   "price_eur": 363.71,
    "reference_eur": 250.0,
-   "deal_pct": -46,
+   "deal_pct": -45,
    "deal_label": "Above market",
-   "score": -55,
+   "score": -54,
    "score_parts": [
     [
      "Price",
-     -46
+     -45
     ],
     [
      "No remote",
@@ -691,7 +691,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1064.01,
+   "price_eur": 1062.48,
    "reference_eur": 600.0,
    "deal_pct": -77,
    "deal_label": "Above market",
@@ -728,7 +728,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 2,
    "notes": [],
    "auction": false
   },
@@ -838,15 +838,15 @@
    "tier": 2,
    "price": 11990.0,
    "currency": "CZK",
-   "price_eur": 490.69,
+   "price_eur": 489.99,
    "reference_eur": 300.0,
-   "deal_pct": -64,
+   "deal_pct": -63,
    "deal_label": "Above market",
-   "score": -45,
+   "score": -44,
    "score_parts": [
     [
      "Price",
-     -64
+     -63
     ],
     [
      "Wish list",
@@ -885,7 +885,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 409.25,
+   "price_eur": 408.66,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -969,53 +969,6 @@
    "notes": [
     "Description mentions a fault, read it first"
    ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198736703/marantz-pm6007-integrovany-stereo-zosilnovac-stav-noveho.php",
-   "title": "Marantz PM6007 – integrovaný stereo zosilňovač (stav nového",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 350.0,
-   "currency": "EUR",
-   "price_eur": 350.0,
-   "reference_eur": 330.0,
-   "deal_pct": -6,
-   "deal_label": "Fair price",
-   "score": 15,
-   "score_parts": [
-    [
-     "Price",
-     -6
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     7
-    ]
-   ],
-   "location": "Košice-okolie 045 01",
-   "distance_km": 137,
-   "posted": "2026-12-22T12:00:00+00:00",
-   "first_seen": "2026-12-22T00:18:06+00:00",
-   "image": "https://www.bazos.sk/img/1t/703/198736703.jpg",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
    "auction": false
   },
   {
@@ -1171,7 +1124,7 @@
    "tier": 1,
    "price": 11900.0,
    "currency": "CZK",
-   "price_eur": 487.01,
+   "price_eur": 486.31,
    "reference_eur": 400.0,
    "deal_pct": -22,
    "deal_label": "Above market",
@@ -1218,7 +1171,7 @@
    "tier": 1,
    "price": 7900.0,
    "currency": "CZK",
-   "price_eur": 323.31,
+   "price_eur": 322.84,
    "reference_eur": 400.0,
    "deal_pct": 19,
    "deal_label": "Good price",
@@ -1265,7 +1218,7 @@
    "tier": 1,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 368.32,
+   "price_eur": 367.8,
    "reference_eur": 400.0,
    "deal_pct": 8,
    "deal_label": "Good price",
@@ -1312,15 +1265,15 @@
    "tier": 2,
    "price": 7999.0,
    "currency": "CZK",
-   "price_eur": 327.36,
+   "price_eur": 326.89,
    "reference_eur": 120.0,
-   "deal_pct": -173,
+   "deal_pct": -172,
    "deal_label": "Above market",
-   "score": -177,
+   "score": -176,
    "score_parts": [
     [
      "Price",
-     -173
+     -172
     ],
     [
      "Wish list",
@@ -1363,15 +1316,15 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 367.91,
+   "price_eur": 367.39,
    "reference_eur": 120.0,
-   "deal_pct": -207,
+   "deal_pct": -206,
    "deal_label": "Above market",
-   "score": -197,
+   "score": -196,
    "score_parts": [
     [
      "Price",
-     -207
+     -206
     ],
     [
      "Wish list",
@@ -1410,7 +1363,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 245.14,
+   "price_eur": 244.79,
    "reference_eur": 120.0,
    "deal_pct": -104,
    "deal_label": "Above market",
@@ -1461,15 +1414,15 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.86,
+   "price_eur": 347.36,
    "reference_eur": 120.0,
-   "deal_pct": -190,
+   "deal_pct": -189,
    "deal_label": "Above market",
-   "score": -184,
+   "score": -183,
    "score_parts": [
     [
      "Price",
-     -190
+     -189
     ],
     [
      "Wish list",
@@ -1612,7 +1565,7 @@
    "tier": 2,
    "price": 2400.0,
    "currency": "CZK",
-   "price_eur": 98.22,
+   "price_eur": 98.08,
    "reference_eur": 100.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1741,7 +1694,7 @@
    "distance_km": 36,
    "posted": "2026-11-12T12:00:00+00:00",
    "first_seen": "2026-11-12T13:34:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1797935273",
+   "image": "https://www.bazos.sk/img/1t/101/197434101.jpg?t=1798040144",
    "photo_count": 1,
    "photo_kind": "own",
    "photo_reason": null,
@@ -1753,7 +1706,7 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227690838/denon-rcd-100drm-550.php",
+   "url": "https://elektro.bazos.cz/inzerat/228095774/denon-rcd-100drm-550.php",
    "title": "DENON RCD-100,DRM-550",
    "model": "DRM-540 / DRM-550",
    "brand": "Denon",
@@ -1761,7 +1714,7 @@
    "tier": 2,
    "price": 5500.0,
    "currency": "CZK",
-   "price_eur": 225.09,
+   "price_eur": 224.77,
    "reference_eur": 100.0,
    "deal_pct": -125,
    "deal_label": "Above market",
@@ -1790,14 +1743,14 @@
    ],
    "location": "Praha 10 101 00",
    "distance_km": 369,
-   "posted": "2026-12-13T12:00:00+00:00",
-   "first_seen": "2026-12-13T21:12:26+00:00",
-   "image": "https://www.bazos.cz/img/1t/838/227690838.jpg",
+   "posted": "2026-12-23T12:00:00+00:00",
+   "first_seen": "2026-12-23T22:44:55+00:00",
+   "image": "https://www.bazos.cz/img/1t/774/228095774.jpg",
    "photo_count": 7,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": false,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1861,7 +1814,7 @@
    "tier": 1,
    "price": 50000.0,
    "currency": "CZK",
-   "price_eur": 2046.25,
+   "price_eur": 2043.32,
    "reference_eur": 500.0,
    "deal_pct": -309,
    "deal_label": "Above market",
@@ -1894,7 +1847,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 3,
    "notes": [],
    "auction": false
   },
@@ -2004,7 +1957,7 @@
    "tier": 2,
    "price": 39000.0,
    "currency": "CZK",
-   "price_eur": 1596.07,
+   "price_eur": 1593.79,
    "reference_eur": 750.0,
    "deal_pct": -113,
    "deal_label": "Above market",
@@ -2033,7 +1986,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 2,
    "notes": [],
    "auction": false
   },
@@ -2047,15 +2000,15 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1841.62,
+   "price_eur": 1838.99,
    "reference_eur": 750.0,
-   "deal_pct": -146,
+   "deal_pct": -145,
    "deal_label": "Above market",
-   "score": -129,
+   "score": -128,
    "score_parts": [
     [
      "Price",
-     -146
+     -145
     ],
     [
      "Wish list",
@@ -2080,7 +2033,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 3,
    "notes": [],
    "auction": false
   },
@@ -2094,7 +2047,7 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1800.7,
+   "price_eur": 1798.12,
    "reference_eur": 750.0,
    "deal_pct": -140,
    "deal_label": "Above market",
@@ -2127,62 +2080,17 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 3,
    "notes": [],
-   "auction": false
-  },
-  {
-   "source": "VintageHifi.cz",
-   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
-   "title": "Sony TA-F670ES",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 347.86,
-   "reference_eur": 550.0,
-   "deal_pct": 37,
-   "deal_label": "Great price",
-   "score": 27,
-   "score_parts": [
-    [
-     "Price",
-     37
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ]
-   ],
-   "location": "E-shop (shipping)",
-   "distance_km": null,
-   "posted": null,
-   "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Not rechecked this run (source unavailable)"
-   ],
    "auction": false
   }
  ],
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 43,
-   "failed": 0,
-   "found": 20
+   "ok": 41,
+   "failed": 2,
+   "found": 18
   },
   {
    "name": "Bazoš.cz",
@@ -2198,9 +2106,9 @@
   },
   {
    "name": "VintageHifi.cz",
-   "ok": 0,
-   "failed": 43,
-   "found": 0
+   "ok": 43,
+   "failed": 0,
+   "found": 1
   }
  ],
  "models": [
