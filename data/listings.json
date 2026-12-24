@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:36:26+00:00",
+ "generated": "2026-12-24T22:39:12+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 756.03,
+   "price_eur": 755.32,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -111,7 +111,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -172,7 +172,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.36,
+   "price_eur": 347.04,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -219,7 +219,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 400.49,
+   "price_eur": 400.11,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -250,49 +250,6 @@
    "photo_count": 16,
    "photo_kind": "own",
    "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "VintageHifi.cz",
-   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
-   "title": "Sony TA-F670ES",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 347.36,
-   "reference_eur": 550.0,
-   "deal_pct": 37,
-   "deal_label": "Great price",
-   "score": 27,
-   "score_parts": [
-    [
-     "Price",
-     37
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ]
-   ],
-   "location": "E-shop (shipping)",
-   "distance_km": null,
-   "posted": null,
-   "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -413,7 +370,7 @@
    "tier": 2,
    "price": 24500.0,
    "currency": "CZK",
-   "price_eur": 1001.23,
+   "price_eur": 1000.29,
    "reference_eur": 450.0,
    "deal_pct": -122,
    "deal_label": "Above market",
@@ -450,7 +407,7 @@
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -558,7 +515,7 @@
    "tier": 3,
    "price": 18000.0,
    "currency": "CZK",
-   "price_eur": 735.59,
+   "price_eur": 734.9,
    "reference_eur": 350.0,
    "deal_pct": -110,
    "deal_label": "Above market",
@@ -583,7 +540,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 1,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -640,7 +597,7 @@
    "tier": 3,
    "price": 8900.0,
    "currency": "CZK",
-   "price_eur": 363.71,
+   "price_eur": 363.37,
    "reference_eur": 250.0,
    "deal_pct": -45,
    "deal_label": "Above market",
@@ -734,7 +691,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1062.48,
+   "price_eur": 1061.49,
    "reference_eur": 600.0,
    "deal_pct": -77,
    "deal_label": "Above market",
@@ -771,7 +728,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": 2,
+   "price_drop_eur": null,
    "notes": [],
    "auction": false
   },
@@ -881,7 +838,7 @@
    "tier": 2,
    "price": 11990.0,
    "currency": "CZK",
-   "price_eur": 489.99,
+   "price_eur": 489.53,
    "reference_eur": 300.0,
    "deal_pct": -63,
    "deal_label": "Above market",
@@ -928,7 +885,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 408.66,
+   "price_eur": 408.28,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -1159,6 +1116,147 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/225706790/wharfedale-diamond-107-reprosoustava.php",
+   "title": "Wharfedale Diamond 10.7 reprosoustava",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 11900.0,
+   "currency": "CZK",
+   "price_eur": 485.85,
+   "reference_eur": 400.0,
+   "deal_pct": -21,
+   "deal_label": "Above market",
+   "score": 0,
+   "score_parts": [
+    [
+     "Price",
+     -21
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Šumperk 789 85",
+   "distance_km": 199,
+   "posted": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-10T22:17:36+00:00",
+   "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/225705743/denon-dra-800h-stereo-hi-fi-receiver.php",
+   "title": "Denon DRA-800H stereo Hi-Fi receiver",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 7900.0,
+   "currency": "CZK",
+   "price_eur": 322.54,
+   "reference_eur": 400.0,
+   "deal_pct": 19,
+   "deal_label": "Good price",
+   "score": 40,
+   "score_parts": [
+    [
+     "Price",
+     19
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Šumperk 789 85",
+   "distance_km": 199,
+   "posted": "2026-12-19T12:00:00+00:00",
+   "first_seen": "2026-12-10T22:17:36+00:00",
+   "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227655343/stereo-receiver-denon-dra-800h.php",
+   "title": "Stereo receiver Denon DRA-800H",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 9000.0,
+   "currency": "CZK",
+   "price_eur": 367.45,
+   "reference_eur": 400.0,
+   "deal_pct": 8,
+   "deal_label": "Good price",
+   "score": 21,
+   "score_parts": [
+    [
+     "Price",
+     8
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Distance",
+     -7
+    ]
+   ],
+   "location": "Praha 9 193 00",
+   "distance_km": 361,
+   "posted": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12T21:54:14+00:00",
+   "image": "https://www.bazos.cz/img/1t/343/227655343.jpg",
+   "photo_count": 1,
+   "photo_kind": "single",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227827120/sony-cdp-x222es-cd-prehravac-rady-es.php",
    "title": "Sony CDP-X222ES, CD přehrávač řady ES",
    "model": "CDP-X222ES",
@@ -1167,7 +1265,7 @@
    "tier": 2,
    "price": 7999.0,
    "currency": "CZK",
-   "price_eur": 326.89,
+   "price_eur": 326.58,
    "reference_eur": 120.0,
    "deal_pct": -172,
    "deal_label": "Above market",
@@ -1218,7 +1316,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 367.39,
+   "price_eur": 367.04,
    "reference_eur": 120.0,
    "deal_pct": -206,
    "deal_label": "Above market",
@@ -1265,7 +1363,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 244.79,
+   "price_eur": 244.56,
    "reference_eur": 120.0,
    "deal_pct": -104,
    "deal_label": "Above market",
@@ -1316,7 +1414,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.36,
+   "price_eur": 347.04,
    "reference_eur": 120.0,
    "deal_pct": -189,
    "deal_label": "Above market",
@@ -1467,7 +1565,7 @@
    "tier": 2,
    "price": 2400.0,
    "currency": "CZK",
-   "price_eur": 98.08,
+   "price_eur": 97.99,
    "reference_eur": 100.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1616,7 +1714,7 @@
    "tier": 2,
    "price": 5500.0,
    "currency": "CZK",
-   "price_eur": 224.77,
+   "price_eur": 224.55,
    "reference_eur": 100.0,
    "deal_pct": -125,
    "deal_label": "Above market",
@@ -1716,15 +1814,15 @@
    "tier": 1,
    "price": 50000.0,
    "currency": "CZK",
-   "price_eur": 2043.32,
+   "price_eur": 2041.4,
    "reference_eur": 500.0,
-   "deal_pct": -309,
+   "deal_pct": -308,
    "deal_label": "Above market",
-   "score": -292,
+   "score": -291,
    "score_parts": [
     [
      "Price",
-     -309
+     -308
     ],
     [
      "Wish list",
@@ -1749,7 +1847,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 3,
+   "price_drop_eur": 2,
    "notes": [],
    "auction": false
   },
@@ -1859,15 +1957,15 @@
    "tier": 2,
    "price": 39000.0,
    "currency": "CZK",
-   "price_eur": 1593.79,
+   "price_eur": 1592.29,
    "reference_eur": 750.0,
-   "deal_pct": -113,
+   "deal_pct": -112,
    "deal_label": "Above market",
-   "score": -115,
+   "score": -114,
    "score_parts": [
     [
      "Price",
-     -113
+     -112
     ],
     [
      "Wish list",
@@ -1902,7 +2000,7 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1838.99,
+   "price_eur": 1837.26,
    "reference_eur": 750.0,
    "deal_pct": -145,
    "deal_label": "Above market",
@@ -1935,7 +2033,7 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 3,
+   "price_drop_eur": 2,
    "notes": [],
    "auction": false
   },
@@ -1949,7 +2047,7 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1798.12,
+   "price_eur": 1796.43,
    "reference_eur": 750.0,
    "deal_pct": -140,
    "deal_label": "Above market",
@@ -1982,23 +2080,68 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": 3,
+   "price_drop_eur": 2,
    "notes": [],
+   "auction": false
+  },
+  {
+   "source": "VintageHifi.cz",
+   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
+   "title": "Sony TA-F670ES",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 347.36,
+   "reference_eur": 550.0,
+   "deal_pct": 37,
+   "deal_label": "Great price",
+   "score": 27,
+   "score_parts": [
+    [
+     "Price",
+     37
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Stock photo",
+     -15
+    ]
+   ],
+   "location": "E-shop (shipping)",
+   "distance_km": null,
+   "posted": null,
+   "first_seen": "2026-11-26T00:51:15+00:00",
+   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "Not rechecked this run (source unavailable)"
+   ],
    "auction": false
   }
  ],
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
+   "ok": 43,
+   "failed": 0,
    "found": 19
   },
   {
    "name": "Bazoš.cz",
-   "ok": 41,
-   "failed": 2,
-   "found": 21
+   "ok": 43,
+   "failed": 0,
+   "found": 24
   },
   {
    "name": "Kleinanzeigen",
@@ -2008,9 +2151,9 @@
   },
   {
    "name": "VintageHifi.cz",
-   "ok": 43,
-   "failed": 0,
-   "found": 1
+   "ok": 0,
+   "failed": 43,
+   "found": 0
   }
  ],
  "models": [
