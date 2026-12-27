@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T21:36:38+00:00",
+ "generated": "2026-12-27T12:56:18+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -1448,57 +1448,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/225687649/sony-cdp-x222es-plne-funkcni-espritovyy-cd-prehravac.php",
-   "title": "SONY CDP-X222ES, plně funkční espritovyý CD přehrávač",
-   "model": "CDP-X222ES",
-   "brand": "Sony",
-   "category": "CD player",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 347.04,
-   "reference_eur": 120.0,
-   "deal_pct": -189,
-   "deal_label": "Above market",
-   "score": -183,
-   "score_parts": [
-    [
-     "Price",
-     -189
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "No remote",
-     -8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Brno 602 00",
-   "distance_km": 193,
-   "posted": "2026-10-28T12:00:00+00:00",
-   "first_seen": "2026-10-28T21:31:51+00:00",
-   "image": "https://www.bazos.cz/img/1t/649/225687649.jpg?t=1793186366",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "no",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/198447140/Zostava-YAMAHA-Hifi-domace-kino.php",
    "title": "Zostava YAMAHA Hifi -domáce kino",
@@ -2131,15 +2080,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 43,
-   "failed": 0,
+   "ok": 40,
+   "failed": 3,
    "found": 19
   },
   {
    "name": "Bazoš.cz",
    "ok": 42,
    "failed": 1,
-   "found": 24
+   "found": 23
   },
   {
    "name": "Kleinanzeigen",
