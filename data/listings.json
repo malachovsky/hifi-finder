@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T12:56:18+00:00",
+ "generated": "2026-12-27T22:00:33+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -631,53 +631,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227819857/zesilovac-sony-ta-f590es.php",
-   "title": "zesilovač Sony TA-F590ES",
-   "model": "TA-F590ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 8900.0,
-   "currency": "CZK",
-   "price_eur": 363.37,
-   "reference_eur": 250.0,
-   "deal_pct": -45,
-   "deal_label": "Above market",
-   "score": -54,
-   "score_parts": [
-    [
-     "Price",
-     -45
-    ],
-    [
-     "No remote",
-     -8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Praha 9 190 00",
-   "distance_km": 368,
-   "posted": "2026-12-16T12:00:00+00:00",
-   "first_seen": "2026-12-16T16:57:40+00:00",
-   "image": "https://www.bazos.cz/img/1t/857/227819857.jpg?t=1797408118",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "no",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/197286068/marantz-pm8006.php",
    "title": "Marantz PM8006",
@@ -869,53 +822,6 @@
    "notes": [
     "No price given"
    ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227626506/marantz-pm-7000-absolutni-top-stav.php",
-   "title": "Marantz PM-7000 Absolutní Top stav",
-   "model": "PM-7000",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 11990.0,
-   "currency": "CZK",
-   "price_eur": 489.53,
-   "reference_eur": 300.0,
-   "deal_pct": -63,
-   "deal_label": "Above market",
-   "score": -44,
-   "score_parts": [
-    [
-     "Price",
-     -63
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     8
-    ]
-   ],
-   "location": "Karviná 737 01",
-   "distance_km": 116,
-   "posted": "2026-12-11T12:00:00+00:00",
-   "first_seen": "2026-12-11T23:09:40+00:00",
-   "image": "https://www.bazos.cz/img/1t/506/227626506.jpg?t=1797002308",
-   "photo_count": 18,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
    "auction": false
   },
   {
@@ -1900,17 +1806,17 @@
    "brand": "Technics",
    "category": "Turntable",
    "tier": 2,
-   "price": 4100.0,
+   "price": 3900.0,
    "currency": "EUR",
-   "price_eur": 4100.0,
+   "price_eur": 3900.0,
    "reference_eur": 750.0,
-   "deal_pct": -447,
+   "deal_pct": -420,
    "deal_label": "Above market",
-   "score": -451,
+   "score": -424,
    "score_parts": [
     [
      "Price",
-     -447
+     -420
     ],
     [
      "Wish list",
@@ -1929,7 +1835,7 @@
    "distance_km": 155,
    "posted": "2026-10-29T12:00:00+00:00",
    "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/924/196993924.jpg?t=1797722485",
+   "image": "https://www.bazos.sk/img/1t/924/196993924.jpg?t=1798395308",
    "photo_count": 2,
    "photo_kind": "stock",
    "photo_reason": "Professional studio photo, clean white background, manufacturer lighting",
@@ -2080,15 +1986,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 40,
-   "failed": 3,
+   "ok": 43,
+   "failed": 0,
    "found": 19
   },
   {
    "name": "Bazoš.cz",
    "ok": 42,
    "failed": 1,
-   "found": 23
+   "found": 21
   },
   {
    "name": "Kleinanzeigen",
