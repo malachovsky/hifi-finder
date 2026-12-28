@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:00:33+00:00",
+ "generated": "2026-12-28T16:03:21+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 755.32,
+   "price_eur": 754.55,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -172,7 +172,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.04,
+   "price_eur": 346.68,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -219,7 +219,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 400.11,
+   "price_eur": 399.71,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -266,7 +266,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.04,
+   "price_eur": 346.68,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -413,7 +413,7 @@
    "tier": 2,
    "price": 24500.0,
    "currency": "CZK",
-   "price_eur": 1000.29,
+   "price_eur": 999.27,
    "reference_eur": 450.0,
    "deal_pct": -122,
    "deal_label": "Above market",
@@ -450,7 +450,7 @@
    "photo_reason": "Same photo in another seller's listing",
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -558,7 +558,7 @@
    "tier": 3,
    "price": 18000.0,
    "currency": "CZK",
-   "price_eur": 734.9,
+   "price_eur": 734.15,
    "reference_eur": 350.0,
    "deal_pct": -110,
    "deal_label": "Above market",
@@ -687,7 +687,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1061.49,
+   "price_eur": 1060.4,
    "reference_eur": 600.0,
    "deal_pct": -77,
    "deal_label": "Above market",
@@ -724,7 +724,7 @@
    "photo_reason": null,
    "remote": "yes",
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   },
@@ -834,7 +834,7 @@
    "tier": 1,
    "price": 10000.0,
    "currency": "CZK",
-   "price_eur": 408.28,
+   "price_eur": 407.86,
    "reference_eur": 450.0,
    "deal_pct": 9,
    "deal_label": "Good price",
@@ -1065,54 +1065,7 @@
   },
   {
    "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/225706790/wharfedale-diamond-107-reprosoustava.php",
-   "title": "Wharfedale Diamond 10.7 reprosoustava",
-   "model": "DRA-800H",
-   "brand": "Denon",
-   "category": "Amplifier",
-   "tier": 1,
-   "price": 11900.0,
-   "currency": "CZK",
-   "price_eur": 485.85,
-   "reference_eur": 400.0,
-   "deal_pct": -21,
-   "deal_label": "Above market",
-   "score": 0,
-   "score_parts": [
-    [
-     "Price",
-     -21
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Šumperk 789 85",
-   "distance_km": 199,
-   "posted": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/790/225706790.jpg?t=1797345547",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/225705743/denon-dra-800h-stereo-hi-fi-receiver.php",
+   "url": "https://hudba.bazos.cz/inzerat/228238253/denon-dra-800h-stereo-hi-fi-receiver.php",
    "title": "Denon DRA-800H stereo Hi-Fi receiver",
    "model": "DRA-800H",
    "brand": "Denon",
@@ -1120,7 +1073,7 @@
    "tier": 1,
    "price": 7900.0,
    "currency": "CZK",
-   "price_eur": 322.54,
+   "price_eur": 322.21,
    "reference_eur": 400.0,
    "deal_pct": 19,
    "deal_label": "Good price",
@@ -1145,14 +1098,61 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-19T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.cz/img/1t/743/225705743.jpg?t=1797345604",
+   "posted": "2026-12-28T12:00:00+00:00",
+   "first_seen": "2026-12-28T16:03:21+00:00",
+   "image": "https://www.bazos.cz/img/1t/253/228238253.jpg?t=1798449748",
    "photo_count": 4,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": false,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/228238254/wharfedale-diamond-107-reprosoustava.php",
+   "title": "Wharfedale Diamond 10.7 reprosoustava",
+   "model": "DRA-800H",
+   "brand": "Denon",
+   "category": "Amplifier",
+   "tier": 1,
+   "price": 11900.0,
+   "currency": "CZK",
+   "price_eur": 485.36,
+   "reference_eur": 400.0,
+   "deal_pct": -21,
+   "deal_label": "Above market",
+   "score": 0,
+   "score_parts": [
+    [
+     "Price",
+     -21
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Šumperk 789 85",
+   "distance_km": 199,
+   "posted": "2026-12-28T12:00:00+00:00",
+   "first_seen": "2026-12-28T16:03:21+00:00",
+   "image": "https://www.bazos.cz/img/1t/254/228238254.jpg?t=1798449802",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1167,7 +1167,7 @@
    "tier": 1,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 367.45,
+   "price_eur": 367.08,
    "reference_eur": 400.0,
    "deal_pct": 8,
    "deal_label": "Good price",
@@ -1206,6 +1206,57 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/228232179/sony-cdp-x222es-plne-funkcni-espritovyy-cd-prehravac.php",
+   "title": "SONY CDP-X222ES, plně funkční espritovyý CD přehrávač",
+   "model": "CDP-X222ES",
+   "brand": "Sony",
+   "category": "CD player",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 346.68,
+   "reference_eur": 120.0,
+   "deal_pct": -189,
+   "deal_label": "Above market",
+   "score": -183,
+   "score_parts": [
+    [
+     "Price",
+     -189
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "No remote",
+     -8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Brno 602 00",
+   "distance_km": 193,
+   "posted": "2026-12-28T12:00:00+00:00",
+   "first_seen": "2026-12-28T16:03:21+00:00",
+   "image": "https://www.bazos.cz/img/1t/179/228232179.jpg",
+   "photo_count": 5,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "no",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227827120/sony-cdp-x222es-cd-prehravac-rady-es.php",
    "title": "Sony CDP-X222ES, CD přehrávač řady ES",
    "model": "CDP-X222ES",
@@ -1214,7 +1265,7 @@
    "tier": 2,
    "price": 7999.0,
    "currency": "CZK",
-   "price_eur": 326.58,
+   "price_eur": 326.25,
    "reference_eur": 120.0,
    "deal_pct": -172,
    "deal_label": "Above market",
@@ -1265,7 +1316,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 367.04,
+   "price_eur": 366.67,
    "reference_eur": 120.0,
    "deal_pct": -206,
    "deal_label": "Above market",
@@ -1312,7 +1363,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 244.56,
+   "price_eur": 244.31,
    "reference_eur": 120.0,
    "deal_pct": -104,
    "deal_label": "Above market",
@@ -1463,7 +1514,7 @@
    "tier": 2,
    "price": 2400.0,
    "currency": "CZK",
-   "price_eur": 97.99,
+   "price_eur": 97.89,
    "reference_eur": 100.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1604,6 +1655,53 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/228240195/tapedeck-denon-drm-550-gold.php",
+   "title": "Tapedeck DENON DRM-550 GOLD",
+   "model": "DRM-540 / DRM-550",
+   "brand": "Denon",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 4000.0,
+   "currency": "CZK",
+   "price_eur": 163.15,
+   "reference_eur": 100.0,
+   "deal_pct": -63,
+   "deal_label": "Above market",
+   "score": -58,
+   "score_parts": [
+    [
+     "Price",
+     -63
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -6
+    ]
+   ],
+   "location": "Praha - východ 251 01",
+   "distance_km": 354,
+   "posted": "2026-12-28T12:00:00+00:00",
+   "first_seen": "2026-12-28T16:03:21+00:00",
+   "image": "https://www.bazos.cz/img/1t/195/228240195.jpg",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/228095774/denon-rcd-100drm-550.php",
    "title": "DENON RCD-100,DRM-550",
    "model": "DRM-540 / DRM-550",
@@ -1612,15 +1710,15 @@
    "tier": 2,
    "price": 5500.0,
    "currency": "CZK",
-   "price_eur": 224.55,
+   "price_eur": 224.32,
    "reference_eur": 100.0,
-   "deal_pct": -125,
+   "deal_pct": -124,
    "deal_label": "Above market",
-   "score": -113,
+   "score": -112,
    "score_parts": [
     [
      "Price",
-     -125
+     -124
     ],
     [
      "Wish list",
@@ -1712,7 +1810,7 @@
    "tier": 1,
    "price": 50000.0,
    "currency": "CZK",
-   "price_eur": 2041.4,
+   "price_eur": 2039.32,
    "reference_eur": 500.0,
    "deal_pct": -308,
    "deal_label": "Above market",
@@ -1799,53 +1897,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://hudba.bazos.sk/inzerat/196993924/technics-sl-1200-m7l-mk7-limited-2-kusy.php",
-   "title": "Technics SL-1200 M7L - MK7 Limited 2 kusy",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 3900.0,
-   "currency": "EUR",
-   "price_eur": 3900.0,
-   "reference_eur": 750.0,
-   "deal_pct": -420,
-   "deal_label": "Above market",
-   "score": -424,
-   "score_parts": [
-    [
-     "Price",
-     -420
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ],
-    [
-     "Distance",
-     6
-    ]
-   ],
-   "location": "Bratislava 831 07",
-   "distance_km": 155,
-   "posted": "2026-10-29T12:00:00+00:00",
-   "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/924/196993924.jpg?t=1798395308",
-   "photo_count": 2,
-   "photo_kind": "stock",
-   "photo_reason": "Professional studio photo, clean white background, manufacturer lighting",
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": 200,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227719850/technics-sl-1200m7gew-55th-anniversary-nerozbaleny.php",
    "title": "TECHNICS SL-1200M7GEW 55th Anniversary, nerozbalený",
@@ -1855,7 +1906,7 @@
    "tier": 2,
    "price": 39000.0,
    "currency": "CZK",
-   "price_eur": 1592.29,
+   "price_eur": 1590.67,
    "reference_eur": 750.0,
    "deal_pct": -112,
    "deal_label": "Above market",
@@ -1898,7 +1949,7 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1837.26,
+   "price_eur": 1835.39,
    "reference_eur": 750.0,
    "deal_pct": -145,
    "deal_label": "Above market",
@@ -1945,15 +1996,15 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1796.43,
+   "price_eur": 1794.6,
    "reference_eur": 750.0,
-   "deal_pct": -140,
+   "deal_pct": -139,
    "deal_label": "Above market",
-   "score": -122,
+   "score": -121,
    "score_parts": [
     [
      "Price",
-     -140
+     -139
     ],
     [
      "Wish list",
@@ -1986,15 +2037,15 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 43,
-   "failed": 0,
-   "found": 19
+   "ok": 41,
+   "failed": 2,
+   "found": 18
   },
   {
    "name": "Bazoš.cz",
-   "ok": 42,
-   "failed": 1,
-   "found": 21
+   "ok": 43,
+   "failed": 0,
+   "found": 23
   },
   {
    "name": "Kleinanzeigen",
