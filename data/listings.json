@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:40:16+00:00",
+ "generated": "2026-12-29T14:49:40+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -580,53 +580,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/197286068/marantz-pm8006.php",
-   "title": "Marantz PM8006",
-   "model": "PM8006",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 1000.0,
-   "currency": "EUR",
-   "price_eur": 1000.0,
-   "reference_eur": 600.0,
-   "deal_pct": -67,
-   "deal_label": "Above market",
-   "score": -44,
-   "score_parts": [
-    [
-     "Price",
-     -67
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     12
-    ]
-   ],
-   "location": "Martin 038 61",
-   "distance_km": 45,
-   "posted": "2026-11-20T12:00:00+00:00",
-   "first_seen": "2026-11-08T11:45:51+00:00",
-   "image": "https://www.bazos.sk/img/1t/068/197286068.jpg?t=1794513981",
-   "photo_count": 16,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226217890/marantz-pm8006-stereo-amplifier-dalkovy.php",
    "title": "MARANTZ PM8006 STEREO AMPLIFIER + DALKOVY",
@@ -815,7 +768,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [
     "Description mentions a fault, read it first"
@@ -1750,55 +1703,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.sk",
-   "url": "https://hudba.bazos.sk/inzerat/197013851/technics-sl-1200-mk7-limited.php",
-   "title": "Technics sl 1200 mk7 limited",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 1800.0,
-   "currency": "EUR",
-   "price_eur": 1800.0,
-   "reference_eur": 750.0,
-   "deal_pct": -140,
-   "deal_label": "Above market",
-   "score": -121,
-   "score_parts": [
-    [
-     "Price",
-     -140
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     8
-    ]
-   ],
-   "location": "Nové Zámky 940 02",
-   "distance_km": 109,
-   "posted": "2026-10-30T12:00:00+00:00",
-   "first_seen": "2026-11-01T10:49:22+00:00",
-   "image": "https://www.bazos.sk/img/1t/851/197013851.jpg?t=1798482124",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": 100,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
-   "auction": false
-  },
-  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227719850/technics-sl-1200m7gew-55th-anniversary-nerozbaleny.php",
    "title": "TECHNICS SL-1200M7GEW 55th Anniversary, nerozbalený",
@@ -1939,9 +1843,9 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 42,
-   "failed": 1,
-   "found": 17
+   "ok": 41,
+   "failed": 2,
+   "found": 15
   },
   {
    "name": "Bazoš.cz",
