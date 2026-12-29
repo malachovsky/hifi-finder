@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T14:49:40+00:00",
+ "generated": "2026-12-29T23:20:06+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 754.55,
+   "price_eur": 753.75,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -172,7 +172,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 346.68,
+   "price_eur": 346.32,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -219,7 +219,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 399.71,
+   "price_eur": 399.28,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -266,7 +266,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 346.68,
+   "price_eur": 346.32,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -413,7 +413,7 @@
    "tier": 2,
    "price": 24500.0,
    "currency": "CZK",
-   "price_eur": 999.27,
+   "price_eur": 998.21,
    "reference_eur": 450.0,
    "deal_pct": -122,
    "deal_label": "Above market",
@@ -507,7 +507,7 @@
    "tier": 3,
    "price": 18000.0,
    "currency": "CZK",
-   "price_eur": 734.15,
+   "price_eur": 733.38,
    "reference_eur": 350.0,
    "deal_pct": -110,
    "deal_label": "Above market",
@@ -580,6 +580,53 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/197286068/marantz-pm8006.php",
+   "title": "Marantz PM8006",
+   "model": "PM8006",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 1000.0,
+   "currency": "EUR",
+   "price_eur": 1000.0,
+   "reference_eur": 600.0,
+   "deal_pct": -67,
+   "deal_label": "Above market",
+   "score": -44,
+   "score_parts": [
+    [
+     "Price",
+     -67
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     12
+    ]
+   ],
+   "location": "Martin 038 61",
+   "distance_km": 45,
+   "posted": "2026-11-20T12:00:00+00:00",
+   "first_seen": "2026-11-08T11:45:51+00:00",
+   "image": "https://www.bazos.sk/img/1t/068/197286068.jpg?t=1794513981",
+   "photo_count": 16,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/226217890/marantz-pm8006-stereo-amplifier-dalkovy.php",
    "title": "MARANTZ PM8006 STEREO AMPLIFIER + DALKOVY",
@@ -589,7 +636,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1060.4,
+   "price_eur": 1059.28,
    "reference_eur": 600.0,
    "deal_pct": -77,
    "deal_label": "Above market",
@@ -928,15 +975,15 @@
    "tier": 1,
    "price": 7900.0,
    "currency": "CZK",
-   "price_eur": 322.21,
+   "price_eur": 321.87,
    "reference_eur": 400.0,
-   "deal_pct": 19,
+   "deal_pct": 20,
    "deal_label": "Good price",
-   "score": 40,
+   "score": 41,
    "score_parts": [
     [
      "Price",
-     19
+     20
     ],
     [
      "Wish list",
@@ -953,7 +1000,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-29T12:00:00+00:00",
+   "posted": "2026-12-30T12:00:00+00:00",
    "first_seen": "2026-12-28T16:03:21+00:00",
    "image": "https://www.bazos.cz/img/1t/253/228238253.jpg?t=1798449748",
    "photo_count": 4,
@@ -975,7 +1022,7 @@
    "tier": 1,
    "price": 11900.0,
    "currency": "CZK",
-   "price_eur": 485.36,
+   "price_eur": 484.84,
    "reference_eur": 400.0,
    "deal_pct": -21,
    "deal_label": "Above market",
@@ -1022,7 +1069,7 @@
    "tier": 1,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 367.08,
+   "price_eur": 366.69,
    "reference_eur": 400.0,
    "deal_pct": 8,
    "deal_label": "Good price",
@@ -1069,7 +1116,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 346.68,
+   "price_eur": 346.32,
    "reference_eur": 120.0,
    "deal_pct": -189,
    "deal_label": "Above market",
@@ -1120,7 +1167,7 @@
    "tier": 2,
    "price": 7999.0,
    "currency": "CZK",
-   "price_eur": 326.25,
+   "price_eur": 325.9,
    "reference_eur": 120.0,
    "deal_pct": -172,
    "deal_label": "Above market",
@@ -1171,15 +1218,15 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 366.67,
+   "price_eur": 366.28,
    "reference_eur": 120.0,
-   "deal_pct": -206,
+   "deal_pct": -205,
    "deal_label": "Above market",
-   "score": -196,
+   "score": -195,
    "score_parts": [
     [
      "Price",
-     -206
+     -205
     ],
     [
      "Wish list",
@@ -1218,15 +1265,15 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 244.31,
+   "price_eur": 244.05,
    "reference_eur": 120.0,
-   "deal_pct": -104,
+   "deal_pct": -103,
    "deal_label": "Above market",
-   "score": -93,
+   "score": -92,
    "score_parts": [
     [
      "Price",
-     -104
+     -103
     ],
     [
      "Wish list",
@@ -1369,7 +1416,7 @@
    "tier": 2,
    "price": 2400.0,
    "currency": "CZK",
-   "price_eur": 97.89,
+   "price_eur": 97.78,
    "reference_eur": 100.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1518,7 +1565,7 @@
    "tier": 2,
    "price": 4000.0,
    "currency": "CZK",
-   "price_eur": 163.15,
+   "price_eur": 162.97,
    "reference_eur": 100.0,
    "deal_pct": -63,
    "deal_label": "Above market",
@@ -1565,7 +1612,7 @@
    "tier": 2,
    "price": 5500.0,
    "currency": "CZK",
-   "price_eur": 224.32,
+   "price_eur": 224.09,
    "reference_eur": 100.0,
    "deal_pct": -124,
    "deal_label": "Above market",
@@ -1665,15 +1712,15 @@
    "tier": 1,
    "price": 50000.0,
    "currency": "CZK",
-   "price_eur": 2039.32,
+   "price_eur": 2037.16,
    "reference_eur": 500.0,
-   "deal_pct": -308,
+   "deal_pct": -307,
    "deal_label": "Above market",
-   "score": -291,
+   "score": -290,
    "score_parts": [
     [
      "Price",
-     -308
+     -307
     ],
     [
      "Wish list",
@@ -1703,6 +1750,53 @@
    "auction": false
   },
   {
+   "source": "Bazoš.sk",
+   "url": "https://hudba.bazos.sk/inzerat/198934817/technics-sl-1200-m7l-mk7-limited-2-kusy.php",
+   "title": "Technics SL-1200 M7L - MK7 Limited 2 kusy",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 3900.0,
+   "currency": "EUR",
+   "price_eur": 3900.0,
+   "reference_eur": 750.0,
+   "deal_pct": -420,
+   "deal_label": "Above market",
+   "score": -403,
+   "score_parts": [
+    [
+     "Price",
+     -420
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     6
+    ]
+   ],
+   "location": "Bratislava 831 07",
+   "distance_km": 155,
+   "posted": "2026-12-29T12:00:00+00:00",
+   "first_seen": "2026-12-29T23:20:06+00:00",
+   "image": "https://www.bazos.sk/img/1t/817/198934817.jpg",
+   "photo_count": 7,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
    "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227719850/technics-sl-1200m7gew-55th-anniversary-nerozbaleny.php",
    "title": "TECHNICS SL-1200M7GEW 55th Anniversary, nerozbalený",
@@ -1712,7 +1806,7 @@
    "tier": 2,
    "price": 39000.0,
    "currency": "CZK",
-   "price_eur": 1590.67,
+   "price_eur": 1588.98,
    "reference_eur": 750.0,
    "deal_pct": -112,
    "deal_label": "Above market",
@@ -1755,15 +1849,15 @@
    "tier": 2,
    "price": 45000.0,
    "currency": "CZK",
-   "price_eur": 1835.39,
+   "price_eur": 1833.44,
    "reference_eur": 750.0,
-   "deal_pct": -145,
+   "deal_pct": -144,
    "deal_label": "Above market",
-   "score": -128,
+   "score": -127,
    "score_parts": [
     [
      "Price",
-     -145
+     -144
     ],
     [
      "Wish list",
@@ -1802,7 +1896,7 @@
    "tier": 2,
    "price": 44000.0,
    "currency": "CZK",
-   "price_eur": 1794.6,
+   "price_eur": 1792.7,
    "reference_eur": 750.0,
    "deal_pct": -139,
    "deal_label": "Above market",
@@ -1843,9 +1937,9 @@
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 41,
-   "failed": 2,
-   "found": 15
+   "ok": 43,
+   "failed": 0,
+   "found": 17
   },
   {
    "name": "Bazoš.cz",
