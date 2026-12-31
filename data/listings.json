@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:27:34+00:00",
+ "generated": "2026-12-31T14:12:05+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -1607,102 +1607,6 @@
    "auction": false
   },
   {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/227366286/technics-sl1210-m3d-ultimate.php",
-   "title": "Technics SL1210 M3D Ultimate",
-   "model": "SL-1200/1210 MK3D/MK4/MK6",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": null,
-   "currency": "CZK",
-   "price_eur": null,
-   "reference_eur": 500.0,
-   "deal_pct": null,
-   "deal_label": null,
-   "score": -1,
-   "score_parts": [
-    [
-     "Price unknown",
-     -15
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     3
-    ]
-   ],
-   "location": "Brno venkov 664 91",
-   "distance_km": 207,
-   "posted": "2026-12-05T12:00:00+00:00",
-   "first_seen": "2026-12-05T23:55:55+00:00",
-   "image": "https://www.bazos.cz/img/1t/286/227366286.jpg?t=1796490806",
-   "photo_count": 4,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "No price given"
-   ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
-   "title": "Technics SL-1210 mk2",
-   "model": "SL-1200/1210 MK2/MK3/MK5",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 1,
-   "price": 50000.0,
-   "currency": "CZK",
-   "price_eur": 2041.73,
-   "reference_eur": 500.0,
-   "deal_pct": -308,
-   "deal_label": "Above market",
-   "score": -291,
-   "score_parts": [
-    [
-     "Price",
-     -308
-    ],
-    [
-     "Wish list",
-     12
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     -1
-    ]
-   ],
-   "location": "Jihlava 586 01",
-   "distance_km": 270,
-   "posted": "2026-11-27T12:00:00+00:00",
-   "first_seen": "2026-11-27T14:45:42+00:00",
-   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg?t=1797355482",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
    "source": "Bazoš.sk",
    "url": "https://hudba.bazos.sk/inzerat/198934817/technics-sl-1200-m7l-mk7-limited-2-kusy.php",
    "title": "Technics SL-1200 M7L - MK7 Limited 2 kusy",
@@ -1710,17 +1614,17 @@
    "brand": "Technics",
    "category": "Turntable",
    "tier": 2,
-   "price": 3900.0,
+   "price": 3800.0,
    "currency": "EUR",
-   "price_eur": 3900.0,
+   "price_eur": 3800.0,
    "reference_eur": 750.0,
-   "deal_pct": -420,
+   "deal_pct": -407,
    "deal_label": "Above market",
-   "score": -403,
+   "score": -390,
    "score_parts": [
     [
      "Price",
-     -420
+     -407
     ],
     [
      "Wish list",
@@ -1739,13 +1643,13 @@
    "distance_km": 155,
    "posted": "2026-12-29T12:00:00+00:00",
    "first_seen": "2026-12-29T23:20:06+00:00",
-   "image": "https://www.bazos.sk/img/1t/817/198934817.jpg",
+   "image": "https://www.bazos.sk/img/1t/817/198934817.jpg?t=1798714141",
    "photo_count": 7,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
    "is_new": false,
-   "price_drop_eur": null,
+   "price_drop_eur": 100,
    "notes": [],
    "auction": false
   },
@@ -1885,19 +1789,115 @@
    "price_drop_eur": null,
    "notes": [],
    "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/227366286/technics-sl1210-m3d-ultimate.php",
+   "title": "Technics SL1210 M3D Ultimate",
+   "model": "SL-1200/1210 MK3D/MK4/MK6",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": null,
+   "currency": "CZK",
+   "price_eur": null,
+   "reference_eur": 500.0,
+   "deal_pct": null,
+   "deal_label": null,
+   "score": -1,
+   "score_parts": [
+    [
+     "Price unknown",
+     -15
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     3
+    ]
+   ],
+   "location": "Brno venkov 664 91",
+   "distance_km": 207,
+   "posted": "2026-12-05T12:00:00+00:00",
+   "first_seen": "2026-12-05T23:55:55+00:00",
+   "image": "https://www.bazos.cz/img/1t/286/227366286.jpg?t=1796490806",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [
+    "No price given"
+   ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/227013836/technics-sl-1210-mk2.php",
+   "title": "Technics SL-1210 mk2",
+   "model": "SL-1200/1210 MK2/MK3/MK5",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 1,
+   "price": 50000.0,
+   "currency": "CZK",
+   "price_eur": 2041.73,
+   "reference_eur": 500.0,
+   "deal_pct": -308,
+   "deal_label": "Above market",
+   "score": -291,
+   "score_parts": [
+    [
+     "Price",
+     -308
+    ],
+    [
+     "Wish list",
+     12
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -1
+    ]
+   ],
+   "location": "Jihlava 586 01",
+   "distance_km": 270,
+   "posted": "2026-11-27T12:00:00+00:00",
+   "first_seen": "2026-11-27T14:45:42+00:00",
+   "image": "https://www.bazos.cz/img/1t/836/227013836.jpg?t=1797355482",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
   }
  ],
  "sources": [
   {
    "name": "Bazoš.sk",
-   "ok": 43,
-   "failed": 0,
+   "ok": 42,
+   "failed": 1,
    "found": 17
   },
   {
    "name": "Bazoš.cz",
-   "ok": 43,
-   "failed": 0,
+   "ok": 40,
+   "failed": 3,
    "found": 21
   },
   {
