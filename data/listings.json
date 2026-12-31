@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:12:05+00:00",
+ "generated": "2026-12-31T23:20:46+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -74,7 +74,7 @@
    "tier": 2,
    "price": 18500.0,
    "currency": "CZK",
-   "price_eur": 755.44,
+   "price_eur": 754.98,
    "reference_eur": 700.0,
    "deal_pct": -8,
    "deal_label": "Fair price",
@@ -172,7 +172,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.09,
+   "price_eur": 346.88,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -219,7 +219,7 @@
    "tier": 2,
    "price": 9800.0,
    "currency": "CZK",
-   "price_eur": 400.18,
+   "price_eur": 399.93,
    "reference_eur": 550.0,
    "deal_pct": 27,
    "deal_label": "Great price",
@@ -266,7 +266,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.09,
+   "price_eur": 346.88,
    "reference_eur": 550.0,
    "deal_pct": 37,
    "deal_label": "Great price",
@@ -413,7 +413,7 @@
    "tier": 2,
    "price": 24500.0,
    "currency": "CZK",
-   "price_eur": 1000.45,
+   "price_eur": 999.84,
    "reference_eur": 450.0,
    "deal_pct": -122,
    "deal_label": "Above market",
@@ -507,7 +507,7 @@
    "tier": 3,
    "price": 18000.0,
    "currency": "CZK",
-   "price_eur": 735.02,
+   "price_eur": 734.57,
    "reference_eur": 350.0,
    "deal_pct": -110,
    "deal_label": "Above market",
@@ -636,7 +636,7 @@
    "tier": 2,
    "price": 25999.0,
    "currency": "CZK",
-   "price_eur": 1061.66,
+   "price_eur": 1061.01,
    "reference_eur": 600.0,
    "deal_pct": -77,
    "deal_label": "Above market",
@@ -775,100 +775,6 @@
   },
   {
    "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198903115/marantz-pm6007.php",
-   "title": "Marantz PM6007",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 310.0,
-   "currency": "EUR",
-   "price_eur": 310.0,
-   "reference_eur": 330.0,
-   "deal_pct": 6,
-   "deal_label": "Good price",
-   "score": 34,
-   "score_parts": [
-    [
-     "Price",
-     6
-    ],
-    [
-     "Remote included",
-     8
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     14
-    ]
-   ],
-   "location": "Zvolen 960 01",
-   "distance_km": 18,
-   "posted": "2026-12-28T12:00:00+00:00",
-   "first_seen": "2026-12-29T01:40:16+00:00",
-   "image": "https://www.bazos.sk/img/1t/115/198903115.jpg",
-   "photo_count": 5,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198378335/elac-fs-78.php",
-   "title": "Elac FS 78",
-   "model": "PM6007",
-   "brand": "Marantz",
-   "category": "Amplifier",
-   "tier": 3,
-   "price": 730.0,
-   "currency": "EUR",
-   "price_eur": 730.0,
-   "reference_eur": 330.0,
-   "deal_pct": -121,
-   "deal_label": "Above market",
-   "score": -104,
-   "score_parts": [
-    [
-     "Price",
-     -121
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     11
-    ]
-   ],
-   "location": "Lučenec 986 01",
-   "distance_km": 72,
-   "posted": "2026-12-10T12:00:00+00:00",
-   "first_seen": "2026-12-10T22:17:36+00:00",
-   "image": "https://www.bazos.sk/img/1t/335/198378335.jpg",
-   "photo_count": 7,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Description mentions a fault, read it first"
-   ],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
    "url": "https://elektro.bazos.sk/inzerat/198658398/denon-pma-1600ne.php",
    "title": "DENON PMA-1600NE",
    "model": "PMA-1600NE",
@@ -975,7 +881,7 @@
    "tier": 1,
    "price": 7900.0,
    "currency": "CZK",
-   "price_eur": 322.59,
+   "price_eur": 322.4,
    "reference_eur": 400.0,
    "deal_pct": 19,
    "deal_label": "Good price",
@@ -1000,7 +906,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2026-12-31T12:00:00+00:00",
+   "posted": "2027-01-01T12:00:00+00:00",
    "first_seen": "2026-12-28T16:03:21+00:00",
    "image": "https://www.bazos.cz/img/1t/253/228238253.jpg?t=1798449748",
    "photo_count": 4,
@@ -1022,7 +928,7 @@
    "tier": 1,
    "price": 11900.0,
    "currency": "CZK",
-   "price_eur": 485.93,
+   "price_eur": 485.63,
    "reference_eur": 400.0,
    "deal_pct": -21,
    "deal_label": "Above market",
@@ -1069,7 +975,7 @@
    "tier": 1,
    "price": 9000.0,
    "currency": "CZK",
-   "price_eur": 367.51,
+   "price_eur": 367.29,
    "reference_eur": 400.0,
    "deal_pct": 8,
    "deal_label": "Good price",
@@ -1116,7 +1022,7 @@
    "tier": 2,
    "price": 8500.0,
    "currency": "CZK",
-   "price_eur": 347.09,
+   "price_eur": 346.88,
    "reference_eur": 120.0,
    "deal_pct": -189,
    "deal_label": "Above market",
@@ -1167,7 +1073,7 @@
    "tier": 2,
    "price": 7999.0,
    "currency": "CZK",
-   "price_eur": 326.64,
+   "price_eur": 326.44,
    "reference_eur": 120.0,
    "deal_pct": -172,
    "deal_label": "Above market",
@@ -1218,7 +1124,7 @@
    "tier": 2,
    "price": 8990.0,
    "currency": "CZK",
-   "price_eur": 367.1,
+   "price_eur": 366.88,
    "reference_eur": 120.0,
    "deal_pct": -206,
    "deal_label": "Above market",
@@ -1265,7 +1171,7 @@
    "tier": 2,
    "price": 5990.0,
    "currency": "CZK",
-   "price_eur": 244.6,
+   "price_eur": 244.45,
    "reference_eur": 120.0,
    "deal_pct": -104,
    "deal_label": "Above market",
@@ -1416,7 +1322,7 @@
    "tier": 2,
    "price": 2400.0,
    "currency": "CZK",
-   "price_eur": 98.0,
+   "price_eur": 97.94,
    "reference_eur": 100.0,
    "deal_pct": 2,
    "deal_label": "Fair price",
@@ -1565,15 +1471,15 @@
    "tier": 2,
    "price": 5500.0,
    "currency": "CZK",
-   "price_eur": 224.59,
+   "price_eur": 224.45,
    "reference_eur": 100.0,
-   "deal_pct": -125,
+   "deal_pct": -124,
    "deal_label": "Above market",
-   "score": -113,
+   "score": -112,
    "score_parts": [
     [
      "Price",
-     -125
+     -124
     ],
     [
      "Wish list",
@@ -1601,190 +1507,6 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.sk",
-   "url": "https://hudba.bazos.sk/inzerat/198934817/technics-sl-1200-m7l-mk7-limited-2-kusy.php",
-   "title": "Technics SL-1200 M7L - MK7 Limited 2 kusy",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 3800.0,
-   "currency": "EUR",
-   "price_eur": 3800.0,
-   "reference_eur": 750.0,
-   "deal_pct": -407,
-   "deal_label": "Above market",
-   "score": -390,
-   "score_parts": [
-    [
-     "Price",
-     -407
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     6
-    ]
-   ],
-   "location": "Bratislava 831 07",
-   "distance_km": 155,
-   "posted": "2026-12-29T12:00:00+00:00",
-   "first_seen": "2026-12-29T23:20:06+00:00",
-   "image": "https://www.bazos.sk/img/1t/817/198934817.jpg?t=1798714141",
-   "photo_count": 7,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": 100,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227719850/technics-sl-1200m7gew-55th-anniversary-nerozbaleny.php",
-   "title": "TECHNICS SL-1200M7GEW 55th Anniversary, nerozbalený",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 39000.0,
-   "currency": "CZK",
-   "price_eur": 1592.55,
-   "reference_eur": 750.0,
-   "deal_pct": -112,
-   "deal_label": "Above market",
-   "score": -114,
-   "score_parts": [
-    [
-     "Price",
-     -112
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Distance",
-     -7
-    ]
-   ],
-   "location": "Jablonec nad Nisou 466 04",
-   "distance_km": 362,
-   "posted": "2026-12-13T12:00:00+00:00",
-   "first_seen": "2026-12-15T01:12:50+00:00",
-   "image": "https://www.bazos.cz/img/1t/850/227719850.jpg?t=1797675390",
-   "photo_count": 1,
-   "photo_kind": "single",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/227121331/gramofon-technics-sl-1200.php",
-   "title": "Gramofon Technics SL 1200",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 45000.0,
-   "currency": "CZK",
-   "price_eur": 1837.56,
-   "reference_eur": 750.0,
-   "deal_pct": -145,
-   "deal_label": "Above market",
-   "score": -128,
-   "score_parts": [
-    [
-     "Price",
-     -145
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     6
-    ]
-   ],
-   "location": "Karviná 735 31",
-   "distance_km": 142,
-   "posted": "2026-11-30T12:00:00+00:00",
-   "first_seen": "2026-11-30T16:38:28+00:00",
-   "image": "https://www.bazos.cz/img/1t/331/227121331.jpg",
-   "photo_count": 6,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [],
-   "auction": false
-  },
-  {
-   "source": "Bazoš.cz",
-   "url": "https://elektro.bazos.cz/inzerat/226623887/gramofony-technics-sl1200mk7.php",
-   "title": "Gramofony Technics SL1200MK7",
-   "model": "SL-1200/1210 MK7",
-   "brand": "Technics",
-   "category": "Turntable",
-   "tier": 2,
-   "price": 44000.0,
-   "currency": "CZK",
-   "price_eur": 1796.73,
-   "reference_eur": 750.0,
-   "deal_pct": -140,
-   "deal_label": "Above market",
-   "score": -122,
-   "score_parts": [
-    [
-     "Price",
-     -140
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Own photos",
-     6
-    ],
-    [
-     "Distance",
-     7
-    ]
-   ],
-   "location": "Karviná 736 01",
-   "distance_km": 126,
-   "posted": "2026-11-18T12:00:00+00:00",
-   "first_seen": "2026-11-18T23:18:20+00:00",
-   "image": "https://www.bazos.cz/img/1t/887/226623887.jpg?t=1795019513",
-   "photo_count": 2,
-   "photo_kind": "own",
-   "photo_reason": null,
-   "remote": null,
    "is_new": false,
    "price_drop_eur": null,
    "notes": [],
@@ -1849,7 +1571,7 @@
    "tier": 1,
    "price": 50000.0,
    "currency": "CZK",
-   "price_eur": 2041.73,
+   "price_eur": 2040.48,
    "reference_eur": 500.0,
    "deal_pct": -308,
    "deal_label": "Above market",
@@ -1882,7 +1604,191 @@
    "photo_reason": null,
    "remote": null,
    "is_new": false,
+   "price_drop_eur": 1,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://hudba.bazos.sk/inzerat/198934817/technics-sl-1200-m7l-mk7-limited-2-kusy.php",
+   "title": "Technics SL-1200 M7L - MK7 Limited 2 kusy",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 3800.0,
+   "currency": "EUR",
+   "price_eur": 3800.0,
+   "reference_eur": 750.0,
+   "deal_pct": -407,
+   "deal_label": "Above market",
+   "score": -390,
+   "score_parts": [
+    [
+     "Price",
+     -407
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     6
+    ]
+   ],
+   "location": "Bratislava 831 07",
+   "distance_km": 155,
+   "posted": "2026-12-29T12:00:00+00:00",
+   "first_seen": "2026-12-29T23:20:06+00:00",
+   "image": "https://www.bazos.sk/img/1t/817/198934817.jpg?t=1798714141",
+   "photo_count": 7,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": 100,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227719850/technics-sl-1200m7gew-55th-anniversary-nerozbaleny.php",
+   "title": "TECHNICS SL-1200M7GEW 55th Anniversary, nerozbalený",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 39000.0,
+   "currency": "CZK",
+   "price_eur": 1591.58,
+   "reference_eur": 750.0,
+   "deal_pct": -112,
+   "deal_label": "Above market",
+   "score": -114,
+   "score_parts": [
+    [
+     "Price",
+     -112
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Distance",
+     -7
+    ]
+   ],
+   "location": "Jablonec nad Nisou 466 04",
+   "distance_km": 362,
+   "posted": "2026-12-13T12:00:00+00:00",
+   "first_seen": "2026-12-15T01:12:50+00:00",
+   "image": "https://www.bazos.cz/img/1t/850/227719850.jpg?t=1797675390",
+   "photo_count": 1,
+   "photo_kind": "single",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
    "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/227121331/gramofon-technics-sl-1200.php",
+   "title": "Gramofon Technics SL 1200",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 45000.0,
+   "currency": "CZK",
+   "price_eur": 1836.43,
+   "reference_eur": 750.0,
+   "deal_pct": -145,
+   "deal_label": "Above market",
+   "score": -128,
+   "score_parts": [
+    [
+     "Price",
+     -145
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     6
+    ]
+   ],
+   "location": "Karviná 735 31",
+   "distance_km": 142,
+   "posted": "2026-11-30T12:00:00+00:00",
+   "first_seen": "2026-11-30T16:38:28+00:00",
+   "image": "https://www.bazos.cz/img/1t/331/227121331.jpg",
+   "photo_count": 6,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": 1,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/226623887/gramofony-technics-sl1200mk7.php",
+   "title": "Gramofony Technics SL1200MK7",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 44000.0,
+   "currency": "CZK",
+   "price_eur": 1795.63,
+   "reference_eur": 750.0,
+   "deal_pct": -139,
+   "deal_label": "Above market",
+   "score": -121,
+   "score_parts": [
+    [
+     "Price",
+     -139
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     7
+    ]
+   ],
+   "location": "Karviná 736 01",
+   "distance_km": 126,
+   "posted": "2026-11-18T12:00:00+00:00",
+   "first_seen": "2026-11-18T23:18:20+00:00",
+   "image": "https://www.bazos.cz/img/1t/887/226623887.jpg?t=1795019513",
+   "photo_count": 2,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": 1,
    "notes": [],
    "auction": false
   }
@@ -1892,12 +1798,12 @@
    "name": "Bazoš.sk",
    "ok": 42,
    "failed": 1,
-   "found": 17
+   "found": 15
   },
   {
    "name": "Bazoš.cz",
-   "ok": 40,
-   "failed": 3,
+   "ok": 43,
+   "failed": 0,
    "found": 21
   },
   {
