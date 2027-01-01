@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T14:46:33+00:00",
+ "generated": "2027-01-01T23:26:23+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -250,6 +250,49 @@
    "photo_count": 16,
    "photo_kind": "own",
    "photo_reason": null,
+   "remote": null,
+   "is_new": false,
+   "price_drop_eur": null,
+   "notes": [],
+   "auction": false
+  },
+  {
+   "source": "VintageHifi.cz",
+   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
+   "title": "Sony TA-F670ES",
+   "model": "TA-F670ES",
+   "brand": "Sony",
+   "category": "Amplifier",
+   "tier": 2,
+   "price": 8500.0,
+   "currency": "CZK",
+   "price_eur": 346.88,
+   "reference_eur": 550.0,
+   "deal_pct": 37,
+   "deal_label": "Great price",
+   "score": 27,
+   "score_parts": [
+    [
+     "Price",
+     37
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Stock photo",
+     -15
+    ]
+   ],
+   "location": "E-shop (shipping)",
+   "distance_km": null,
+   "posted": null,
+   "first_seen": "2026-11-26T00:51:15+00:00",
+   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
+   "photo_count": 6,
+   "photo_kind": "stock",
+   "photo_reason": "Same photo in another seller's listing",
    "remote": null,
    "is_new": false,
    "price_drop_eur": null,
@@ -636,23 +679,23 @@
   },
   {
    "source": "Bazoš.sk",
-   "url": "https://elektro.bazos.sk/inzerat/198586171/marantz-pm7000n.php",
-   "title": "Marantz PM7000N",
+   "url": "https://elektro.bazos.sk/inzerat/199002748/marantz-pm7000n-sietovy-zosilnovac.php",
+   "title": "Marantz PM7000N sietovy zosilnovac",
    "model": "PM7000N",
    "brand": "Marantz",
    "category": "Amplifier",
    "tier": 1,
-   "price": 530.0,
+   "price": 500.0,
    "currency": "EUR",
-   "price_eur": 530.0,
+   "price_eur": 500.0,
    "reference_eur": 450.0,
-   "deal_pct": -18,
-   "deal_label": "Above market",
-   "score": 12,
+   "deal_pct": -11,
+   "deal_label": "Fair price",
+   "score": 19,
    "score_parts": [
     [
      "Price",
-     -18
+     -11
     ],
     [
      "Wish list",
@@ -669,14 +712,14 @@
    ],
    "location": "Liptovský Mikuláš 031 01",
    "distance_km": 52,
-   "posted": "2026-12-16T12:00:00+00:00",
-   "first_seen": "2026-12-16T16:57:40+00:00",
-   "image": "https://www.bazos.sk/img/1t/171/198586171.jpg",
-   "photo_count": 9,
+   "posted": "2027-01-01T12:00:00+00:00",
+   "first_seen": "2027-01-01T23:26:23+00:00",
+   "image": "https://www.bazos.sk/img/1t/748/199002748.jpg",
+   "photo_count": 5,
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": false,
+   "is_new": true,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -728,6 +771,53 @@
    "notes": [
     "No price given"
    ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.sk",
+   "url": "https://elektro.bazos.sk/inzerat/198998236/marantz-pm6007.php",
+   "title": "Marantz PM6007",
+   "model": "PM6007",
+   "brand": "Marantz",
+   "category": "Amplifier",
+   "tier": 3,
+   "price": 300.0,
+   "currency": "EUR",
+   "price_eur": 300.0,
+   "reference_eur": 330.0,
+   "deal_pct": 9,
+   "deal_label": "Good price",
+   "score": 34,
+   "score_parts": [
+    [
+     "Price",
+     9
+    ],
+    [
+     "Remote included",
+     8
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     11
+    ]
+   ],
+   "location": "Lučenec 984 01",
+   "distance_km": 59,
+   "posted": "2027-01-02T12:00:00+00:00",
+   "first_seen": "2027-01-01T23:26:23+00:00",
+   "image": "https://www.bazos.sk/img/1t/236/198998236.jpg?t=1798819628",
+   "photo_count": 4,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": "yes",
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [],
    "auction": false
   },
   {
@@ -957,7 +1047,7 @@
    ],
    "location": "Šumperk 789 85",
    "distance_km": 199,
-   "posted": "2027-01-01T12:00:00+00:00",
+   "posted": "2027-01-02T12:00:00+00:00",
    "first_seen": "2026-12-28T16:03:21+00:00",
    "image": "https://www.bazos.cz/img/1t/253/228238253.jpg?t=1798449748",
    "photo_count": 4,
@@ -1360,6 +1450,55 @@
    "price_drop_eur": null,
    "notes": [
     "Price looks unusually low, check the listing"
+   ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
+   "url": "https://elektro.bazos.cz/inzerat/228399769/yamaha-kx-393-tape-deck-titan.php",
+   "title": "Yamaha KX-393 Tape deck Titan",
+   "model": "KX-390 / KX-393",
+   "brand": "Yamaha",
+   "category": "Tape deck",
+   "tier": 2,
+   "price": 3200.0,
+   "currency": "CZK",
+   "price_eur": 130.59,
+   "reference_eur": 100.0,
+   "deal_pct": -31,
+   "deal_label": "Above market",
+   "score": -23,
+   "score_parts": [
+    [
+     "Price",
+     -31
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Own photos",
+     6
+    ],
+    [
+     "Distance",
+     -3
+    ]
+   ],
+   "location": "Náchod 549 41",
+   "distance_km": 293,
+   "posted": "2027-01-01T12:00:00+00:00",
+   "first_seen": "2027-01-01T23:26:23+00:00",
+   "image": "https://www.bazos.cz/img/1t/769/228399769.jpg",
+   "photo_count": 7,
+   "photo_kind": "own",
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [
+    "Description mentions a fault, read it first"
    ],
    "auction": false
   },
@@ -1842,51 +1981,6 @@
    "price_drop_eur": 1,
    "notes": [],
    "auction": false
-  },
-  {
-   "source": "VintageHifi.cz",
-   "url": "https://www.vintagehifi.cz/sony-ta-f670es",
-   "title": "Sony TA-F670ES",
-   "model": "TA-F670ES",
-   "brand": "Sony",
-   "category": "Amplifier",
-   "tier": 2,
-   "price": 8500.0,
-   "currency": "CZK",
-   "price_eur": 346.88,
-   "reference_eur": 550.0,
-   "deal_pct": 37,
-   "deal_label": "Great price",
-   "score": 27,
-   "score_parts": [
-    [
-     "Price",
-     37
-    ],
-    [
-     "Wish list",
-     5
-    ],
-    [
-     "Stock photo",
-     -15
-    ]
-   ],
-   "location": "E-shop (shipping)",
-   "distance_km": null,
-   "posted": null,
-   "first_seen": "2026-11-26T00:51:15+00:00",
-   "image": "https://www.vintagehifi.cz/fotky1024214/fotos/gen320/gen__vyr_407_01.webp",
-   "photo_count": 6,
-   "photo_kind": "stock",
-   "photo_reason": "Same photo in another seller's listing",
-   "remote": null,
-   "is_new": false,
-   "price_drop_eur": null,
-   "notes": [
-    "Not rechecked this run (source unavailable)"
-   ],
-   "auction": false
   }
  ],
  "sources": [
@@ -1894,13 +1988,13 @@
    "name": "Bazoš.sk",
    "ok": 43,
    "failed": 0,
-   "found": 17
+   "found": 18
   },
   {
    "name": "Bazoš.cz",
    "ok": 43,
    "failed": 0,
-   "found": 21
+   "found": 22
   },
   {
    "name": "Kleinanzeigen",
@@ -1910,9 +2004,9 @@
   },
   {
    "name": "VintageHifi.cz",
-   "ok": 0,
-   "failed": 43,
-   "found": 0
+   "ok": 43,
+   "failed": 0,
+   "found": 1
   }
  ],
  "models": [
