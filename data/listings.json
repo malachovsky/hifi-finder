@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T23:26:23+00:00",
+ "generated": "2027-01-02T13:23:10+00:00",
  "home": "Banská Bystrica",
  "scoring": {
   "tier_bonus": {
@@ -719,7 +719,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -815,7 +815,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": "yes",
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [],
    "auction": false
@@ -1495,7 +1495,7 @@
    "photo_kind": "own",
    "photo_reason": null,
    "remote": null,
-   "is_new": true,
+   "is_new": false,
    "price_drop_eur": null,
    "notes": [
     "Description mentions a fault, read it first"
@@ -1847,6 +1847,51 @@
   },
   {
    "source": "Bazoš.cz",
+   "url": "https://hudba.bazos.cz/inzerat/228410903/par-technics-sl1200m7b.php",
+   "title": "pár TECHNICS sl+1200M7B",
+   "model": "SL-1200/1210 MK7",
+   "brand": "Technics",
+   "category": "Turntable",
+   "tier": 2,
+   "price": 52000.0,
+   "currency": "CZK",
+   "price_eur": 2122.1,
+   "reference_eur": 750.0,
+   "deal_pct": -183,
+   "deal_label": "Above market",
+   "score": -186,
+   "score_parts": [
+    [
+     "Price",
+     -183
+    ],
+    [
+     "Wish list",
+     5
+    ],
+    [
+     "Distance",
+     -8
+    ]
+   ],
+   "location": "Mělník 278 01",
+   "distance_km": 387,
+   "posted": "2027-01-02T12:00:00+00:00",
+   "first_seen": "2027-01-02T13:23:10+00:00",
+   "image": "https://www.bazos.cz/obrazky/empty.gif",
+   "photo_count": 0,
+   "photo_kind": null,
+   "photo_reason": null,
+   "remote": null,
+   "is_new": true,
+   "price_drop_eur": null,
+   "notes": [
+    "Description mentions a fault, read it first"
+   ],
+   "auction": false
+  },
+  {
+   "source": "Bazoš.cz",
    "url": "https://elektro.bazos.cz/inzerat/227719850/technics-sl-1200m7gew-55th-anniversary-nerozbaleny.php",
    "title": "TECHNICS SL-1200M7GEW 55th Anniversary, nerozbalený",
    "model": "SL-1200/1210 MK7",
@@ -1994,7 +2039,7 @@
    "name": "Bazoš.cz",
    "ok": 43,
    "failed": 0,
-   "found": 22
+   "found": 23
   },
   {
    "name": "Kleinanzeigen",
